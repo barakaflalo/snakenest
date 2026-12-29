@@ -336,6 +336,17 @@ body .htop .ib,body .hud .ib{color:#fff!important}.rstat b{white-space:nowrap;fo
 @media (max-width:389px){.htop,.htop .grp{gap:5px}.htop .ib{width:38px;height:38px}.purse.sm{font-size:12.5px;padding:6px 9px;gap:8px}.m4 b{font-size:11.5px}}
 
 .wcard{padding:0 0 18px;overflow:hidden}.wcard h3{margin:4px 18px 8px;font-size:25px}.wcimg{height:170px;background-size:cover;background-position:50% 55%;display:grid;place-items:center;position:relative}.wcimg:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 45%,var(--card,#0e1c26))}.wcimg img{height:158px;filter:drop-shadow(0 8px 12px #000a);z-index:1}.wcimg i{font-style:normal;font-size:86px;z-index:1;filter:drop-shadow(0 6px 10px #000b)}.wcs{display:block;margin:10px 18px 0;opacity:.75;font-weight:700}.wcp{margin:0 18px 16px;font-size:16.5px;line-height:1.5}.wcard .btns{margin:0 18px}.rw{margin:18px 0 6px;font-size:18px}
+
+.m3{grid-template-columns:repeat(6,1fr)}.m3 .mt{grid-column:span 2}.m3 .mt.w{grid-column:span 3;display:grid;grid-template-columns:auto 1fr;column-gap:9px;align-items:center;justify-items:start;text-align:start;padding:9px 12px}.mt.w .ic{grid-row:span 2}.mt.w small:empty{display:none}
+.shoot.p2,.wpn.p2{bottom:auto;top:84px;transform:rotate(180deg)}.shoot.p2{right:auto;left:14px}.wpn.p2{left:auto;right:14px}body:not(.duo) .p2{display:none!important}.shoot.p2.on,.wpn.p2.on{animation:none}
+.hint.h2{bottom:auto;top:30%;rotate:180deg}body.duo #hint{bottom:18%}
+#pad2{direction:ltr;transform:rotate(180deg);padding:8px 0}body.duo.pad-on #pad2 button,body.duo.pad-on #pad button{touch-action:none}body.duo.pad-on .pad{grid-template-columns:repeat(3,54px);grid-template-rows:repeat(3,38px);gap:4px}body.duo.pad-on #pad2{padding-bottom:6px}body.v3.duo.pad-on .hud{position:relative}
+.enc{text-align:center}.enc p{line-height:1.6}.duop{display:flex;gap:12px;align-items:center}.duop>button{border:0;background:none;color:inherit;display:grid;justify-items:center;width:96px;flex:none}.duop>button img{width:92px;height:92px}.duop>button small{display:flex;align-items:center;gap:4px;color:var(--acc);font-weight:700}.duop>button .ic{width:14px;height:14px}.duow{display:grid;grid-template-columns:repeat(3,52px);gap:6px;margin:8px 0 4px}.duow button{height:50px;border-radius:13px;border:1px solid var(--line);background:var(--bg2);padding:0;display:grid;place-items:center}.duow button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}.duow img{width:38px;height:38px}
+.duor{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:6px;margin:6px 0 16px}.duor>div{display:grid;justify-items:center;gap:2px;opacity:.6;border-radius:18px;padding:8px 2px}.duor>div.w{opacity:1;background:color-mix(in srgb,var(--acc) 16%,transparent)}.duor img{width:88px;height:88px}.duor big{font-size:26px;font-weight:900}.duor em{font-style:normal;font-size:26px;font-weight:900}.duor small{display:flex;align-items:center;gap:3px}.duor .ic{width:15px;height:15px}
+#coach{position:absolute;inset-inline:14px;top:58px;margin:auto;max-width:400px;z-index:7;background:rgba(8,14,22,.9);color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:20px;padding:12px 16px;text-align:center;font-size:17px;line-height:1.4;pointer-events:none;box-shadow:0 10px 30px #0009}#coach b{display:block}#coach button{pointer-events:auto;border:0;background:none;color:#cbd6e2;text-decoration:underline;font-size:14px;padding:8px 18px 0}#coach.pop{animation:pop .3s}.cdots{display:flex;gap:6px;justify-content:center;margin-bottom:8px}.cdots i{width:20px;height:5px;border-radius:3px;background:#ffffff38}.cdots i.on{background:#ffd75e}.cdots i.ok{background:#4fd27b}body:not(.v3) #coach{top:8px}.tutm .toast{top:44%}
+#swipe{position:absolute;left:50%;top:44%;width:0;height:0;z-index:6;pointer-events:none;display:none}#swipe.on{display:block}#swipe i{position:absolute;width:46px;height:46px;margin:-23px;border-radius:50%;background:#ffffffc9;box-shadow:0 0 0 9px #ffffff40,0 4px 16px #0008;animation:swr 1.5s infinite}#swipe.u i{animation-name:swd}@keyframes swr{0%{transform:translateX(-80px);opacity:0}20%{opacity:1}75%{opacity:1}100%{transform:translateX(80px);opacity:0}}@keyframes swd{0%{transform:translateY(80px);opacity:0}20%{opacity:1}75%{opacity:1}100%{transform:translateY(-80px);opacity:0}}
+.duor em{display:flex;gap:7px}.duor em i{font-style:normal}
+#swipe.l i{animation-direction:reverse}#swipe.d i{animation-name:swd;animation-direction:reverse}
 </style>
 </head>
 <body>
@@ -352,7 +363,9 @@ body .htop .ib,body .hud .ib{color:#fff!important}.rstat b{white-space:nowrap;fo
       <div class="m3">
         <button class="mt" data-go="duel"><svg class="ic" viewBox="0 0 24 24" data-ic="swords"></svg><b data-t="play_duel"></b><small id="hDuelSub"></small></button>
         <button class="mt" data-go="online"><svg class="ic" viewBox="0 0 24 24" data-ic="globe"></svg><b data-t="play_online"></b><small id="hOnSub"></small></button>
-        <button class="mt" data-go="daily"><svg class="ic" viewBox="0 0 24 24" data-ic="cal"></svg><b data-t="play_daily"></b><small id="hDailySub"></small></button>
+        <button class="mt" data-go="duo"><svg class="ic" viewBox="0 0 24 24" data-ic="two"></svg><b data-t="play_duo"></b><small id="hDuoSub"></small></button>
+        <button class="mt w" data-go="endless"><svg class="ic" viewBox="0 0 24 24" data-ic="inf"></svg><b data-t="play_end"></b><small id="hEndSub"></small></button>
+        <button class="mt w" data-go="daily"><svg class="ic" viewBox="0 0 24 24" data-ic="cal"></svg><b data-t="play_daily"></b><small id="hDailySub"></small></button>
       </div>
       <div class="m4">
         <button data-go="shop"><svg class="ic" viewBox="0 0 24 24" data-ic="cart"></svg><b data-t="sh_title"></b><small id="hShopSub"></small></button>
@@ -369,9 +382,12 @@ body .htop .ib,body .hud .ib{color:#fff!important}.rstat b{white-space:nowrap;fo
 <section class="screen" id="gallery"><div class="top"><button class="bk" data-back></button><h2 data-t="gallery"></h2><span class="mut" id="galCount"></span></div><div class="body"><div class="ggrid" id="ggrid"></div></div></section>
 
 <section class="screen" id="duel"><div class="top"><button class="bk" data-back></button><h2 data-t="duel_title"></h2></div>
-  <div class="body"><div class="card"><p style="margin:0;line-height:1.55" data-t="duel_desc"></p></div><div class="bots" id="bots"></div><button class="btn pri" id="duelGo"><span data-t="start"></span></button></div></section>
+  <div class="body"><div class="card"><p style="margin:0;line-height:1.55" data-t="duel_desc"></p><p class="mut" style="margin:8px 0 0" data-t="duel_arm"></p></div><div class="bots" id="bots"></div><button class="btn pri" id="duelGo"><span data-t="start"></span></button></div></section>
 
 <section class="screen" id="online"><div class="top"><button class="bk" data-back></button><h2 data-t="play_online"></h2></div><div class="body" id="onBody"></div></section>
+
+<section class="screen" id="endless"><div class="top"><button class="bk" data-back></button><h2 data-t="play_end"></h2></div><div class="body" id="enBody"></div></section>
+<section class="screen" id="duo"><div class="top"><button class="bk" data-back></button><h2 data-t="play_duo"></h2></div><div class="body" id="duoBody"></div></section>
 
 <section class="screen" id="shop"><div class="top"><button class="bk" data-back></button><h2 data-t="sh_title"></h2></div><div class="body" id="shopBody"></div></section>
 <section class="screen" id="ach"><div class="top"><button class="bk" data-back></button><h2 data-t="ach_title"></h2><span class="mut" id="achCount"></span></div><div class="body" id="achBody"></div></section>
@@ -395,7 +411,8 @@ body .htop .ib,body .hud .ib{color:#fff!important}.rstat b{white-space:nowrap;fo
       <div class="bar" id="gBar"><i class="p1" id="gB1"></i><i class="p2" id="gB2"></i><span class="tg" id="gTg"></span></div>
     </div>
   </div>
-  <div id="stage"><canvas id="cv3"></canvas><canvas id="cv"></canvas><div class="toast" id="toast"></div><button class="shoot" id="shootBtn" aria-label="shoot"></button><button class="wpn" id="wpnBtn" aria-label="weapon"></button><div class="hint" id="hint"></div><div class="netwait" id="netWait" style="display:none"><span data-t="on_lost"></span></div></div>
+  <div class="pad" id="pad2" style="display:none"><span></span><button data-d="0">▲</button><span></span><button data-d="3">◀</button><button data-d="s">■</button><button data-d="1">▶</button><button data-d="w" id="padWpn2" style="visibility:hidden"></button><button data-d="2">▼</button><button data-d="f" id="padFire2" disabled>🎯</button></div>
+  <div id="stage"><canvas id="cv3"></canvas><canvas id="cv"></canvas><div class="toast" id="toast"></div><button class="shoot" id="shootBtn" aria-label="shoot"></button><button class="wpn" id="wpnBtn" aria-label="weapon"></button><button class="shoot p2" id="shootBtn2" aria-label="shoot 2"></button><button class="wpn p2" id="wpnBtn2" aria-label="weapon 2"></button><div class="hint" id="hint"></div><div class="hint h2" id="hint2" style="display:none"></div><div id="swipe"><i></i></div><div id="coach" style="display:none"></div><div class="netwait" id="netWait" style="display:none"><span data-t="on_lost"></span></div></div>
   <div class="pad" id="pad"><span></span><button data-d="0">▲</button><span></span><button data-d="3">◀</button><button data-d="s">■</button><button data-d="1">▶</button><button data-d="w" id="padWpn" style="visibility:hidden"></button><button data-d="2">▼</button><button data-d="f" id="padFire" disabled>🎯</button></div>
 </section>
 <div class="snack" id="snack"></div>
@@ -867,6 +884,7 @@ function rng(seed) {
 function levelCfg(n) {
   var c = baseLevel(n), k = (n - 1) % 10 + 1;
   if (k === 10) c.batk = c.world; else if (k >= 2) c.hz = c.world;
+  if (k === 5 && c.world >= 4) c.wp2 = botArm(c.rival, c.seed);
   return c;
 }
 function baseLevel(n) {
@@ -892,6 +910,18 @@ function duelCfg(lvl, seed) {
   return { W: 30, H: 56, seed: seed, balls: 2 + (lvl >= 3 ? 1 : 0), ballSpeed: 5.6 + lvl * 0.3, big: 0,
     crabs: lvl >= 2 ? 1 : 0, crabSpeed: 3.4, target: 0.80, lives: 5, rival: lvl, duel: true, time: 180, items: true };
 }
+/* the computer picks a weapon for the fight: stronger bots get better ones, the easy bot has none */
+function botArm(lvl, seed) { if (!(lvl >= 2)) return null; var k = Object.keys(WPN); return { id: k[Math.floor(rng((seed ^ 0x2f6b1d) >>> 0)() * k.length)], lv: lvl - 2, auto: true }; }
+/* endless survival: every wave is a new board in the next world; each 5th wave is a boss */
+function endlessCfg(w, seed) {
+  var r = rng((seed + w * 7907) >>> 0), wd = (Math.floor(rng(seed >>> 0)() * 9) + w - 1) % 9 + 1, c = { W: 30, H: 56, seed: Math.floor(r() * 1e9), lives: 3, time: 0, items: true, world: wd, rival: 0, big: w >= 4 ? 1 : 0, target: 0.6, endless: w, grow: Math.max(14, 26 - w), crabSpeed: 2.8 + Math.min(1, w * 0.07) };
+  c.ballSpeed = Math.min(6.6, 4.5 + w * 0.13); c.balls = Math.min(6, 1 + Math.ceil(w / 2)); c.crabs = Math.min(3, Math.floor((w + 1) / 3));
+  if (w % 5 === 0) { c.batk = wd; c.boss = Math.min(4, 1 + Math.floor(w / 5)); c.bossTrap = 0.12; c.balls = Math.min(3, 1 + Math.floor(w / 10)); c.big = 0; c.crabs = 1; c.target = 0.95; }
+  else if (w > 1) c.hz = wd;
+  return c;
+}
+function tutCfg() { return { W: 30, H: 56, seed: 41, balls: 1, ballSpeed: 3.6, big: 0, crabs: 0, crabSpeed: 3, target: 2, lives: 3, time: 0, rival: 0, items: false, world: 1, tut: true }; }
+function duoCfg(seed) { var c = duelCfg(2, seed); c.duo = true; c.rival = 1; return c; }
 function dailyCfg(dateNum) {
   var r = rng(dateNum * 2654435761);
   var n = 8 + Math.floor(r() * 80); if (n % 10 === 0) n++;
@@ -983,6 +1013,7 @@ function step(S) {
   }
   S._f = S.slow > 0 ? 0.35 : 1; if (S.slow > 0) S.slow -= STEP;
   if (S.hz) hazards(S);
+  if (S.cfg.grow) grow(S);
   if (S.freeze > 0) S.freeze -= STEP; else moveBalls(S);
   moveCrabs(S); if (S.cfg.items) items(S); shots(S); if (S.mines.length) mines(S); collide(S); checkEnd(S);
 }
@@ -1009,7 +1040,7 @@ var WPN = {
 };
 function arm(s, w) {
   if (!s || !w || !WPN[w.id]) return;
-  s.wp = w.id; s.wpLv = Math.max(0, Math.min(2, w.lv || 0)); s.wpN = WPN[w.id].n[s.wpLv];
+  s.auto = !!w.auto; s.wp = w.id; s.wpLv = Math.max(0, Math.min(2, w.lv || 0)); s.wpN = WPN[w.id].n[s.wpLv];
 }
 function useWeapon(S, s) {
   if (!s.wp || s.wpN <= 0 || s.wpCd > 0 || s.dead > 0) return false;
@@ -1296,7 +1327,7 @@ function capture(S, s) {
     S.score += Math.round(n * 10 * Math.min(combo, 5) * (n / S.seaTotal > 0.1 ? 1.5 : 1));
   }
   if (S.boss) { var bm = new Uint8Array(S.N); floodFrom(S, bossSeeds(S), bm); var rc = 0; for (var q = 0; q < S.N; q++) if (bm[q]) rc++; S.boss.region = rc / S.seaTotal; }
-  if (!S.cfg.duel && s.id === 1 && !s.bonus && s.area / S.seaTotal >= 0.5) { s.bonus = 1; s.lives++; S.events.push({ t: 'life', id: 1 }); }
+  if (!S.cfg.duel && !S.cfg.endless && !S.cfg.tut && s.id === 1 && !s.bonus && s.area / S.seaTotal >= 0.5) { s.bonus = 1; s.lives++; S.events.push({ t: 'life', id: 1 }); }
   S.events.push({ t: 'cap', id: s.id, n: n, cells: cells, pct: n / S.seaTotal, combo: combo });
 }
 
@@ -1313,6 +1344,17 @@ function bounce(S, o, solid) {
 function solidForBall(S, x, y) { var cx = Math.floor(x), cy = Math.floor(y); if (!inB(S, cx, cy)) return true; return S.grid[cy * S.W + cx] !== SEA; }
 function solidForCrab(S, x, y) { var cx = Math.floor(x), cy = Math.floor(y); if (!inB(S, cx, cy)) return true; return S.grid[cy * S.W + cx] === SEA; }
 
+// endless: the longer a wave takes, the more creatures arrive
+function grow(S) {
+  S.gT = (S.gT == null ? S.cfg.grow : S.gT) - STEP; if (S.gT > 0 || (S.gN || 0) >= 4) return; S.gT = S.cfg.grow;
+  var R = S.rnd, p = S.snakes[0];
+  for (var k = 0; k < 80; k++) {
+    var x = 3 + R() * (S.W - 6), y = 3 + R() * (S.H - 6), ok = Math.hypot(x - p.x, y - p.y) > 9, i; if (!ok || solidForBall(S, x, y)) continue;
+    for (i = 0; i < p.trail.length; i += 2) if (Math.hypot(p.trail[i] % S.W - x, ((p.trail[i] / S.W) | 0) - y) < 5) { ok = false; break; }
+    if (!ok) continue; var a = (Math.floor(R() * 4) * 90 + 45) * Math.PI / 180, sp = S.cfg.ballSpeed;
+    S.balls.push({ x: x, y: y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, r: 0.48, big: false, ph: R() * 6 }); S.gN = (S.gN || 0) + 1; S.events.push({ t: 'grow', x: x, y: y }); return;
+  }
+}
 function moveBalls(S) {
   for (var i = 0; i < S.balls.length; i++) {
     var b = S.balls[i];
@@ -1603,7 +1645,22 @@ function makeBot(level, seed) {
     }
     s.want = d;
     if (s.ammoN > 0 && level >= 2 && s.cool <= 0) botShoot(S, s, level, R);
+    if (s.auto && s.wpN > 0 && s.wpCd <= 0 && s.dead <= 0) botWeapon(S, s, level, R);
   };
+}
+/* called once per cell: is this a good moment for the weapon it carries? */
+function botWeapon(S, s, level, R) {
+  if (S.t < 4 || R() > [0, 0, .08, .2, .4][level]) return;
+  var o = S.snakes.filter(function (q) { return q !== s && q.dead <= 0 && q.inv <= 0; })[0], hx = s.x + .5, hy = s.y + .5, od = o ? Math.hypot(o.x - s.x, o.y - s.y) : 99, sea = S.grid[idx(S, s.x, s.y)] === SEA, osea = o && o.trail.length > 0, bd = 99, i;
+  for (i = 0; i < S.balls.length; i++) { var b = S.balls[i]; if (!(b.gone > 0) && !(b.stun > 0)) bd = Math.min(bd, Math.hypot(b.x - hx, b.y - hy) - b.r); }
+  var w = s.wp, go = false;
+  if (w === 'missile') go = osea && o.trail.length >= 4 && od < 24;
+  else if (w === 'spin') go = (osea && od < 5) || (sea && bd < 3);
+  else if (w === 'shock') go = sea && s.trail.length > 2 && (bd < 3.2 || (osea && od < 4));
+  else if (w === 'mirror') go = sea && bd < 3.2;
+  else if (w === 'slow') go = (osea && o.trail.length >= 5) || (sea && s.trail.length > 6 && bd < 6);
+  else if (w === 'mine') go = !sea ? od < 12 : bd < 5 && s.trail.length < 3;
+  if (go) s.wpReq = true;
 }
 function homeAfter(S, s, path) { return []; }
 function botShoot(S, s, level, R) {
@@ -1742,12 +1799,13 @@ function drift(S, dt) {
   for (i = 0; i < S.snakes.length; i++) { var s = S.snakes[i]; if (s.moving && !(s.para > 0) && s.dead <= 0) s.acc = Math.min(0.95, s.acc + dt * s.speed); }
 }
 
-var API = { HZ: HZ, WPN: WPN, useWeapon: useWeapon, SEA: SEA, NEU: NEU, DX: DX, DY: DY, STEP: STEP, rng: rng, create: create, step: step, levelCfg: levelCfg, duelCfg: duelCfg, dailyCfg: dailyCfg, makeBot: makeBot, pct: pct, seaLeft: seaLeft, snap: snap, applySnap: applySnap, drift: drift };
+var API = { HZ: HZ, WPN: WPN, useWeapon: useWeapon, SEA: SEA, NEU: NEU, DX: DX, DY: DY, STEP: STEP, rng: rng, create: create, step: step, levelCfg: levelCfg, duelCfg: duelCfg, dailyCfg: dailyCfg, endlessCfg: endlessCfg, duoCfg: duoCfg, tutCfg: tutCfg, botArm: botArm, makeBot: makeBot, pct: pct, seaLeft: seaLeft, snap: snap, applySnap: applySnap, drift: drift };
 if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.SNE = API;
 })(this);
 </script>
 <script>var LANG = {
 he: {
+  play_end: "הישרדות", end_sub: "עד איזה גל תגיע?", end_rec: "שיא: גל {n}", end_desc: "גל אחרי גל, בלי סוף. כבוש 60% מהים ותעבור לגל הבא, בעולם אחר ועם יותר יצורים. אם תתעכב, יגיעו עוד. בכל גל חמישי מחכה בוס, וניצחון עליו נותן חיים.", end_best: "השיא שלך (גל)", end_title: "הגעת לגל {n}", wave: "גל {n}", wave_boss: "גל {n} — בוס!", t_grow: "⚠️ הגיע עוד יצור!", play_duo: "שניים בטלפון", duo_sub: "על אותו מסך", duo_desc: "שימו את הטלפון ביניכם. שחקן 1 מחליק בחצי התחתון, שחקן 2 בחצי העליון. שלוש דקות, חמישה חיים לכל אחד, ומי שכובש יותר מנצח.", duo_top: "למעלה", duo_bot: "למטה", duo_h1: "שחקן 1: החלק בחצי הזה", duo_h2: "שחקן 2: החלק בחצי הזה", duo_hs: "הקשה = עצירה על היבשה", duo_win: "שחקן {n} ניצח!", duo_change: "החלפת נחש או נשק", pl: "שחקן {n}", foe_arm: "🚀 היריב חמוש: {w}", duel_arm: "מרמת בינוני ומעלה היריב מגיע עם נשק, אחר בכל קרב.", co1: "החלק ימינה או שמאלה כדי לזחול על היבשה", co2: "עכשיו החלק אל תוך הים. הזנב נמשך אחריך", co3: "חזור ליבשה, וכל מה שסגרת יהיה שלך", co4: "היצור התעורר! סגור עוד שטח, בלי שהוא ייגע בך או בזנב", co5: "קח את בקבוק הארס שצף בים", co6: "לחץ על הכפתור הזוהר כדי לירות", co7: "מעולה! כבוש עוד קצת כדי לחשוף את התמונה", co_die: "קורה! על היבשה היצור לא יכול לגעת בך", co_end: "אתה מוכן!", co_endb: "בכל שלב מחכה תמונה אחרת, ובכל עולם חוק חדש.", co_go: "בוא נתרגל", a_wave5: "שורד", a_wave5_d: "עבור 5 גלים בהישרדות", a_wave10: "בלתי ניתן לעצירה", a_wave10_d: "עבור 10 גלים בהישרדות", r12: "הישרדות: גלים בלי סוף, בוס בכל גל חמישי. שניים בטלפון: כל שחקן מחליק בחצי שלו.",
   wc_rule: "החוק של העולם", wc_boss: "הבוס של העולם", wc_go: "קדימה!", wc_all: "חוק מיוחד לכל עולם", wc_bossall: "לכל בוס יש התקפה משלו, ותמיד יש אזהרה קצרה לפניה.", hz_storm: "🌪️ סופת חול מתקרבת!", hz_dark: "🌑 החושך יורד…", hz_soul: "🔥 נשמה דולקת על הזנב — חזור ליבשה!", hz_spore: "🍄 היצורים קפאו מהנבגים!", hz_uproot: "🌿 עקרת צמח טורף! ‎+300", h1t: "סופת חול", h1d: "מדי פעם סופה חוצה את הלוח מלמעלה למטה. מי שבתוכה — אתה והיצורים — זז לאט, וכמעט לא רואים כלום.", h2t: "צמחים טורפים", h2d: "צמחים בים נפתחים ונסגרים. פתוח = נושך, גם את הזנב. סגור = אפשר לעבור. כבוש את השטח שלהם ותקבל ‎300 נקודות.", h3t: "חושך", h3d: "החושך יורד לכמה שניות ורואים רק מסביב לראש. חפש את העיניים האדומות — שם מסתתרים היצורים.", h4t: "פטריות נבגים", h4d: "עבור עם הראש על פטרייה זוהרת והיא תתפוצץ: כל היצורים מסביב קופאים לכמה שניות.", h5t: "קרח חלק", h5d: "על הקרח הלבן מחליקים מהר ואי אפשר לפנות עד שיוצאים ממנו. תכנן את הפנייה מראש.", h6t: "התפרצויות", h6d: "עיגול אדום מתמלא = לבה עומדת להתפרץ שם. צא משם עם הראש וגם עם הזנב. על היבשה אתה מוגן.", h7t: "זרמים", h7d: "הזרמים דוחפים את היצורים הצידה. עם הזרם אתה מהיר, נגדו אתה איטי.", h8t: "ברקים", h8d: "פס צהוב מהבהב = ברק עומד להכות לאורכו. בים הוא משתק אותך, אבל גם את היצורים.", h9t: "נשמות רודפות", h9d: "כשהזנב שלך ארוך, נשמה בוערת רצה עליו לכיוון הראש. סגור את השטח לפני שהיא מגיעה.", b1t: "נחש הקוברה", b1d: "יורק שלושה כדורי ארס במניפה. עמוד בין הכדורים או חזור ליבשה.", b2t: "האנקונדה", b2d: "רועדת לרגע — ואז מסתערת בכל הכוח על הזנב שלך. אל תשאיר זנב ארוך.", b3t: "נחש הרוחות", b3d: "נעלם ומופיע במקום אחר. ברגע שהוא מתכווץ — הוא עומד לקפוץ.", b4t: "נחש היער", b4d: "מצמיח צמחים טורפים לידך. הם נעלמים אחרי כמה שניות.", b5t: "נחש הקרח", b5d: "יורק שמונה כדורי ארס לכל הכיוונים בבת אחת. הם איטיים — עבור ביניהם.", b6t: "נחש הלבה", b6d: "מפוצץ לבה מתחת לרגליים שלך. ראית עיגול אדום? זוז מיד.", b7t: "נחש הים", b7d: "מזמין דגים קטנים שרודפים איתו. הם נעלמים אחרי כמה שניות.", b8t: "נחש הסערה", b8d: "מכוון שני ברקים בדיוק למקום שלך. צא מהצלב הצהוב.", b9t: "שליט השאול", b9d: "יודע את ההתקפות של האחרים: ארס, לבה, טבעת וברקים. בהצלחה!",
   on_keep: "אחרי ששלחת את ההזמנה חזור לכאן. החבר מתחבר כשהמשחק פתוח אצלך על המסך.", on_search: "מחפשים את החדר… בדוק שהקוד נכון, ובקש מהחבר שהמשחק יהיה פתוח אצלו על המסך. נתחבר לבד.", on_slow: "החדר נמצא, אבל הרשת לא נותנת לטלפונים להתחבר ישירות. נסו ששניכם תהיו על Wi-Fi.", on_net: "אין כרגע קשר לשרת החיבור. ממשיכים לנסות…", on_relay: "מחוברים דרך שרת ביניים, כי הרשת לא מאפשרת חיבור ישיר", v_relay: "בחיבור הזה הקול עובד כמו ווקי-טוקי: לחץ, דבר ושחרר, והחבר ישמע מיד אחרי", v_rec: "מקליט… שחררו כדי לשלוח", v_rec2: "מקליט… הקישו שוב על 🎙 כדי לשלוח", v_sending: "שולח את הקול…", v_heard: "{n} שומע אותך", v_low: "הקול הגיע, אבל כמעט לא שומעים. דברו קרוב יותר לטלפון", v_wait: "הקול הגיע. {n} צריך להקיש על המסך כדי לשמוע", v_fail: "הקול לא הגיע. נסו שוב", v_how: "לחיצה ארוכה: דברו ושחררו. הקשה קצרה: מתחילים להקליט, והקשה נוספת שולחת.", on_ver2: "לשניכם צריכה להיות אותה גרסה של המשחק. סגרו ופתחו אותו מחדש כדי לעדכן", play_now: "שחק", map: "מפת העולמות", next_lv: "השלב הבא", tab_up: "שדרוגים", retry_s: "שוב", upd_note: "גרסה 1.0 · לוח תלת־ממדי",
   s_view: 'תצוגה', view_3d: 'תלת־ממד', view_2d: 'רגילה', to_3d: 'עבור לתלת־ממד', to_2d: 'עבור לתצוגה רגילה',
@@ -1799,6 +1857,7 @@ he: {
   daily_res: 'אתגר יומי', new_skin: 'נחש חדש נפתח: {s}!', time_left: 'זמן', lives: 'חיים'
 },
 en: {
+  play_end: "Survival", end_sub: "What wave can you reach?", end_rec: "Best: wave {n}", end_desc: "Wave after wave, no end. Capture 60% of the sea to reach the next wave, in another world and with more creatures. Take too long and even more arrive. Every fifth wave is a boss, and beating it gives you a life.", end_best: "Your best (wave)", end_title: "You reached wave {n}", wave: "Wave {n}", wave_boss: "Wave {n}: boss!", t_grow: "⚠️ Another creature arrived!", play_duo: "Two players", duo_sub: "On one phone", duo_desc: "Put the phone between you. Player 1 swipes on the bottom half, player 2 on the top half. Three minutes, five lives each, and whoever captures more wins.", duo_top: "top", duo_bot: "bottom", duo_h1: "Player 1: swipe on this half", duo_h2: "Player 2: swipe on this half", duo_hs: "Tap = stop on land", duo_win: "Player {n} wins!", duo_change: "Change snake or weapon", pl: "Player {n}", foe_arm: "🚀 Rival's weapon: {w}", duel_arm: "From Medium up, the rival brings a weapon, a different one each fight.", co1: "Swipe right or left to crawl along the land", co2: "Now swipe into the sea. Your tail follows you", co3: "Go back to land, and all you closed off is yours", co4: "The creature woke up! Close more area without it touching you or your tail", co5: "Grab the venom bottle floating in the sea", co6: "Press the glowing button to shoot", co7: "Great! Capture a little more to reveal the picture", co_die: "It happens! On land the creature can't touch you", co_end: "You're ready!", co_endb: "Each level hides a different picture, and each world has a new rule.", co_go: "Let's practise", a_wave5: "Survivor", a_wave5_d: "Clear 5 waves in Survival", a_wave10: "Unstoppable", a_wave10_d: "Clear 10 waves in Survival", r12: "Survival: endless waves with a boss every fifth one. Two players: each swipes on their own half.",
   wc_rule: "World rule", wc_boss: "World boss", wc_go: "Let's go!", wc_all: "A special rule in every world", wc_bossall: "Every boss has its own attack — always with a short warning.", hz_storm: "🌪️ Sandstorm coming!", hz_dark: "🌑 Darkness falls…", hz_soul: "🔥 A soul is burning along your tail — get to land!", hz_spore: "🍄 The spores stunned the creatures!", hz_uproot: "🌿 Plant uprooted! +300", h1t: "Sandstorm", h1d: "Now and then a storm crosses the board from top to bottom. Everyone inside it, you and the creatures, moves slowly and can hardly see.", h2t: "Carnivorous plants", h2d: "Plants in the sea open and close. Open = they bite, your tail too. Closed = safe to pass. Capture their area for 300 points.", h3t: "Darkness", h3d: "It goes dark for a few seconds and you only see around your head. Look for the red eyes: that is where the creatures hide.", h4t: "Spore mushrooms", h4d: "Run your head over a glowing mushroom and it bursts: all creatures nearby freeze for a few seconds.", h5t: "Slippery ice", h5d: "On white ice you slide fast and can't turn until you leave it. Plan your turn ahead.", h6t: "Eruptions", h6d: "A red circle filling up = lava is about to burst there. Get your head and tail out. On land you are safe.", h7t: "Currents", h7d: "Currents push the creatures sideways. With the current you are fast, against it you are slow.", h8t: "Lightning", h8d: "A flashing yellow strip = lightning will strike along it. At sea it paralyses you, but the creatures too.", h9t: "Chasing souls", h9d: "When your tail is long, a burning soul runs along it toward your head. Close the area before it gets there.", b1t: "The Cobra", b1d: "Spits three venom balls in a fan. Stand between them or go back to land.", b2t: "The Anaconda", b2d: "Shakes for a moment, then charges your tail at full force. Don't leave a long tail.", b3t: "The Ghost Snake", b3d: "Vanishes and appears somewhere else. When it shrinks, it is about to jump.", b4t: "The Forest Snake", b4d: "Grows carnivorous plants near you. They fade after a few seconds.", b5t: "The Ice Snake", b5d: "Spits eight venom balls in every direction at once. They are slow, so slip between them.", b6t: "The Lava Snake", b6d: "Makes lava burst right under you. See a red circle? Move at once.", b7t: "The Sea Snake", b7d: "Calls small fish to help it. They vanish after a few seconds.", b8t: "The Storm Snake", b8d: "Aims two lightning bolts exactly at you. Get out of the yellow cross.", b9t: "Ruler of the Underworld", b9d: "Knows the others' attacks: venom, lava, ring and lightning. Good luck!",
   on_keep: "After sending the invite, come back here. Your friend connects while the game is on your screen.", on_search: "Looking for the room… Check the code, and ask your friend to have the game open on the screen. We’ll connect by ourselves.", on_slow: "The room was found, but the network blocks a direct connection. Try with both phones on Wi-Fi.", on_net: "Can’t reach the connection server right now. Still trying…", on_relay: "Connected through a relay server, because the network does not allow a direct link", v_relay: "On this connection voice works like a walkie-talkie: hold, talk, let go, and your friend hears it right after", v_rec: "Recording… let go to send", v_rec2: "Recording… tap 🎙 again to send", v_sending: "Sending your voice…", v_heard: "{n} hears you", v_low: "It arrived but is almost silent. Speak closer to the phone", v_wait: "It arrived. {n} has to tap the screen to hear it", v_fail: "Your voice did not get through. Try again", v_how: "Hold, talk and let go. Or tap to start recording and tap again to send.", on_ver2: "You both need the same version of the game. Close it and open it again to update", play_now: "Play", map: "World map", next_lv: "Next level", tab_up: "Upgrades", retry_s: "Again", upd_note: "Version 1.0 · 3D board",
   s_view: 'View', view_3d: '3D', view_2d: 'Classic', to_3d: 'Switch to 3D', to_2d: 'Switch to classic view',
@@ -1850,6 +1909,7 @@ en: {
   daily_res: 'Daily challenge', new_skin: 'New snake unlocked: {s}!', time_left: 'Time', lives: 'Lives'
 },
 ru: {
+  play_end: "Выживание", end_sub: "До какой волны дойдёшь?", end_rec: "Рекорд: волна {n}", end_desc: "Волна за волной без конца. Захвати 60% моря и перейди к следующей волне: другой мир и больше существ. Если медлить, придут ещё. Каждая пятая волна — босс, победа над ним даёт жизнь.", end_best: "Твой рекорд (волна)", end_title: "Ты дошёл до волны {n}", wave: "Волна {n}", wave_boss: "Волна {n}: босс!", t_grow: "⚠️ Пришло ещё одно существо!", play_duo: "Вдвоём", duo_sub: "На одном телефоне", duo_desc: "Положите телефон между вами. Игрок 1 водит по нижней половине, игрок 2 — по верхней. Три минуты, по пять жизней, побеждает тот, кто захватит больше.", duo_top: "сверху", duo_bot: "снизу", duo_h1: "Игрок 1: води по этой половине", duo_h2: "Игрок 2: води по этой половине", duo_hs: "Касание — стоп на суше", duo_win: "Игрок {n} победил!", duo_change: "Сменить змею или оружие", pl: "Игрок {n}", foe_arm: "🚀 Оружие соперника: {w}", duel_arm: "Со среднего уровня соперник приходит с оружием, каждый раз новым.", co1: "Проведи вправо или влево, чтобы ползти по суше", co2: "Теперь проведи в море. Хвост тянется за тобой", co3: "Вернись на сушу — всё, что ты замкнул, станет твоим", co4: "Существо проснулось! Замкни ещё участок, чтобы оно не коснулось тебя и хвоста", co5: "Возьми бутылку яда, которая плавает в море", co6: "Нажми светящуюся кнопку, чтобы выстрелить", co7: "Отлично! Захвати ещё немного и открой картину", co_die: "Бывает! На суше существо тебя не тронет", co_end: "Ты готов!", co_endb: "На каждом уровне своя картина, а в каждом мире новое правило.", co_go: "Потренируемся", a_wave5: "Выживший", a_wave5_d: "Пройди 5 волн в Выживании", a_wave10: "Неудержимый", a_wave10_d: "Пройди 10 волн в Выживании", r12: "Выживание: бесконечные волны, каждая пятая — босс. Вдвоём: каждый водит по своей половине.",
   wc_rule: "Правило мира", wc_boss: "Босс мира", wc_go: "Вперёд!", wc_all: "Особое правило в каждом мире", wc_bossall: "У каждого босса своя атака — и всегда есть короткое предупреждение.", hz_storm: "🌪️ Идёт песчаная буря!", hz_dark: "🌑 Опускается тьма…", hz_soul: "🔥 Душа горит на хвосте — скорее на сушу!", hz_spore: "🍄 Споры оглушили существ!", hz_uproot: "🌿 Растение вырвано! +300", h1t: "Песчаная буря", h1d: "Иногда буря проходит по полю сверху вниз. Все внутри неё, и ты, и существа, движутся медленно и почти ничего не видно.", h2t: "Хищные растения", h2d: "Растения в море открываются и закрываются. Открыто — кусают, и хвост тоже. Закрыто — можно пройти. Захвати их участок и получи 300 очков.", h3t: "Тьма", h3d: "На несколько секунд темнеет, видно только вокруг головы. Ищи красные глаза: там прячутся существа.", h4t: "Грибы со спорами", h4d: "Проведи голову по светящемуся грибу, и он лопнет: все существа рядом замрут на несколько секунд.", h5t: "Скользкий лёд", h5d: "По белому льду скользишь быстро и не можешь повернуть, пока не съедешь. Планируй поворот заранее.", h6t: "Извержения", h6d: "Красный круг заполняется — там сейчас вырвется лава. Убери голову и хвост. На суше ты в безопасности.", h7t: "Течения", h7d: "Течения сносят существ в сторону. По течению ты быстрый, против — медленный.", h8t: "Молнии", h8d: "Мигающая жёлтая полоса — вдоль неё ударит молния. В море она парализует тебя, но и существ тоже.", h9t: "Души-преследователи", h9d: "Когда хвост длинный, по нему к голове бежит горящая душа. Замкни участок раньше.", b1t: "Кобра", b1d: "Плюёт тремя шарами яда веером. Встань между ними или вернись на сушу.", b2t: "Анаконда", b2d: "Дрожит мгновение, а потом изо всех сил бросается на твой хвост. Не оставляй длинный хвост.", b3t: "Призрачный змей", b3d: "Исчезает и появляется в другом месте. Если он сжимается — сейчас прыгнет.", b4t: "Лесной змей", b4d: "Выращивает рядом с тобой хищные растения. Через несколько секунд они исчезают.", b5t: "Ледяной змей", b5d: "Плюёт восемью шарами яда сразу во все стороны. Они медленные — проскользни между ними.", b6t: "Лавовый змей", b6d: "Взрывает лаву прямо под тобой. Видишь красный круг? Сразу уходи.", b7t: "Морской змей", b7d: "Зовёт на помощь маленьких рыб. Через несколько секунд они исчезают.", b8t: "Грозовой змей", b8d: "Направляет две молнии точно в тебя. Уходи с жёлтого креста.", b9t: "Владыка преисподней", b9d: "Знает чужие атаки: яд, лаву, кольцо и молнии. Удачи!",
   on_keep: "Отправив приглашение, вернись сюда. Друг подключится, пока игра открыта на твоём экране.", on_search: "Ищем комнату… Проверь код и попроси друга открыть игру на экране. Подключимся сами.", on_slow: "Комната найдена, но сеть не даёт соединиться напрямую. Попробуйте оба через Wi-Fi.", on_net: "Нет связи с сервером. Пробуем ещё…", on_relay: "Соединение через промежуточный сервер: сеть не даёт прямую связь", v_relay: "Здесь голос как рация: удерживай, говори, отпусти, и друг сразу услышит", v_rec: "Запись… отпусти, чтобы отправить", v_rec2: "Запись… нажми 🎙 ещё раз, чтобы отправить", v_sending: "Отправка голоса…", v_heard: "{n} тебя слышит", v_low: "Дошло, но почти не слышно. Говори ближе к телефону", v_wait: "Дошло. {n}: нужно коснуться экрана, чтобы услышать", v_fail: "Голос не дошёл. Попробуй ещё раз", v_how: "Удерживай, говори и отпусти. Или нажми для записи и ещё раз для отправки.", on_ver2: "Нужна одинаковая версия игры. Закройте и откройте её снова, чтобы обновить", play_now: "Играть", map: "Карта миров", next_lv: "Следующий уровень", tab_up: "Улучшения", retry_s: "Ещё раз", upd_note: "Версия 1.0 · 3D-поле",
   s_view: 'Вид', view_3d: '3D', view_2d: 'Классика', to_3d: 'Включить 3D', to_2d: 'Классический вид',
@@ -1901,6 +1961,7 @@ ru: {
   daily_res: 'Задание дня', new_skin: 'Новая змея: {s}!', time_left: 'Время', lives: 'Жизни'
 },
 es: {
+  play_end: "Supervivencia", end_sub: "¿A qué oleada llegarás?", end_rec: "Récord: oleada {n}", end_desc: "Oleada tras oleada, sin fin. Conquista el 60% del mar para pasar a la siguiente, en otro mundo y con más criaturas. Si tardas, llegan más. Cada quinta oleada hay un jefe, y vencerlo te da una vida.", end_best: "Tu récord (oleada)", end_title: "Llegaste a la oleada {n}", wave: "Oleada {n}", wave_boss: "Oleada {n}: ¡jefe!", t_grow: "⚠️ ¡Llegó otra criatura!", play_duo: "Dos jugadores", duo_sub: "En un teléfono", duo_desc: "Poned el teléfono entre los dos. El jugador 1 desliza en la mitad de abajo y el 2 en la de arriba. Tres minutos, cinco vidas cada uno, y gana quien conquiste más.", duo_top: "arriba", duo_bot: "abajo", duo_h1: "Jugador 1: desliza en esta mitad", duo_h2: "Jugador 2: desliza en esta mitad", duo_hs: "Toca = parar en tierra", duo_win: "¡Gana el jugador {n}!", duo_change: "Cambiar serpiente o arma", pl: "Jugador {n}", foe_arm: "🚀 Arma del rival: {w}", duel_arm: "Desde el nivel medio, el rival trae un arma, distinta en cada combate.", co1: "Desliza a la derecha o izquierda para reptar por tierra", co2: "Ahora desliza hacia el mar. La cola te sigue", co3: "Vuelve a tierra y todo lo que cerraste será tuyo", co4: "¡La criatura despertó! Cierra más zona sin que te toque a ti ni a tu cola", co5: "Coge la botella de veneno que flota en el mar", co6: "Pulsa el botón brillante para disparar", co7: "¡Genial! Conquista un poco más para descubrir la imagen", co_die: "¡Pasa! En tierra la criatura no puede tocarte", co_end: "¡Estás listo!", co_endb: "Cada nivel esconde otra imagen y cada mundo tiene una regla nueva.", co_go: "A practicar", a_wave5: "Superviviente", a_wave5_d: "Supera 5 oleadas en Supervivencia", a_wave10: "Imparable", a_wave10_d: "Supera 10 oleadas en Supervivencia", r12: "Supervivencia: oleadas sin fin con un jefe cada cinco. Dos jugadores: cada uno desliza en su mitad.",
   wc_rule: "Regla del mundo", wc_boss: "Jefe del mundo", wc_go: "¡Vamos!", wc_all: "Una regla especial en cada mundo", wc_bossall: "Cada jefe tiene su propio ataque, siempre con un breve aviso.", hz_storm: "🌪️ ¡Se acerca una tormenta de arena!", hz_dark: "🌑 Cae la oscuridad…", hz_soul: "🔥 Un alma arde por tu cola: ¡vuelve a tierra!", hz_spore: "🍄 ¡Las esporas aturdieron a las criaturas!", hz_uproot: "🌿 ¡Planta arrancada! +300", h1t: "Tormenta de arena", h1d: "De vez en cuando una tormenta cruza el tablero de arriba abajo. Dentro, tú y las criaturas vais lentos y casi no se ve nada.", h2t: "Plantas carnívoras", h2d: "Las plantas del mar se abren y se cierran. Abierta = muerde, también la cola. Cerrada = puedes pasar. Conquista su zona y gana 300 puntos.", h3t: "Oscuridad", h3d: "Oscurece unos segundos y solo ves alrededor de tu cabeza. Busca los ojos rojos: ahí se esconden las criaturas.", h4t: "Setas de esporas", h4d: "Pasa la cabeza por una seta brillante y estallará: las criaturas cercanas se paralizan unos segundos.", h5t: "Hielo resbaladizo", h5d: "Sobre el hielo blanco resbalas rápido y no puedes girar hasta salir. Planea el giro antes.", h6t: "Erupciones", h6d: "Un círculo rojo que se llena = va a brotar lava ahí. Saca la cabeza y la cola. En tierra estás a salvo.", h7t: "Corrientes", h7d: "Las corrientes empujan a las criaturas de lado. A favor vas rápido, en contra vas lento.", h8t: "Rayos", h8d: "Una franja amarilla que parpadea = caerá un rayo a lo largo. En el mar te paraliza, pero también a las criaturas.", h9t: "Almas perseguidoras", h9d: "Con la cola larga, un alma ardiente corre por ella hacia tu cabeza. Cierra la zona antes de que llegue.", b1t: "La cobra", b1d: "Escupe tres bolas de veneno en abanico. Ponte entre ellas o vuelve a tierra.", b2t: "La anaconda", b2d: "Tiembla un momento y luego embiste tu cola con toda su fuerza. No dejes una cola larga.", b3t: "La serpiente fantasma", b3d: "Desaparece y aparece en otro lugar. Cuando se encoge, está a punto de saltar.", b4t: "La serpiente del bosque", b4d: "Hace crecer plantas carnívoras cerca de ti. Desaparecen en unos segundos.", b5t: "La serpiente de hielo", b5d: "Escupe ocho bolas de veneno en todas direcciones. Son lentas: pasa entre ellas.", b6t: "La serpiente de lava", b6d: "Hace estallar lava justo debajo de ti. ¿Ves un círculo rojo? Muévete ya.", b7t: "La serpiente marina", b7d: "Llama a pececillos para ayudarla. Desaparecen en unos segundos.", b8t: "La serpiente de la tormenta", b8d: "Apunta dos rayos justo hacia ti. Sal de la cruz amarilla.", b9t: "Señor del inframundo", b9d: "Conoce los ataques de los demás: veneno, lava, anillo y rayos. ¡Suerte!",
   on_keep: "Tras enviar la invitación, vuelve aquí. Tu amigo se conecta con el juego abierto en tu pantalla.", on_search: "Buscando la sala… Revisa el código y pide a tu amigo que tenga el juego abierto en pantalla. Nos conectaremos solos.", on_slow: "La sala existe, pero la red impide la conexión directa. Probad los dos con Wi-Fi.", on_net: "No hay conexión con el servidor. Seguimos intentando…", on_relay: "Conectados por un servidor intermedio: la red no permite la conexión directa", v_relay: "En esta conexión la voz va como un walkie-talkie: mantén, habla y suelta, y tu amigo lo oye enseguida", v_rec: "Grabando… suelta para enviar", v_rec2: "Grabando… toca 🎙 otra vez para enviar", v_sending: "Enviando tu voz…", v_heard: "{n} te oye", v_low: "Llegó, pero casi no se oye. Habla más cerca del móvil", v_wait: "Llegó. {n} debe tocar la pantalla para oírlo", v_fail: "Tu voz no llegó. Inténtalo de nuevo", v_how: "Mantén, habla y suelta. O toca para grabar y toca otra vez para enviar.", on_ver2: "Los dos necesitáis la misma versión. Cerrad el juego y abridlo de nuevo para actualizar", play_now: "Jugar", map: "Mapa de mundos", next_lv: "Siguiente nivel", tab_up: "Mejoras", retry_s: "Otra vez", upd_note: "Versión 1.0 · tablero 3D",
   s_view: 'Vista', view_3d: '3D', view_2d: 'Clásica', to_3d: 'Cambiar a 3D', to_2d: 'Vista clásica',
@@ -1952,6 +2013,7 @@ es: {
   daily_res: 'Reto diario', new_skin: 'Nueva serpiente: {s}!', time_left: 'Tiempo', lives: 'Vidas'
 },
 ar: {
+  play_end: "البقاء", end_sub: "إلى أي موجة ستصل؟", end_rec: "الرقم القياسي: موجة {n}", end_desc: "موجة بعد موجة بلا نهاية. احتل 60% من البحر لتنتقل إلى الموجة التالية، في عالم آخر ومع كائنات أكثر. إن تأخرت سيصل المزيد. كل موجة خامسة فيها زعيم، والفوز عليه يمنحك حياة.", end_best: "رقمك القياسي (موجة)", end_title: "وصلت إلى الموجة {n}", wave: "الموجة {n}", wave_boss: "الموجة {n}: زعيم!", t_grow: "⚠️ وصل كائن آخر!", play_duo: "لاعبان", duo_sub: "على هاتف واحد", duo_desc: "ضعا الهاتف بينكما. اللاعب 1 يسحب في النصف السفلي واللاعب 2 في النصف العلوي. ثلاث دقائق، خمس حيوات لكل لاعب، ومن يحتل أكثر يفوز.", duo_top: "أعلى", duo_bot: "أسفل", duo_h1: "اللاعب 1: اسحب في هذا النصف", duo_h2: "اللاعب 2: اسحب في هذا النصف", duo_hs: "النقر = توقف على اليابسة", duo_win: "فاز اللاعب {n}!", duo_change: "تغيير الأفعى أو السلاح", pl: "اللاعب {n}", foe_arm: "🚀 سلاح الخصم: {w}", duel_arm: "من المستوى المتوسط فما فوق يأتي الخصم بسلاح مختلف في كل معركة.", co1: "اسحب يمينًا أو يسارًا لتزحف على اليابسة", co2: "الآن اسحب نحو البحر. ذيلك يتبعك", co3: "عد إلى اليابسة، وكل ما أغلقته يصبح لك", co4: "استيقظ الكائن! أغلق منطقة أخرى دون أن يلمسك أو يلمس ذيلك", co5: "التقط زجاجة السم العائمة في البحر", co6: "اضغط الزر المتوهج لتطلق", co7: "رائع! احتل قليلًا بعد لتكشف الصورة", co_die: "يحدث ذلك! على اليابسة لا يستطيع الكائن لمسك", co_end: "أنت جاهز!", co_endb: "في كل مرحلة صورة مختلفة، وفي كل عالم قانون جديد.", co_go: "هيا نتدرب", a_wave5: "ناجٍ", a_wave5_d: "اجتز 5 موجات في البقاء", a_wave10: "لا يمكن إيقافه", a_wave10_d: "اجتز 10 موجات في البقاء", r12: "البقاء: موجات بلا نهاية وزعيم كل خمس موجات. لاعبان: كل لاعب يسحب في نصفه.",
   wc_rule: "قانون العالم", wc_boss: "زعيم العالم", wc_go: "هيا!", wc_all: "قانون خاص في كل عالم", wc_bossall: "لكل زعيم هجومه الخاص، ودائمًا مع تحذير قصير قبله.", hz_storm: "🌪️ عاصفة رملية قادمة!", hz_dark: "🌑 الظلام يهبط…", hz_soul: "🔥 روح تحترق على ذيلك — عد إلى اليابسة!", hz_spore: "🍄 الأبواغ شلّت الكائنات!", hz_uproot: "🌿 اقتلعت نبتة! ‎+300", h1t: "عاصفة رملية", h1d: "من حين لآخر تعبر عاصفة اللوح من الأعلى إلى الأسفل. كل من بداخلها، أنت والكائنات، يتحرك ببطء ولا يكاد يرى شيئًا.", h2t: "نباتات آكلة", h2d: "نباتات في البحر تنفتح وتنغلق. مفتوحة = تعض، حتى ذيلك. مغلقة = يمكنك المرور. احتل منطقتها لتربح 300 نقطة.", h3t: "ظلام", h3d: "يحل الظلام لثوانٍ ولا ترى إلا حول رأسك. ابحث عن العيون الحمراء: هناك تختبئ الكائنات.", h4t: "فطر الأبواغ", h4d: "مرّ برأسك على فطر متوهج فينفجر: كل الكائنات القريبة تتجمد لثوانٍ.", h5t: "جليد زلق", h5d: "على الجليد الأبيض تنزلق بسرعة ولا يمكنك الانعطاف حتى تخرج منه. خطط لانعطافك مسبقًا.", h6t: "ثورات بركانية", h6d: "دائرة حمراء تمتلئ = ستنفجر الحمم هناك. أخرج رأسك وذيلك. على اليابسة أنت بأمان.", h7t: "تيارات", h7d: "التيارات تدفع الكائنات جانبًا. مع التيار أنت سريع، وضده بطيء.", h8t: "صواعق", h8d: "شريط أصفر وامض = ستضرب صاعقة على طوله. في البحر تشلّك، لكنها تشلّ الكائنات أيضًا.", h9t: "أرواح مطاردة", h9d: "عندما يطول ذيلك تركض عليه روح مشتعلة نحو رأسك. أغلق المنطقة قبل أن تصل.", b1t: "الكوبرا", b1d: "تبصق ثلاث كرات سم على شكل مروحة. قف بينها أو عد إلى اليابسة.", b2t: "الأناكوندا", b2d: "ترتجف لحظة ثم تنقض بكل قوتها على ذيلك. لا تترك ذيلًا طويلًا.", b3t: "أفعى الأشباح", b3d: "تختفي وتظهر في مكان آخر. عندما تنكمش فهي على وشك القفز.", b4t: "أفعى الغابة", b4d: "تُنبت نباتات آكلة بالقرب منك. تختفي بعد ثوانٍ.", b5t: "أفعى الجليد", b5d: "تبصق ثماني كرات سم في كل الاتجاهات دفعة واحدة. إنها بطيئة، مرّ بينها.", b6t: "أفعى الحمم", b6d: "تفجر الحمم تحتك مباشرة. رأيت دائرة حمراء؟ تحرك فورًا.", b7t: "أفعى البحر", b7d: "تستدعي أسماكًا صغيرة لمساعدتها. تختفي بعد ثوانٍ.", b8t: "أفعى العاصفة", b8d: "توجّه صاعقتين نحوك تمامًا. اخرج من الصليب الأصفر.", b9t: "سيد العالم السفلي", b9d: "يعرف هجمات الآخرين: السم والحمم والحلقة والصواعق. حظًا سعيدًا!",
   on_keep: "بعد إرسال الدعوة ارجع إلى هنا. يتصل صديقك عندما تكون اللعبة مفتوحة على شاشتك.", on_search: "نبحث عن الغرفة… تحقق من الرمز واطلب من صديقك فتح اللعبة على الشاشة. سنتصل تلقائيًا.", on_slow: "وُجدت الغرفة لكن الشبكة تمنع الاتصال المباشر. جرّبا كلاكما عبر Wi-Fi.", on_net: "لا اتصال بالخادم الآن. نواصل المحاولة…", on_relay: "متصلان عبر خادم وسيط لأن الشبكة لا تسمح باتصال مباشر", v_relay: "في هذا الاتصال يعمل الصوت كجهاز لاسلكي: اضغط وتحدث ثم اترك، فيسمعك صديقك بعدها", v_rec: "جارٍ التسجيل… ارفع إصبعك للإرسال", v_rec2: "جارٍ التسجيل… انقر 🎙 مرة أخرى للإرسال", v_sending: "جارٍ إرسال صوتك…", v_heard: "{n} يسمعك", v_low: "وصل الصوت لكنه شبه صامت. تحدث أقرب إلى الهاتف", v_wait: "وصل الصوت. على {n} لمس الشاشة لسماعه", v_fail: "لم يصل صوتك. حاول مرة أخرى", v_how: "اضغط مطولًا وتحدث ثم ارفع إصبعك. أو انقر للتسجيل ثم انقر للإرسال.", on_ver2: "يجب أن تكون لديكما النسخة نفسها. أغلقا اللعبة وافتحاها من جديد للتحديث", play_now: "العب", map: "خريطة العوالم", next_lv: "المستوى التالي", tab_up: "ترقيات", retry_s: "مرة أخرى", upd_note: "الإصدار 1.0 · لوحة ثلاثية الأبعاد",
   s_view: 'العرض', view_3d: 'ثلاثي الأبعاد', view_2d: 'عادي', to_3d: 'التبديل إلى ثلاثي الأبعاد', to_2d: 'العرض العادي',
@@ -2008,7 +2070,7 @@ ar: {
 <script>/* SnakeNest app shell + renderer */
 (function () {
 'use strict';
-var APP_VERSION = '1.1.0';
+var APP_VERSION = '1.2.0';
 var E = window.SNE;
 var $ = function (id) { return document.getElementById(id); };
 var KEY = 'sk_data';
@@ -2022,7 +2084,7 @@ var store = {
 };
 function defData() {
   return { v: 1, stars: {}, skin: 'green', set: { lang: 'he', theme: 'gold', sound: true, music: true, vib: true, ctrl: 'swipe', view: '3d', name: '' }, pics: {}, best: {}, coins: 0, up: {}, ach: {}, wpn: {}, wsel: '',
-    daily: { date: 0, done: false, best: 0, streak: 0, last: 0 }, duel: { 1: 0, 2: 0, 3: 0, 4: 0 }, duelSel: 2, stats: { games: 0, cuts: 0, caps: 0, bigCap: 0, maxCombo: 0, paras: 0, shots: 0, items: 0, bossW: {}, clean: 0, earned: 0 }, tut: false };
+    daily: { date: 0, done: false, best: 0, streak: 0, last: 0 }, duel: { 1: 0, 2: 0, 3: 0, 4: 0 }, duelSel: 2, stats: { games: 0, cuts: 0, caps: 0, bigCap: 0, maxCombo: 0, paras: 0, shots: 0, items: 0, bossW: {}, clean: 0, earned: 0 }, tut: false, endW: 0, duo: { s: ['green', 'coral'], w: ['missile', 'missile'] } };
 }
 var D = defData();
 try { var raw = store.get(KEY); if (raw) { var p = JSON.parse(raw); if (p && p.v === 1) D = merge(defData(), p); } } catch (e) {}
@@ -2070,7 +2132,7 @@ window.addEventListener('popstate', function () {
   if (hist.ignore > 0) { hist.ignore--; return; }
   hist.guard = false; goBack(); syncHistory();
 });
-var SCREEN_NAMES = { shop: 'sh_title', ach: 'ach_title', online: 'play_online', gallery: 'gallery', home: 'home', levels: 'play_levels', duel: 'play_duel', daily: 'play_daily', skins: 'skins', rules: 'howto', settings: 'settings', about: 'about', game: 'home' };
+var SCREEN_NAMES = { shop: 'sh_title', ach: 'ach_title', online: 'play_online', gallery: 'gallery', home: 'home', levels: 'play_levels', duel: 'play_duel', endless: 'play_end', duo: 'play_duo', daily: 'play_daily', skins: 'skins', rules: 'howto', settings: 'settings', about: 'about', game: 'home' };
 function cur() { return nav[nav.length - 1]; }
 function show(id) {
   document.querySelectorAll('.screen').forEach(function (s) { s.classList.toggle('on', s.id === id); });
@@ -2101,6 +2163,7 @@ document.addEventListener('click', function (e) {
 
 /* ───── icons ───── */
 var IC = {
+  inf: '<path d="M12 12c-2-3.200-4-4.600-6-4.600a4.600 4.600 0 0 0 0 9.200c2 0 4-1.400 6-4.600s4-4.600 6-4.600a4.600 4.600 0 0 1 0 9.200c-2 0-4-1.400-6-4.600z"/>', two: '<circle cx="8" cy="8" r="3.200"/><circle cx="16.500" cy="9" r="2.600"/><path d="M2.500 19.500c0-3.600 2.400-5.800 5.500-5.800s5.500 2.200 5.500 5.800M15.500 14.200c3.400-.6 6 1.600 6 5.300"/>',
   play: '<path d="M7 4.5v15l13-7.5z" fill="currentColor"/>', pause: '<path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor" stroke="none"/>',
   gear: '<circle cx="12" cy="12" r="2.9"/><circle cx="12" cy="12" r="6.6"/><circle cx="12" cy="12" r="8.9" stroke-width="3.2" stroke-dasharray="3.5 3.49" stroke-linecap="butt"/>',
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.4v.2"/>', help: '<circle cx="12" cy="12" r="9"/><path d="M9.4 9.4a2.7 2.7 0 1 1 3.9 2.5c-.9.5-1.3 1-1.3 2M12 16.8v.2"/>',
@@ -2206,7 +2269,7 @@ var music = (function () {
     vol: function (v) { want = v; if (a) a.volume = v; }
   };
 })();
-function gameTrack(cfg, m) { return cfg.boss ? (cfg.world >= 9 ? 'mus-final' : 'mus-boss') : (m.mode === 'duel' || m.mode === 'online') ? 'mus-duel' : 'mus-w' + Math.max(1, Math.min(9, cfg.world || 1)); }
+function gameTrack(cfg, m) { return cfg.boss ? (cfg.world >= 9 ? 'mus-final' : 'mus-boss') : (m.mode === 'duel' || m.mode === 'online' || m.mode === 'duo') ? 'mus-duel' : 'mus-w' + Math.max(1, Math.min(9, cfg.world || 1)); }
 document.addEventListener('pointerdown', function first() { music.resume(); document.removeEventListener('pointerdown', first, true); }, true);
 document.addEventListener('visibilitychange', function () { if (document.hidden) music.stop(); else music.resume(); });
 
@@ -2591,7 +2654,7 @@ function drawHazClassic(x, V, S, t) {
   for (i = 0; i < z.shrooms.length; i++) if (!(z.shrooms[i].t > 0)) im('shroom', z.shrooms[i].x, z.shrooms[i].y, 4);
 }
 function drawField3(cv, V, S, sk, t, dt, game) {
-  document.body.classList.add('v3'); SN3.hud = $('hudBar').offsetHeight; fitView(V, cv, S); SN3.me = function () { return (game | 0) - 1; };
+  document.body.classList.add('v3'); SN3.hud = $('hudBar').offsetHeight; fitView(V, cv, S); SN3.me = function () { return S.cfg.duo ? -1 : (game | 0) - 1; };
   V.flash.length = 0;
   try { if (!SN3.draw(S, V, sk, t, dt)) return false; } catch (e) { SN3.bad = true; V.lver = -1; try { console.error(e); } catch (er) {} return false; }
   var x = cv.getContext('2d'), i; x.setTransform(V.dpr, 0, 0, V.dpr, 0, 0); x.clearRect(0, 0, V.w, V.h);
@@ -2674,7 +2737,7 @@ function drawField(cv, V, S, sk, t, dt, game) {
   x.setTransform(1, 0, 0, 1, 0, 0);
 }
 function dangerLevel(S, k) {
-  var p = S.snakes[k > 0 ? k : 0]; if (!p.trail.length || p.dead > 0 || S.freeze > 0) return 0;
+  var p = S.snakes[k > 0 ? k : 0]; if (S.cfg.duo || !p.trail.length || p.dead > 0 || S.freeze > 0) return 0;
   var best = 99, cells = p.trail, W = S.W;
   for (var i = 0; i < S.balls.length; i++) {
     var b = S.balls[i]; if (b.stun > 0) continue;
@@ -2713,6 +2776,7 @@ function handleFx(V, S, sk, ev, t, quiet) {
     else if (e.t === 'erupt') { (V.booms || (V.booms = [])).push({ x: e.x, y: e.y, r: 2.6, life: .6, max: .6, im: 'boom' }); burst(V, e.x, e.y, '#ff7a1a', 26, 11); burst(V, e.x, e.y, '#ffe06a', 16, 8); V.shake = .25; }
     else if (e.t === 'spore') { burst(V, e.x, e.y, '#5affd8', 34, 16); burst(V, e.x, e.y, '#b06aff', 22, 11); }
     else if (e.t === 'poof') burst(V, e.x, e.y, e.big ? '#b48aff' : '#e8e0ff', e.big ? 40 : 14, e.big ? 10 : 5);
+    else if (e.t === 'grow') burst(V, e.x, e.y, '#ff8a6a', 30, 8);
     else if (e.t === 'uproot') { burst(V, e.x, e.y, '#7ae03a', 26, 8); V.texts.push({ x: e.x, y: e.y, s: '+300', col: '#b8ff6a', life: 1.4, big: true }); }
     else if (e.t === 'reflect') { (V.booms || (V.booms = [])).push({ x: e.x, y: e.y, r: .9, life: .35, max: .35, im: 'reflect' }); }
     else if (e.t === 'wpn' && e.type === 'slow') { burst(V, e.x + .5, e.y + .5, '#c58cff', 26, 9); }
@@ -2777,9 +2841,11 @@ var ACH = [
   { id: 'streak', ic: '📅', n: 7, v: function () { return (D.daily && D.daily.streak) || 0; }, r: 120 },
   { id: 'pics', ic: '🖼️', n: 20, v: function () { return unlockedPics().length; }, r: 100 },
   { id: 'clean', ic: '💎', n: 1, v: function () { return stat('clean'); }, r: 120 },
+  { id: 'wave5', ic: '🌊', n: 6, v: function () { return D.endW || 0; }, r: 120 },
+  { id: 'wave10', ic: '🌊', n: 11, v: function () { return D.endW || 0; }, r: 300 },
   { id: 'rich', ic: '💰', n: 1000, v: function () { return stat('earned'); }, r: 100 }
 ];
-var AIC = { cap1: 'leaf', big: 'wave', combo: 'fire', arsenal: 'aim', world1: 'sun', st30: 'star', st120: 'star', cuts: 'cut', paras: 'bolt', shots: 'aim', items: 'apple', champ: 'cup', online: 'globe', streak: 'cal', pics: 'pic', clean: 'gem', rich: 'sack' }, ABOSS = { boss1: 'img/boss-p1.webp', boss6: 'img/boss-p6.webp', boss9: 'img/boss-p9.webp' };
+var AIC = { cap1: 'leaf', big: 'wave', combo: 'fire', arsenal: 'aim', world1: 'sun', st30: 'star', st120: 'star', cuts: 'cut', paras: 'bolt', shots: 'aim', items: 'apple', champ: 'cup', online: 'globe', streak: 'cal', pics: 'pic', clean: 'gem', rich: 'sack', wave5: 'inf', wave10: 'inf' }, ABOSS = { boss1: 'img/boss-p1.webp', boss6: 'img/boss-p6.webp', boss9: 'img/boss-p9.webp' };
 function addCoins(n) { if (!(n > 0)) return; D.coins = (D.coins || 0) + n; D.stats.earned = stat('earned') + n; }
 function checkAch(silent) {
   var got = [];
@@ -2798,15 +2864,23 @@ var G = (function () {
   var S, V = makeView(), meta, raf, last, acc = 0, t = 0, q = [], stopReq = false, started = false, paused = false, endShown = false, cv, endT = 0, lastHud = '';
   var lateEv = [], me = 0, myId = 1, role = null, rq = [], rStop = false, sendT = 0, sentVer = -1, evBuf = [], pending = null, hintOff = false, sq = 0, lastQ = 0, gotGrid = false, overSent = false;
   function remoteCtrl(S2, s) { if (rq.length) s.want = rq.shift(); if (rStop) { s.stop = true; rStop = false; } }
+  var q2 = [], stop2 = false, duo = false, coach = null;
+  function ctrl2(S2, s) { if (q2.length) s.want = q2.shift(); if (stop2) { s.stop = true; stop2 = false; } }
   function ctrl(S2, s) { if (q.length) { s.want = q.shift(); } if (stopReq) { s.stop = true; stopReq = false; } }
   function start(cfg, m) {
     meta = m; if (!cfg.world) cfg.world = 1 + ((cfg.seed >>> 0) % 9);
     if (m.mode !== 'online') { var ws = D.wsel; cfg.wp = (ws && D.wpn && D.wpn[ws]) ? { id: ws, lv: D.wpn[ws] - 1 } : null; }
-    if (m.mode !== 'online') cfg.up = { speed: D.up.speed || 0, ammo: D.up.ammo || 0, magnet: D.up.magnet || 0, dur: D.up.dur || 0, life: D.up.life || 0, shield: D.up.shield || 0 };
+    duo = m.mode === 'duo'; if (duo) { cfg.wp = { id: m.wps[0], lv: 1 }; cfg.wp2 = { id: m.wps[1], lv: 1 }; } if (m.mode === 'duel') cfg.wp2 = E.botArm(m.bot, m.seed); if (m.mode === 'tut') cfg.wp = null;
+    if (m.mode !== 'online' && !duo && m.mode !== 'tut') cfg.up = { speed: D.up.speed || 0, ammo: D.up.ammo || 0, magnet: D.up.magnet || 0, dur: D.up.dur || 0, life: D.up.life || 0, shield: D.up.shield || 0 };
+    if (m.mode === 'endless' && m.w > 1) { cfg.lives = m.lives; cfg.up.life = 0; }
     S = E.create(cfg); S.snakes[0].ctrl = ctrl;
+    if (m.mode === 'endless' && m.w > 1) { S.score = m.score; var ep = S.snakes[0]; if (m.ammoN > 0) { ep.ammo = m.ammo; ep.ammoN = m.ammoN; } }
+    if (duo) S.snakes.forEach(function (z, i) { z.sy = z.y = i ? 0 : S.H - 1; z.sdir = z.dir = i ? 2 : 0; }); // player 1 holds the bottom of the phone
+    if (m.mode === 'tut') { var tp = S.snakes[0]; tp.sy = tp.y = S.H - 1; tp.sdir = tp.dir = 0; } // the guide text sits at the top
+    q2 = []; stop2 = false; document.body.classList.toggle('duo', duo); $('pad2').style.display = duo ? '' : 'none'; $('hint2').style.display = duo ? '' : 'none'; $('shootBtn2')._k = $('wpnBtn2')._k = $('shootBtn')._k = $('wpnBtn')._k = null; $('shootBtn2').className = 'shoot p2'; $('wpnBtn2').className = 'wpn p2';
     role = m.mode === 'online' ? m.role : null; me = role === 'guest' ? 1 : 0; myId = me + 1;
     rq = []; rStop = false; sendT = 0; sentVer = -1; evBuf = []; pending = null; hintOff = false; sq = 0; lastQ = 0; gotGrid = false; overSent = false;
-    if (S.snakes[1]) S.snakes[1].ctrl = role === 'host' ? remoteCtrl : role === 'guest' ? null : E.makeBot(cfg.rival, cfg.seed ^ 0x5bd1e995);
+    if (S.snakes[1]) S.snakes[1].ctrl = role === 'host' ? remoteCtrl : role === 'guest' ? null : duo ? ctrl2 : E.makeBot(cfg.rival, cfg.seed ^ 0x5bd1e995);
     if (role === 'guest') S.snakes[0].ctrl = null;
     while (modals.length) closeModal();
     $('gTalk').style.display = role ? '' : 'none';
@@ -2818,11 +2892,15 @@ var G = (function () {
     if (cur() !== 'game') go('game'); else show('game');
     $('hint').innerHTML = esc(T('hint_start')) + (D.set.ctrl === 'swipe' ? '<small>' + esc(T('hint_tap')) + '</small>' : '');
     $('hint').style.display = '';
+    if (duo) { $('hint').innerHTML = esc(T('duo_h1')) + '<small>' + esc(T('duo_hs')) + '</small>'; $('hint2').innerHTML = esc(T('duo_h2')) + '<small>' + esc(T('duo_hs')) + '</small>'; }
+    coach = m.mode === 'tut' ? makeCoach() : null; $('coach').style.display = coach ? '' : 'none'; document.body.classList.toggle('tutm', !!coach); if (coach) $('hint').style.display = 'none';
+    if (m.mode === 'endless') setTimeout(function () { toast(T(cfg.boss ? 'wave_boss' : 'wave', { n: m.w }), 2200); }, 60);
+    else if (cfg.wp2 && !duo && !role) setTimeout(function () { toast(T('foe_arm', { w: T('wp_' + cfg.wp2.id) }), 2400); }, 60);
     $('gBar').classList.toggle('duo', !!S.snakes[1]);
     $('gB2').style.display = S.snakes[1] ? '' : 'none';
     $('gTg').style.display = S.snakes[1] ? 'none' : '';
     $('gTg').style.insetInlineStart = (cfg.target * 100) + '%';
-    if (cfg.boss) $('gTg').style.display = 'none';
+    if (cfg.boss || coach) $('gTg').style.display = 'none';
     D.stats.games++; save();
     if (role) started = true;
     cancelAnimationFrame(raf); last = 0; raf = requestAnimationFrame(frame);
@@ -2834,12 +2912,15 @@ var G = (function () {
     if (role === 'guest') { Net.send({ k: 'in', d: d }); sfx.turn(); hideHint(); return; }
     if (role) hideHint();
     var p = S.snakes[0];
-    if (!started) { started = true; $('hint').style.display = 'none'; }
+    if (!started) begin();
     var lastD = q.length ? q[q.length - 1] : (p.want != null ? p.want : p.dir);
     if (d === lastD && (q.length || p.moving)) return;
     if (q.length >= 3) q.shift();
     q.push(d); sfx.turn();
   }
+  function input2(d) { if (!S || paused || S.over) return; if (!started) begin(); var p = S.snakes[1], l = q2.length ? q2[q2.length - 1] : (p.want != null ? p.want : p.dir); if (d === l && (q2.length || p.moving)) return; if (q2.length >= 3) q2.shift(); q2.push(d); sfx.turn(); }
+  function begin() { started = true; $('hint').style.display = 'none'; $('hint2').style.display = 'none'; }
+  function act2(k) { if (!S || paused || S.over || !started) return; var p = S.snakes[1]; if (k === 'stop') stop2 = true; else if (k === 'fire') { if (p.ammoN > 0) p.shootReq = true; } else if (p.wp && p.wpN > 0 && !(p.wpCd > 0) && !(p.dead > 0)) p.wpReq = true; }
   function stopIn() { if (!S || paused) return; if (!started) return; if (role === 'guest') { Net.send({ k: 'stop' }); return; } stopReq = true; }
   function shootIn() { if (!S || paused || S.over || !started) return; var p = S.snakes[me]; if (!(p.ammoN > 0)) return; if (role === 'guest') { Net.send({ k: 'fire' }); return; } p.shootReq = true; }
   function wpnIn() { if (!S || paused || S.over || !started) return; var p = S.snakes[me]; if (!p.wp || p.wpN <= 0 || p.wpCd > 0 || p.dead > 0) return; if (role === 'guest') { Net.send({ k: 'wpn' }); return; } p.wpReq = true; }
@@ -2870,32 +2951,42 @@ var G = (function () {
       }
       var sk = skins();
       handleFx(V, S, sk, S.events, t);
+      if (coach) coach.tick(S.events, dt);
       gameEvents(S.events); S.events.length = 0;
       if (S.over && !endShown) {
         endT += dt;
         var won = myResult() === 'win';
         if (won) V.reveal = Math.min(1, Math.max(0, (endT - 0.4) / 1.6));
-        if (endT > (won ? 2.6 : 0.9)) { endShown = true; showResult(); }
+        if (endT > (won ? 2.6 : 0.9)) { endShown = true; if (meta.mode === 'endless' && won) nextWave(); else if (coach) coach.done(); else showResult(); }
       }
     }
     drawField(cv, V, S, skins(), t, paused ? 0 : dt, myId);
     hud();
     raf = requestAnimationFrame(frame);
   }
+  function nextWave() {
+    var p = S.snakes[0], boss = S.cfg.boss, w = meta.w + 1; D.endW = Math.max(D.endW || 0, w); addCoins(boss ? 20 : 6); save(); checkAch(); if (boss) sfx.life();
+    var m = { mode: 'endless', w: w, seed: meta.seed, lives: Math.min(9, Math.max(1, p.lives) + (boss ? 1 : 0)), score: S.score + 500 * meta.w, ammo: p.ammo, ammoN: p.ammoN, t: (meta.t || 0) + S.t }; start(E.endlessCfg(w, m.seed), m);
+  }
   function skins() {
+    if (duo) { var d0 = skinById(meta.skins[0]), d1 = skinById(meta.skins[1]); return [d0, d0 === d1 ? RIVAL : d1]; }
     if (role && meta.skins) { var a = skinById(meta.skins[0]), b = skinById(meta.skins[1]); return [a, a === b ? RIVAL : b]; }
     return [skinById(D.skin), RIVAL];
   }
   function myResult() { var r = S.result && S.result.r; if (me === 1 && r) r = r === 'win' ? 'lose' : r === 'lose' ? 'win' : r; return r; }
   function picFor(m) {
+    if (m.mode === 'tut') return 'l01';
     if (m.mode === 'level') return 'l' + (m.n < 10 ? '0' : '') + m.n;
     if (m.mode === 'daily') { var k = 1 + (m.date % 20); return 'x' + (k < 10 ? '0' : '') + k; }
     if (m.pic) return m.pic;
     var un = unlockedPics(); return un.length ? un[(m.seed >>> 0) % un.length] : 'l01';
   }
   var toastT;
-  function toast(s, ms) { var el = $('toast'); if (s) el.textContent = s; el.classList.toggle('on', !!s); clearTimeout(toastT); toastT = setTimeout(function () { el.classList.remove('on'); }, ms || 1300); }
+  function toast(s, ms) { if (duo && s) return; var el = $('toast'); if (s) el.textContent = s; el.classList.toggle('on', !!s); clearTimeout(toastT); toastT = setTimeout(function () { el.classList.remove('on'); }, ms || 1300); }
   function gameEvents(ev) {
+    if (duo) { ev.forEach(function (e) { myId = e.by || e.id || 1; if (e.t === 'die' && e.id === 2) q2 = []; else if (e.t === 'grow') return; var k = q; gameEvents1([e]); if (e.t === 'die' && e.id === 2) q = k; }); myId = 1; } else gameEvents1(ev);
+  }
+  function gameEvents1(ev) {
     for (var i = 0; i < ev.length; i++) {
       var e = ev[i], st = D.stats;
       if (e.t === 'cap' && e.id === myId) { st.caps = (st.caps || 0) + 1; if (e.pct >= 0.25) st.bigCap = 1; if ((e.combo || 0) > (st.maxCombo || 0)) st.maxCombo = e.combo; }
@@ -2918,6 +3009,7 @@ var G = (function () {
         else if (e.type === 'egg') { sfx.life(); toast('🥚 ' + T('t_life')); }
         else if (AMMO_IC[e.type]) { tone(600, 0.1, 'triangle', 0.07, 1200); toast(AMMO_IC[e.type] + ' +3 ' + T('am_' + e.type)); }
       }
+      else if (e.t === 'grow') { toast(T('t_grow')); tone(240, .4, 'sawtooth', .05, 480); }
       else if (e.t === 'lunge') { tone(140, 0.35, 'sawtooth', 0.07, 70); }
       else if (e.t === 'shoot') { if (e.id === myId) { tone(e.type === 'bolt' ? 1400 : e.type === 'ice' ? 1800 : e.type === 'fire' ? 300 : 700, 0.16, e.type === 'fire' ? 'sawtooth' : 'triangle', 0.08, e.type === 'fire' ? 120 : 200); vib(12); } else tone(500, 0.1, 'triangle', 0.04, 200); }
       else if (e.t === 'haz') {
@@ -2952,24 +3044,29 @@ var G = (function () {
       }
     }
   }
+  function btns(p, n) {
+    if (!p) return; var pc2 = n ? ' p2' : '';
+    var sb = $('shootBtn' + n), am = p.ammoN > 0 ? p.ammo : '';
+    if (sb._k !== am + p.ammoN) { sb._k = am + p.ammoN; sb.classList.toggle('on', !!am); sb.className = 'shoot' + pc2 + (am ? ' on am-' + am : ''); sb.innerHTML = am ? '<img src="img/ammo-' + am + '.webp" alt=""><b>' + p.ammoN + '</b>' : ''; var pf = $('padFire' + n); if (pf) { pf.innerHTML = am ? '<img src="img/ammo-' + am + '.webp" alt="" style="width:34px;height:34px">' : '🎯'; pf.disabled = !am; } }
+    var wb = $('wpnBtn' + n), act = p.shock > 0 || p.mirror > 0 || (S.slow > 0 && S.slowBy === p.id), wk = (p.wp || '') + p.wpN + (p.wpCd > 0 ? 'c' : '') + (act ? 'a' : '');
+    if (wb._k !== wk) {
+      wb._k = wk; wb.className = 'wpn' + pc2 + (p.wp ? ' on' : '') + (p.wpN <= 0 ? ' empty' : '') + (p.wpCd > 0 ? ' cd' : '') + (act ? ' act' : '');
+      wb.innerHTML = p.wp ? '<img src="img/wpn-' + p.wp + '.webp" alt=""><b>' + p.wpN + '</b>' : '';
+      var pw = $('padWpn' + n); if (pw) { pw.innerHTML = p.wp ? '<img src="img/wpn-' + p.wp + '.webp" alt="" style="width:34px;height:34px">' : ''; pw.disabled = !p.wp || p.wpN <= 0; pw.style.visibility = p.wp ? '' : 'hidden'; }
+    }
+  }
   function hud() {
     var p = S.snakes[me], r = S.snakes[1 - me], cfg = S.cfg, label, mid, right;
-    if (role) label = T('play_online');
+    if (role) label = T('play_online'); else if (duo) label = T('play_duo'); else if (coach) label = T('s_tutorial'); else if (meta.mode === 'endless') label = T('wave', { n: meta.w });
     else if (meta.mode === 'level') label = T('level', { n: meta.n }); else if (meta.mode === 'daily') label = T('daily_res'); else label = T('play_duel') + ' · ' + T('bot' + meta.bot);
     if (cfg.duel) { var rem = Math.max(0, cfg.time - S.t), mm = Math.floor(rem / 60), ss = Math.floor(rem % 60); mid = '⏱ ' + mm + ':' + (ss < 10 ? '0' : '') + ss; }
     else if (S.boss) mid = Math.round(S.boss.region * 100) + '% → ' + Math.round(cfg.bossTrap * 100) + '%';
+    else if (coach && cfg.target > 1) mid = Math.floor(E.pct(S, p) * 100) + '%';
     else mid = Math.floor(E.pct(S, p) * 100) + '% / ' + Math.round(cfg.target * 100) + '%';
-    if (!role) mid += '  ·  ' + S.score;
+    if (!role && !duo && !coach) mid += '  ·  ' + S.score;
     right = Math.max(0, p.lives) > 4 ? ic('heart') + '<bdi>' + p.lives + '</bdi>' : ic('heart').repeat(Math.max(0, p.lives));
     if (r && cfg.duel) right += ' ' + ic('heart', 'rv') + '<bdi>' + Math.max(0, r.lives) + '</bdi>';
-    var sb = $('shootBtn'), am = p.ammoN > 0 ? p.ammo : '';
-    if (sb._k !== am + p.ammoN) { sb._k = am + p.ammoN; sb.classList.toggle('on', !!am); sb.className = 'shoot' + (am ? ' on am-' + am : ''); sb.innerHTML = am ? '<img src="img/ammo-' + am + '.webp" alt=""><b>' + p.ammoN + '</b>' : ''; var pf = $('padFire'); if (pf) { pf.innerHTML = am ? '<img src="img/ammo-' + am + '.webp" alt="" style="width:34px;height:34px">' : '🎯'; pf.disabled = !am; } }
-    var wb = $('wpnBtn'), act = p.shock > 0 || p.mirror > 0 || (S.slow > 0 && S.slowBy === p.id), wk = (p.wp || '') + p.wpN + (p.wpCd > 0 ? 'c' : '') + (act ? 'a' : '');
-    if (wb._k !== wk) {
-      wb._k = wk; wb.className = 'wpn' + (p.wp ? ' on' : '') + (p.wpN <= 0 ? ' empty' : '') + (p.wpCd > 0 ? ' cd' : '') + (act ? ' act' : '');
-      wb.innerHTML = p.wp ? '<img src="img/wpn-' + p.wp + '.webp" alt=""><b>' + p.wpN + '</b>' : '';
-      var pw = $('padWpn'); if (pw) { pw.innerHTML = p.wp ? '<img src="img/wpn-' + p.wp + '.webp" alt="" style="width:34px;height:34px">' : ''; pw.disabled = !p.wp || p.wpN <= 0; pw.style.visibility = p.wp ? '' : 'hidden'; }
-    }
+    btns(p, ''); if (duo) btns(r, '2');
     var key = label + mid + right + p.area + (r ? r.area : 0) + (S.boss ? S.boss.region : 0);
     if (key === lastHud) return; lastHud = key;
     $('gL').textContent = label; $('gM').innerHTML = '<bdi>' + esc(mid) + '</bdi>'; $('gR').innerHTML = right;
@@ -2996,14 +3093,22 @@ var G = (function () {
     m.el.querySelector('#pH').onclick = function () { rulesModal(); };
     m.el.querySelector('#pQ').onclick = function () { closeModal(m); quit(); };
   }
-  function quit() { cancelAnimationFrame(raf); paused = true; var wasOnline = !!role; role = null; while (modals.length) closeModal(); if (cur() === 'game') { nav.pop(); show(cur()); } music.play(0.5); if (wasOnline && cur() !== 'online') go('online'); }
+  function quit() { cancelAnimationFrame(raf); paused = true; if (coach) { D.tut = true; save(); coach = null; } $('coach').style.display = 'none'; document.body.classList.remove('duo'); var wasOnline = !!role; role = null; while (modals.length) closeModal(); if (cur() === 'game') { nav.pop(); show(cur()); } music.play(0.5); if (wasOnline && cur() !== 'online') go('online'); }
   function restart() {
     if (role === 'host') { Net.startGame(); return; }
     if (role === 'guest') return;
-    var c = meta.mode === 'level' ? E.levelCfg(meta.n) : meta.mode === 'daily' ? E.dailyCfg(meta.date) : E.duelCfg(meta.bot, meta.seed);
+    if (meta.mode === 'endless') { startEndless(); return; } if (duo) { startDuo(meta.wins); return; }
+    var c = meta.mode === 'level' ? E.levelCfg(meta.n) : coach ? E.tutCfg() : meta.mode === 'daily' ? E.dailyCfg(meta.date) : E.duelCfg(meta.bot, meta.seed);
     start(c, meta);
   }
+  function duoResult() {
+    var a = S.snakes[0], b = S.snakes[1], w = S.result.r === 'win' ? 0 : S.result.r === 'lose' ? 1 : -1, W = meta.wins || (meta.wins = [0, 0]); sfx.win(); vib([30, 50, 30]); if (w >= 0) W[w]++;
+    var sk = skins(), pt = function (k) { return 'skins/p-' + (k.rival ? 'rival1' : k.id) + '.webp'; }, side = function (i, z) { return '<div class="' + (w === i ? 'w' : '') + '"><img src="' + pt(sk[i]) + '" alt=""><b>' + T('pl', { n: i + 1 }) + '</b><big>' + pc(E.pct(S, z)) + '</big><small>' + ic('heart') + '<bdi>' + Math.max(0, z.lives) + '</bdi> · ' + ic('cut') + '<bdi>' + z.cuts + '</bdi></small></div>'; };
+    var m = modal('<h3>' + (w < 0 ? T('draw_title') : T('duo_win', { n: w + 1 })) + '</h3><div class="duor">' + side(0, a) + '<em><i>' + W[0] + '</i>:<i>' + W[1] + '</i></em>' + side(1, b) + '</div><div class="rbtns"><button class="btn pri" id="rA">' + ic('again') + T('retry') + '</button><button class="btn" id="rH">' + T('duo_change') + '</button></div>', { dismiss: false, cls: 'res', onBack: function () { closeModal(m); quit(); } });
+    m.el.querySelector('#rA').onclick = function () { closeModal(m); restart(); }; m.el.querySelector('#rH').onclick = function () { closeModal(m); quit(); };
+  }
   function showResult() {
+    if (duo) { duoResult(); return; }
     var p = S.snakes[me], r = S.snakes[1 - me], res = S.result, mr = myResult(), win = mr === 'win', html = '', stars = 0, prevStars = totalStars();
     if (win) sfx.win(); else sfx.lose();
     vib(win ? [30, 50, 30, 50, 80] : 200);
@@ -3015,6 +3120,7 @@ var G = (function () {
       dd.best = Math.max(dd.best, E.pct(S, p));
       if (win && !dd.done) { dd.done = true; dd.streak = (dd.last === prevDay(meta.date)) ? dd.streak + 1 : 1; dd.last = meta.date; }
     } else if (role) { D.online = D.online || { w: 0, l: 0 }; if (win) D.online.w++; else if (mr === 'lose') D.online.l++; }
+    else if (meta.mode === 'endless') { var pw = D.endW || 0; D.endW = Math.max(pw, meta.w); }
     else if (win) D.duel[meta.bot] = (D.duel[meta.bot] || 0) + 1;
     var newPic = false, rec = false, bk = meta.mode === 'level' ? 'l' + meta.n : meta.mode;
     if (win && meta.pic && !D.pics[meta.pic]) { D.pics[meta.pic] = 1; newPic = true; }
@@ -3023,14 +3129,14 @@ var G = (function () {
     var earned = role ? (win ? 20 : 5) : Math.min(60, Math.round(S.score / 1500)) + (win ? 15 : 3) + stars * 5 + (newPic ? 10 : 0);
     addCoins(earned);
     save(); checkAch();
-    var title = win ? T('win_title') : mr === 'draw' ? T('draw_title') : T('lose_title');
+    var title = meta.mode === 'endless' ? T('end_title', { n: '<bdi>' + meta.w + '</bdi>' }) : win ? T('win_title') : mr === 'draw' ? T('draw_title') : T('lose_title');
     var pt = win ? 'skins/p-' + (role && meta.skins ? skins()[me].id || D.skin : D.skin) + '.webp' : r ? 'skins/p-rival' + Math.max(1, Math.min(4, S.cfg.rival || 1)) + '.webp' : S.cfg.boss ? 'img/boss-p' + S.cfg.world + '.webp' : 'skins/sk-' + D.skin + '-dead.webp';
     html += '<img class="rport" src="' + pt + '" alt=""><h3>' + title + '</h3>';
     if (meta.mode === 'level' && win) { html += '<div class="rstars">'; for (var i = 1; i <= 3; i++) html += ic('star', i <= stars ? 'g' + i : 'off'); html += '</div>'; }
     if (!win && mr !== 'draw') { var why = res.why === 'lives' ? (p.lives <= 0 ? 'why_lives' : 'why_rlives') : 'why_rival'; html += '<p class="mut">' + T(why) + '</p>'; }
     else if (res.why === 'lives' && r) html += '<p class="mut">' + T('why_rlives') + '</p>';
     var chip = function (a, b, c) { return '<div class="' + (c || '') + '"><small>' + a + '</small><b>' + b + '</b></div>'; };
-    html += '<div class="rstat">' + chip(T('res_area'), pc(E.pct(S, p))) + (r ? chip(T('res_rival'), pc(E.pct(S, r))) : '') + chip(T('res_time'), '<bdi>' + fmtT(S.t) + '</bdi>') + (role ? '' : chip(T('score') + (rec ? ' · ' + T('new_record') : ''), '<bdi>' + S.score + '</bdi>', rec ? 'rec' : '')) + (r ? chip(T('res_cuts'), '<bdi>' + p.cuts + '</bdi>') : '') + chip(T('res_coins'), COIN + '<bdi>+' + earned + '</bdi>') + '</div>';
+    html += '<div class="rstat">' + (meta.mode === 'endless' ? chip(T('end_best'), '<bdi>' + D.endW + '</bdi>') : chip(T('res_area'), pc(E.pct(S, p)))) + (r ? chip(T('res_rival'), pc(E.pct(S, r))) : '') + chip(T('res_time'), '<bdi>' + fmtT(S.t + (meta.t || 0)) + '</bdi>') + (role ? '' : chip(T('score') + (rec ? ' · ' + T('new_record') : ''), '<bdi>' + S.score + '</bdi>', rec ? 'rec' : '')) + (r ? chip(T('res_cuts'), '<bdi>' + p.cuts + '</bdi>') : '') + chip(T('res_coins'), COIN + '<bdi>+' + earned + '</bdi>') + '</div>';
     if (newPic) html += '<p class="rnew">' + ic('pic') + T('img_unlocked') + '</p>';
     html += '<div class="rbtns">';
     var hasNext = meta.mode === 'level' && win && meta.n < 90;
@@ -3046,24 +3152,30 @@ var G = (function () {
   }
   // input wiring
   function setupInput() {
-    var st = $('stage'), sx, sy, t0, moved, pid = null;
-    st.addEventListener('pointerdown', function (e) { if (D.set.ctrl === 'pad' && e.pointerType !== 'mouse') {} pid = e.pointerId; sx = e.clientX; sy = e.clientY; t0 = Date.now(); moved = false; try { st.setPointerCapture(pid); } catch (er) {} ac(); });
+    var st = $('stage'), P = {}; // one entry per finger, so two players can swipe at once
+    st.addEventListener('pointerdown', function (e) { var r = st.getBoundingClientRect(), two = duo && e.clientY < r.top + r.height / 2; if (!duo) P = {}; P[e.pointerId] = { x: e.clientX, y: e.clientY, t: Date.now(), two: two }; try { st.setPointerCapture(e.pointerId); } catch (er) {} ac(); });
     st.addEventListener('pointermove', function (e) {
-      if (pid !== e.pointerId) return;
-      var dx = e.clientX - sx, dy = e.clientY - sy, th = Math.max(14, (V.cs || 10) * 1.3);
+      var o = P[e.pointerId]; if (!o) return;
+      var dx = e.clientX - o.x, dy = e.clientY - o.y, th = Math.max(14, (V.cs || 10) * 1.3);
       if (dx * dx + dy * dy < th * th) return;
       var d = Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 1 : 3) : (dy > 0 ? 2 : 0);
-      input(d); sx = e.clientX; sy = e.clientY; moved = true;
+      (o.two ? input2 : input)(d); o.x = e.clientX; o.y = e.clientY; o.moved = true;
     });
-    function up(e) { if (pid !== e.pointerId) return; pid = null; if (!moved && Date.now() - t0 < 300) stopIn(); }
-    st.addEventListener('pointerup', up); st.addEventListener('pointercancel', function () { pid = null; });
+    st.addEventListener('pointerup', function (e) { var o = P[e.pointerId]; if (!o) return; delete P[e.pointerId]; if (!o.moved && Date.now() - o.t < 300) { if (o.two) act2('stop'); else stopIn(); } });
+    st.addEventListener('pointercancel', function (e) { delete P[e.pointerId]; });
+    document.querySelectorAll('#pad2 button').forEach(function (b) { // the pad is turned around, so its arrows are too
+      b.addEventListener('pointerdown', function (e) { e.preventDefault(); ac(); var d = b.getAttribute('data-d'); if (d === 's') act2('stop'); else if (d === 'f') act2('fire'); else if (d === 'w') act2('wpn'); else input2((+d + 2) % 4); });
+    });
+    [['shootBtn2', 'fire'], ['wpnBtn2', 'wpn']].forEach(function (z) { $(z[0]).addEventListener('pointerdown', function (e) { e.preventDefault(); e.stopPropagation(); ac(); act2(z[1]); }); });
     document.querySelectorAll('#pad button').forEach(function (b) {
       b.addEventListener('pointerdown', function (e) { e.preventDefault(); ac(); var d = b.getAttribute('data-d'); if (d === 's') stopIn(); else if (d === 'f') shootIn(); else if (d === 'w') wpnIn(); else input(+d); });
     });
     document.addEventListener('keydown', function (e) {
       if (cur() !== 'game' || modals.length) return;
       var k = e.key, m = { ArrowUp: 0, w: 0, W: 0, ArrowRight: 1, d: 1, D: 1, ArrowDown: 2, s: 2, S: 2, ArrowLeft: 3, a: 3, A: 3 };
-      if (m[k] != null) { e.preventDefault(); input(m[k]); }
+      if (duo && m[k] != null && k.length === 1) { e.preventDefault(); input2(m[k]); }
+      else if (duo && /^[fFqQeE]$/.test(k)) act2(/f/i.test(k) ? 'fire' : 'wpn');
+      else if (m[k] != null) { e.preventDefault(); input(m[k]); }
       else if (k === ' ') { e.preventDefault(); if (!started) return; stopIn(); }
       else if (k === 'f' || k === 'F' || k === 'Enter') { e.preventDefault(); shootIn(); }
       else if (k === 'q' || k === 'Q' || k === 'e' || k === 'E' || k === 'Shift') { e.preventDefault(); wpnIn(); }
@@ -3075,6 +3187,30 @@ var G = (function () {
     var sb = $('shootBtn'); sb.addEventListener('pointerdown', function (e) { e.preventDefault(); e.stopPropagation(); ac(); shootIn(); });
     var wb = $('wpnBtn'); wb.addEventListener('pointerdown', function (e) { e.preventDefault(); e.stopPropagation(); ac(); wpnIn(); });
     document.addEventListener('visibilitychange', function () { if (document.hidden && cur() === 'game' && S && !S.over && !paused && started && !role) pause(); });
+  }
+  /* ── interactive guide: a real board, one thing at a time ── */
+  function makeCoach() {
+    var n = 0, moved = 0, wait = 0, lx = -1, ly = -1, el = $('coach'), N = 7;
+    function draw() { el.innerHTML = '<div class="cdots">' + Array.apply(0, Array(N)).map(function (_, i) { return '<i class="' + (i < n ? 'ok' : i === n ? 'on' : '') + '"></i>'; }).join('') + '</div><b>' + T('co' + (n + 1)) + '</b><button id="cSkip">' + T('skip') + '</button>'; $('cSkip').onclick = function (e) { e.stopPropagation(); quit(); }; $('swipe').className = n === 0 ? 'on r' : n === 1 ? 'on u' : ''; el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop'); }
+    function put() { var p = S.snakes[0], best = null, bd = 1e9; for (var y = 4; y < S.H - 4; y++) for (var x = 4; x < S.W - 4; x++) { var c = y * S.W + x, d = Math.abs(Math.hypot(x - p.x, y - p.y) - 7), b = S.balls[0]; if (S.grid[c] === E.SEA && !S.trail[c] && Math.hypot(b.x - x, b.y - y) > 6 && d < bd) { bd = d; best = [x, y]; } } if (best) S.items.push({ x: best[0], y: best[1], type: 'venom', t: 99, life: 99 }); }
+    function next() { n++; sfx.life(); vib(20); var p = S.snakes[0]; if (n === 3) S.balls[0].stun = 0; if (n === 4) put(); if (n === 6) S.cfg.target = Math.min(.8, Math.max(.45, E.pct(S, p) + .12)); draw(); }
+    setTimeout(draw, 0);
+    return {
+      tick: function (ev, dt) {
+        var p = S.snakes[0], has = function (t) { return ev.some(function (e) { return e.t === t && e.id === 1; }); }; if (S.over) { el.style.display = 'none'; return; } p.lives = 3; if (n < 3) S.balls[0].stun = 9;
+        if (p.x !== lx || p.y !== ly) { if (lx >= 0) moved++; lx = p.x; ly = p.y; }
+        if (n === 1) $('swipe').className = p.trail.length ? '' : 'on ' + (p.x < 2 ? 'r' : p.x > S.W - 3 ? 'l' : p.y < 2 ? 'd' : 'u'); // always points at the sea
+        if (n === 0 && moved >= 4) next(); else if (n === 1 && p.trail.length >= 4) next(); else if (n === 1 && has('cap')) next();
+        else if (n === 2 && has('cap')) next(); else if (n === 3 && has('cap')) next();
+        else if (n === 4) { for (var i = S.items.length - 1; i >= 0; i--) if (S.grid[S.items[i].y * S.W + S.items[i].x] !== E.SEA) S.items.splice(i, 1); if (p.ammoN > 0) next(); else if (!S.items.length) put(); }
+        else if (n === 5) { if (has('shoot')) next(); else if (!(p.ammoN > 0)) { p.ammo = 'venom'; p.ammoN = 3; } }
+        if (has('die')) toast(T('co_die'), 1800);
+      },
+      done: function () {
+        D.tut = true; save(); var m = modal('<img class="rport" src="skins/p-' + D.skin + '.webp" alt=""><h3>' + T('co_end') + '</h3><p class="mut">' + T('co_endb') + '</p><div class="rbtns"><button class="btn pri" id="rN">' + ic('play') + T('level', { n: nextLv() }) + '</button><button class="btn" id="rH">' + ic('home') + T('home') + '</button></div>', { dismiss: false, cls: 'res win', onBack: function () { closeModal(m); quit(); } });
+        m.el.querySelector('#rN').onclick = function () { closeModal(m); var k = nextLv(); start(E.levelCfg(k), { mode: 'level', n: k }); }; m.el.querySelector('#rH').onclick = function () { closeModal(m); quit(); nav = ['home']; show('home'); };
+      }
+    };
   }
   return { start: start, onNet: onNet, toast: toast, resync: function () { sentVer = -1; }, playing: function () { return !!role && !!S; }, me: function () { return me; }, get role() { return role; }, setupInput: setupInput, pauseMenu: function () { if (S && S.over) { quit(); return; } pause(); }, state: function () { return S; } };
 })();
@@ -3214,8 +3350,8 @@ function today() { var d = new Date(); return d.getFullYear() * 10000 + (d.getMo
 function prevDay(n) { var d = new Date(Math.floor(n / 10000), Math.floor(n / 100) % 100 - 1, n % 100 - 1); return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate(); }
 
 function rulesHTML() {
-  var ic = ['🏝️', '👆', '🎯', '🐡', '🦀', '✂️', '⭐', '🍎', '🐍', '🧪', '🚀'];
-  var h = ''; for (var i = 1; i <= 11; i++) h += '<p><span class="ic">' + ic[i - 1] + '</span>' + esc(T('r' + i)) + '</p>';
+  var ic = ['🏝️', '👆', '🎯', '🐡', '🦀', '✂️', '⭐', '🍎', '🐍', '🧪', '🚀', '♾️'];
+  var h = ''; for (var i = 1; i <= 12; i++) h += '<p><span class="ic">' + ic[i - 1] + '</span>' + esc(T('r' + i)) + '</p>';
   h += '<p><span class="ic">🖼️</span>' + esc(T('reveal_t')) + '</p><h4 class="rw">' + T('wc_all') + '</h4>';
   for (i = 1; i <= 9; i++) h += '<p><span class="ic">' + HZI[i] + '</span><span><b>' + T('w' + i) + ' — ' + T('h' + i + 't') + '.</b> ' + esc(T('h' + i + 'd')) + '</span></p>';
   h += '<p><span class="ic">👹</span>' + esc(T('wc_bossall')) + '</p>';
@@ -3232,6 +3368,7 @@ var RENDER = {
     $('hSnake').src = 'skins/p-' + D.skin + '.webp';
     $('hLv').innerHTML = T('level', { n: '<bdi>' + n + '</bdi>' }); $('hWorld').textContent = T('w' + w);
     $('hStars').innerHTML = ic('star') + '<bdi>' + totalStars() + ' / 270</bdi>'; $('hCoins').innerHTML = COIN + '<bdi>' + (D.coins || 0) + '</bdi>';
+    $('hEndSub').textContent = D.endW ? T('end_rec', { n: D.endW }) : T('end_sub'); $('hDuoSub').textContent = T('duo_sub');
     $('hDuelSub').textContent = T('wins', { n: won }); $('hOnSub').textContent = T('on_sub');
     $('hDailySub').textContent = (D.daily.date === today() && D.daily.done) ? T('daily_done') : (D.daily.streak ? T('streak', { n: D.daily.streak }) : '');
     var dn = 0; ACH.forEach(function (a) { if (D.ach[a.id]) dn++; });
@@ -3294,6 +3431,18 @@ var RENDER = {
       h += '<button class="gi' + (on ? '' : ' lock') + '" data-pic="' + a[0] + '" data-pn="' + a[1] + '">' + (on ? '<img loading="lazy" src="' + picUrl(a[0]) + '" alt="">' : ic('lock') + '<small>' + (a[1] ? T('gal_lv', { n: a[1] }) : T('gal_daily')) + '</small>') + '</button>';
     });
     $('ggrid').innerHTML = h; $('galCount').innerHTML = T('gal_count', { a: '<bdi>' + got + '</bdi>', b: '<bdi>' + all.length + '</bdi>' });
+  },
+  endless: function () {
+    $('enBody').innerHTML = '<div class="card enc"><div class="medal big">' + ic('inf') + '</div><p>' + T('end_desc') + '</p><div class="rstat"><div><small>' + T('end_best') + '</small><b><bdi>' + (D.endW || 0) + '</bdi></b></div><div><small>' + T('score') + '</small><b><bdi>' + (D.best.endless || 0) + '</bdi></b></div></div></div><button class="btn pri" id="enGo">' + ic('play') + T('start') + '</button>';
+    $('enGo').onclick = function () { sfx.click(); startEndless(); };
+  },
+  duo: function () {
+    var u = D.duo, h = '<div class="card"><p style="margin:0;line-height:1.55">' + T('duo_desc') + '</p></div>';
+    for (var i = 1; i >= 0; i--) h += '<div class="card duop"><button data-ds="' + i + '"><img src="skins/p-' + u.s[i] + '.webp" alt=""><small>' + ic('again') + T('sk_' + u.s[i]) + '</small></button><div><b>' + T('pl', { n: i + 1 }) + ' · ' + T(i ? 'duo_top' : 'duo_bot') + '</b><div class="duow">' + WPNS.map(function (w) { return '<button data-dw="' + i + ':' + w.id + '" class="' + (u.w[i] === w.id ? 'on' : '') + '" aria-label="' + T('wp_' + w.id) + '"><img src="img/wpn-' + w.id + '.webp" alt=""></button>'; }).join('') + '</div><span class="mut">' + T('wp_' + u.w[i]) + '</span></div></div>';
+    $('duoBody').innerHTML = h + '<button class="btn pri" id="duoGo">' + ic('play') + T('start') + '</button>';
+    $('duoGo').onclick = function () { sfx.click(); startDuo(); };
+    $('duoBody').querySelectorAll('[data-ds]').forEach(function (b) { b.onclick = function () { var i = +b.getAttribute('data-ds'), k = SKINS.indexOf(skinById(u.s[i])); do { k = (k + 1) % SKINS.length; } while (SKINS[k].id === u.s[1 - i]); u.s[i] = SKINS[k].id; save(); sfx.click(); keepScroll(RENDER.duo); }; });
+    $('duoBody').querySelectorAll('[data-dw]').forEach(function (b) { b.onclick = function () { var q = b.getAttribute('data-dw').split(':'); u.w[+q[0]] = q[1]; save(); sfx.click(); keepScroll(RENDER.duo); }; });
   },
   duel: function () {
     var h = ''; for (var i = 1; i <= 4; i++) h += '<button class="bot ' + (D.duelSel === i ? 'sel' : '') + '" data-bot="' + i + '"><img src="skins/p-rival' + i + '.webp" alt=""><b>' + T('bot' + i) + '</b><span>' + T('bot' + i + 'd') + '</span><em>' + ic('cup') + '<bdi>' + (D.duel[i] || 0) + '</bdi></em></button>';
@@ -3426,18 +3575,13 @@ function renderAbout() {
 function openUrl(u) { var a = document.createElement('a'); a.href = u; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove(); }
 
 /* ───── tutorial ───── */
-function tutorial() {
-  var i = 1, ill = ['🐍', '👆', '🏝️', '🐡🦀', '⚔️'];
-  var m = modal('', { cls: 'tut', dismiss: false, onClose: function () { D.tut = true; save(); } });
-  function draw() {
-    var md = m.el.querySelector('.md'), dots = '';
-    for (var k = 1; k <= 5; k++) dots += '<i class="' + (k === i ? 'on' : '') + '"></i>';
-    md.innerHTML = '<div class="ill">' + ill[i - 1] + '</div><h3>' + T('tut' + i + 't') + '</h3><p style="line-height:1.6">' + T('tut' + i + 'b') + '</p><div class="dots">' + dots + '</div><div class="btns"><button class="btn pri" id="tN">' + (i < 5 ? T('nextb') : T('done')) + '</button>' + (i < 5 ? '<button class="btn" id="tS">' + T('skip') + '</button>' : '') + '</div>';
-    md.querySelector('#tN').onclick = function () { if (i < 5) { i++; draw(); } else closeModal(m); };
-    var sk = md.querySelector('#tS'); if (sk) sk.onclick = function () { closeModal(m); };
-  }
-  draw();
+function tutorial() { while (modals.length) closeModal(); G.start(E.tutCfg(), { mode: 'tut' }); }
+function welcome() {
+  var m = modal('<img class="rport" src="skins/p-green.webp" alt=""><h3>' + T('tut1t') + '</h3><p style="line-height:1.6">' + T('tut1b') + '</p><div class="btns"><button class="btn pri" id="tN">' + ic('play') + T('co_go') + '</button><button class="btn" id="tS">' + T('skip') + '</button></div>', { dismiss: false, onBack: function () { closeModal(m); D.tut = true; save(); } });
+  m.el.querySelector('#tN').onclick = tutorial; m.el.querySelector('#tS').onclick = function () { closeModal(m); D.tut = true; save(); };
 }
+function startEndless() { var sd = (Math.random() * 1e9) | 0; G.start(E.endlessCfg(1, sd), { mode: 'endless', w: 1, seed: sd }); }
+function startDuo(wins) { var sd = (Math.random() * 1e9) | 0; G.start(E.duoCfg(sd), { mode: 'duo', seed: sd, skins: D.duo.s.slice(), wps: D.duo.w.slice(), wins: wins }); }
 
 /* ───── boot ───── */
 $('hTheme').onclick = function () { var i = THEMES.indexOf(D.set.theme); D.set.theme = THEMES[(i + 1) % THEMES.length]; save(); applyTheme(); snack(T('th_' + D.set.theme), 1000); };
@@ -3450,7 +3594,7 @@ G.setupInput();
 (function () { var qj = new URLSearchParams(location.search).get('join'); if (qj) { D.tut = true; setTimeout(function () { go('online'); Net.join(qj); try { var sp = new URLSearchParams(location.search); sp.delete('join'); history.replaceState(history.state, '', location.pathname + (sp.toString() ? '?' + sp : '')); } catch (e) {} }, 60); } })();
 applyTheme(); applyLang(); checkAch(true); show('home'); syncHistory();
 if (!new URLSearchParams(location.search).get('join') && Net.restore()) { D.tut = true; go('online'); }
-if (!D.tut) setTimeout(tutorial, 400);
+if (!D.tut) setTimeout(welcome, 400);
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(function () {});
 window.__sk = { Net: Net, D: D, G: G, E: E, T: T, go: go, back: goBack, nav: function () { return nav; }, modals: function () { return modals.length; } };
 })();
