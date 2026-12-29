@@ -227,24 +227,137 @@ body.pad-on .wpn{display:none!important}
 .wcard .wbtns{display:flex;flex-direction:column;gap:6px;align-items:stretch}
 .wcard.eq{outline:2px solid var(--acc,#ffb347)}
 </style>
+<style>/* SnakeNest 1.0 look */
+.ic{width:1.35em;height:1.35em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.28em}
+.coin{display:inline-block;width:1.15em;height:1.15em;border-radius:50%;vertical-align:-.2em;margin-inline-end:.3em;background:radial-gradient(circle at 50% 50%,#ffd75e 0 38%,#b97a10 40% 46%,#ffe690 48% 62%,#d9961c 72%,#8a5606 100%);box-shadow:inset 0 .1em .12em rgba(255,255,255,.7),0 1px 3px rgba(0,0,0,.5);flex:none}
+.top{background:linear-gradient(180deg,var(--bg2),color-mix(in srgb,var(--bg2) 82%,transparent));backdrop-filter:blur(8px);position:relative;z-index:3}
+.top .mut{display:flex;align-items:center;gap:4px;font-weight:700;color:var(--acc)}
+.ib{color:var(--acc2)}body.th-day .ib{color:var(--acc)}
+.btn .ic{margin-inline-end:-2px}
+.btn.pri{background:linear-gradient(180deg,var(--acc2),var(--acc) 55%,color-mix(in srgb,var(--acc) 78%,#000));box-shadow:0 5px 0 color-mix(in srgb,var(--acc) 45%,#000),0 10px 22px rgba(0,0,0,.35);border:0;text-shadow:0 1px 0 rgba(255,255,255,.35)}
+body.th-day .btn.pri{text-shadow:none}
+.btn.pri:active{transform:translateY(4px);box-shadow:0 1px 0 color-mix(in srgb,var(--acc) 45%,#000)}
+.btn.pri:disabled{box-shadow:none}
+.card{box-shadow:0 6px 18px rgba(0,0,0,.18)}
+/* home */
+#home{background:#05070a url(img/home-bg.jpg) center top/100% auto no-repeat}
+@media (min-aspect-ratio:7/10){#home{background-size:cover}}
+.hwrap{padding-bottom:calc(8px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(0,0,0,.5),rgba(0,0,0,0) 16%,rgba(5,7,10,0) 30%,rgba(5,7,10,.72) 52%,#05070a 74%)}
+body.th-day .hwrap{background:linear-gradient(180deg,rgba(246,241,230,.7),rgba(246,241,230,0) 18%,rgba(246,241,230,.1) 32%,rgba(246,241,230,.9) 54%,var(--bg) 74%)}
+.htop{align-items:center}
+.htop .ib{width:42px;height:42px;background:rgba(8,8,14,.55);border-color:rgba(255,255,255,.18);backdrop-filter:blur(6px);color:#fff}
+.purse{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:900;font-size:30px;color:var(--acc);margin:2px 0 12px}
+.purse.sm{font-size:14px;margin:0;gap:12px;background:rgba(8,8,14,.6);color:#ffe08a;border-radius:999px;padding:7px 13px;white-space:nowrap}
+.purse.sm span{display:flex;align-items:center;gap:4px}.purse.sm .ic{width:1.1em;height:1.1em}
+.logo{margin:auto 0 10px;padding-top:12vh}.logo h1{font-size:clamp(38px,12vw,54px);line-height:1}.logo p{margin-top:4px;text-shadow:0 1px 6px rgba(0,0,0,.8);font-weight:600}
+body.th-day .logo p{text-shadow:none}
+.menu{margin-bottom:0;gap:10px}
+.hero{position:relative;border-radius:24px;background:#123 center 30%/cover;min-height:172px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid rgba(255,255,255,.16);box-shadow:0 12px 30px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.18);color:#fff}
+.hero>img{position:absolute;inset-inline-end:4px;top:-34px;width:148px;height:148px;filter:drop-shadow(0 10px 10px rgba(0,0,0,.55));pointer-events:none}
+.htxt b{display:block;font-size:30px;font-weight:900;line-height:1.1;text-shadow:0 2px 8px rgba(0,0,0,.7)}.htxt span{font-weight:700;font-size:16px;text-shadow:0 1px 6px #000}
+.hgo{display:grid;grid-template-columns:1.5fr 1fr;gap:10px;position:relative}.hgo .btn{padding:14px 8px;white-space:nowrap}.hgo .pri{font-size:21px;font-weight:900}.btn.glass{background:rgba(6,8,14,.6);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:15px;backdrop-filter:blur(5px)}
+.m3{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.mt{border:1px solid var(--line);background:linear-gradient(180deg,color-mix(in srgb,var(--card) 88%,var(--acc)),var(--card));border-radius:18px;padding:12px 6px 10px;display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0;box-shadow:0 5px 14px rgba(0,0,0,.25)}
+.mt .ic{width:30px;height:30px;color:var(--acc)}.mt b{font-size:14.5px;line-height:1.15}.mt small{font-size:11.5px;color:var(--mut);line-height:1.2}
+.m4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.m4 button{position:relative;border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0;min-width:0}
+.m4 .ic{width:25px;height:25px;padding:10px;box-sizing:content-box;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--acc)}
+.m4 b{font-size:12.5px;white-space:nowrap}.m4 small{font-size:11px;color:var(--mut);white-space:nowrap}
+.dotn{position:absolute;top:0;inset-inline-end:calc(50% - 32px);background:#e4313f;color:#fff;font-size:12px!important;min-width:20px;height:20px;border-radius:10px;display:grid;place-items:center;padding:0 5px}
+.badge{margin-top:4px}
+@media (max-height:700px){.logo{padding-top:5vh}.logo p{display:none}.hero{min-height:140px}.hero>img{width:116px;height:116px;top:-22px}.htxt b{font-size:25px}.hgo .btn{padding:10px 8px}.mt{padding:8px 4px}.m4 small{display:none}}
+/* map */
+#levels{background:#05070a}.body.map{background:none;padding:0}
+.wsec{position:relative;height:960px;background:#123 center/100% 100% no-repeat;overflow:clip}
+.wsec::before,.wsec::after{content:"";position:absolute;inset-inline:0;height:70px;pointer-events:none}.wsec::before{top:0;background:linear-gradient(180deg,#05070a,transparent)}.wsec::after{bottom:0;background:linear-gradient(0deg,#05070a,transparent)}
+.wlock{filter:saturate(.35) brightness(.55)}
+.wttl{position:relative;z-index:2;margin:18px auto 0;width:min(86%,360px);text-align:center;color:#fff;background:linear-gradient(90deg,transparent,rgba(4,6,12,.78) 18%,rgba(4,6,12,.78) 82%,transparent);padding:9px 34px 10px}
+.wttl small{color:var(--acc2);font-weight:800;letter-spacing:.06em}.wttl b{display:block;font-size:25px;line-height:1.1}.wttl span{font-size:12.5px;opacity:.85;display:block}.wttl em{font-style:normal;font-weight:800;color:#ffd75e;font-size:13px}
+body.th-day .wttl small{color:#ffe08a}
+.pline polyline{stroke:#fff;opacity:.55;stroke-width:4;stroke-dasharray:1 11}
+.node .nb{width:58px;height:58px;font-size:22px;position:relative;color:#3a2404;background:radial-gradient(circle at 36% 26%,#fff3c4,#eabb45 46%,#a86f12);border:0;box-shadow:0 0 0 3px #6d450c,0 0 0 5px #f0c65c,0 9px 0 1px #5a3808,0 15px 16px rgba(0,0,0,.55)}
+.node .nb bdi{position:relative}
+.node.done .nb{color:#fff;font-size:21px;text-shadow:0 0 5px #000,0 2px 4px #000;box-shadow:0 0 0 3px #3a2608,0 0 0 6px var(--acc2),0 9px 0 2px #5a3808,0 15px 16px rgba(0,0,0,.55),inset 0 0 14px rgba(0,0,0,.5)}
+.node.boss .nb{width:84px;height:84px;background:radial-gradient(circle at 36% 26%,#ff8d6a,#a11717 52%,#3d0505);box-shadow:0 0 0 3px #2a0303,0 0 0 6px #ffcf4a,0 11px 0 2px #3d0505,0 20px 20px rgba(0,0,0,.6),0 0 34px rgba(255,60,20,.45)}
+.node.boss .nb img{width:100px;height:100px;position:absolute;left:50%;bottom:6px;transform:translateX(-50%);filter:drop-shadow(0 5px 5px rgba(0,0,0,.6))}
+.node.lock .nb{filter:none;color:#aeb6c2;background:radial-gradient(circle at 36% 26%,#8a919c,#4b525d 50%,#23272e);box-shadow:0 0 0 3px #1c2026,0 0 0 5px #6b7480,0 9px 0 1px #15181d,0 15px 16px rgba(0,0,0,.5)}
+.node.lock .nb img{filter:brightness(.25) saturate(0)}.node.lock .nb .ic{position:relative;width:26px;height:26px;z-index:1}
+.node.cur .nb::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:4px solid #fff;animation:ringp 1.3s infinite}
+@keyframes ringp{0%{transform:scale(.85);opacity:1}100%{transform:scale(1.35);opacity:0}}
+.node .st{position:relative;z-index:2;margin-top:1px;display:flex;gap:1px;color:#ffd75e;min-height:18px}.node .st .ic{width:18px;height:18px;filter:drop-shadow(0 1px 2px #000)}.node .st .off{color:rgba(0,0,0,.55)}
+.node.boss .st{margin-top:0}
+/* shop */
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:5px;margin-bottom:10px}
+.tabs button{border:0;background:none;border-radius:12px;padding:11px 4px;font-weight:800;color:var(--mut)}.tabs .on{background:var(--acc);color:#111}body.th-day .tabs .on{color:#fff}
+.snote{margin:0 4px 12px;line-height:1.45;font-size:13px}
+.shgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.shc{background:linear-gradient(180deg,color-mix(in srgb,var(--card) 86%,var(--acc)),var(--card) 45%);border:1px solid var(--line);border-radius:20px;padding:10px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px}
+.shc.eq{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+.ped{width:100%;height:96px;display:grid;place-items:center;background:radial-gradient(ellipse 60% 22% at 50% 88%,rgba(0,0,0,.45),transparent),radial-gradient(circle at 50% 45%,color-mix(in srgb,var(--acc) 38%,transparent),transparent 62%)}
+.ped img{width:84px;height:84px;object-fit:contain;filter:drop-shadow(0 6px 6px rgba(0,0,0,.45))}
+.shc b{font-size:16px}.shc .mut{font-size:12.5px;line-height:1.35;flex:1}.shc .mut small{color:var(--acc)}
+.buy,.eqb{width:100%;border-radius:13px;padding:11px 6px;font-weight:900;font-size:16px;border:1px solid var(--line);background:var(--bg2);color:var(--mut);display:flex;align-items:center;justify-content:center;gap:4px}
+.buy.can{background:linear-gradient(180deg,#5fe08a,#24a552);border:0;color:#04230f;box-shadow:0 4px 0 #126130}.buy.can:active{transform:translateY(3px);box-shadow:0 1px 0 #126130}
+.eqb{padding:9px 6px;font-size:14px;color:var(--acc);border-color:var(--acc)}.eqb.on{background:var(--acc);color:#111}
+.umax{display:flex;align-items:center;gap:4px;padding:9px 0}
+/* achievements */
+.medal{width:54px;height:54px;flex:none;border-radius:50%;display:grid;place-items:center;color:var(--mut);background:radial-gradient(circle at 35% 28%,#50555f,#23262d);box-shadow:inset 0 0 0 3px rgba(255,255,255,.08)}
+.medal .ic{width:27px;height:27px}.medal img{width:52px;height:52px;filter:saturate(.15) brightness(.6)}
+.ok .medal,.medal.big{color:#4a2c02;background:radial-gradient(circle at 35% 28%,#fff0b8,#e3ad35 55%,#97610c);box-shadow:0 4px 10px rgba(0,0,0,.35),inset 0 0 0 3px rgba(255,255,255,.35)}.ok .medal img{filter:none}
+.medal.big{width:84px;height:84px;margin:4px auto}.medal.big .ic{width:44px;height:44px}
+.arew{display:flex;align-items:center}.achc.ok .arew{color:var(--ok)}
+/* duel, skins, gallery */
+.bot{display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px;border-radius:20px;background:linear-gradient(180deg,color-mix(in srgb,var(--card) 82%,#8a3bd6),var(--card) 60%)}
+.bot img{width:118px;height:118px;margin:-6px 0 -2px;filter:drop-shadow(0 8px 7px rgba(0,0,0,.45))}.bot span{flex:1;line-height:1.35}.bot em{font-style:normal;color:var(--acc);font-weight:800;font-size:14px;display:flex;gap:4px;align-items:center}
+.sk{border-radius:20px;background:linear-gradient(180deg,color-mix(in srgb,var(--card) 82%,#1c7a86),var(--card) 62%)}.sk img{width:130px;height:130px;filter:drop-shadow(0 8px 7px rgba(0,0,0,.45))}.sk.lock{opacity:1}.sk.lock img{filter:brightness(.18) saturate(.2)}.sk .mut .ic{width:1.1em;height:1.1em}
+.gi.lock{color:var(--mut);gap:6px}.gi.lock .ic{width:26px;height:26px;opacity:.6}
+.vsrow{display:flex;align-items:center;justify-content:center;gap:4px}.vsrow img{width:112px;height:112px}.vsrow .fl{transform:scaleX(-1)}.vsrow i{color:var(--acc);font-size:26px}
+.voice.two{grid-template-columns:1.4fr 1fr}
+#vPtt.rec,#gTalk.rec{background:#c3203a!important;color:#fff;border-color:#fff!important;animation:recp 1s infinite}@keyframes recp{50%{box-shadow:0 0 0 9px rgba(255,70,90,.35)}}
+body.hear #gTalk{box-shadow:0 0 0 4px #7dffc0}
+/* game */
+body.v3 .hud{position:absolute;inset-inline:0;top:0;z-index:4;background:linear-gradient(180deg,rgba(0,0,0,.72),rgba(0,0,0,.42) 65%,transparent);padding-bottom:16px}
+.hl{align-items:center;text-shadow:0 1px 4px #000}.hearts{color:#ff4b5c;display:flex;align-items:center;gap:1px}.hearts .ic{width:17px;height:17px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.7))}.hearts .rv{color:#c07bff;margin-inline-start:6px}.hearts bdi{color:#fff;margin-inline-start:2px}
+.bar{height:13px;box-shadow:inset 0 1px 3px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.16)}
+.hud .ib{border-radius:14px;background:rgba(10,12,20,.55);backdrop-filter:blur(4px)}
+/* result */
+.md.res{overflow:visible;padding-top:0}.rport{width:128px;height:128px;margin:-58px auto -4px;display:block;object-fit:contain;filter:drop-shadow(0 8px 8px rgba(0,0,0,.5))}
+.ov.sheet{align-items:flex-end;background:linear-gradient(0deg,rgba(0,0,0,.75),transparent 62%);padding:0 10px calc(10px + env(safe-area-inset-bottom))}
+.ov.sheet .md{background:color-mix(in srgb,var(--card) 90%,transparent);backdrop-filter:blur(9px);animation:sheet .45s cubic-bezier(.2,1.2,.4,1)}@keyframes sheet{from{transform:translateY(60%);opacity:0}}
+.res h3{margin:2px 0 4px;font-size:27px}
+.rstars{display:flex;justify-content:center;gap:6px;color:#ffd24a;margin:2px 0 10px}.rstars .ic{width:46px;height:46px;filter:drop-shadow(0 3px 5px rgba(0,0,0,.5))}.rstars .ic:nth-child(2){width:58px;height:58px;margin-top:-10px}.rstars .off{color:var(--line)}
+.rstars .g1,.rstars .g2,.rstars .g3{animation:starin .5s cubic-bezier(.2,1.7,.4,1) both .35s}.rstars .g2{animation-delay:.6s}.rstars .g3{animation-delay:.85s}@keyframes starin{from{transform:scale(0) rotate(-80deg)}}
+.rstat{display:grid;grid-template-columns:repeat(auto-fit,minmax(86px,1fr));gap:7px}.rstat>div{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:7px 4px}.rstat small{display:block;color:var(--mut);font-size:11.5px}.rstat b{font-size:18px}.rstat .rec{border-color:var(--acc)}
+.rnew{color:var(--acc);font-weight:800;margin:10px 0 0;display:flex;gap:6px;justify-content:center;align-items:center}
+.rbtns{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}.rbtns .btn,.rbtns p{grid-column:1/-1;margin:0}.rbtns .half{grid-column:auto}
+@media (prefers-reduced-motion:reduce){.node.cur .nb::after,.rstars .ic,.ov.sheet .md{animation:none!important}}
+.vsrow{direction:rtl}.ov.sheet .rport{display:none}.ov.sheet .md{padding-top:12px}.rstat{grid-template-columns:repeat(auto-fit,minmax(70px,1fr))}
+body .htop .ib,body .hud .ib{color:#fff!important}.rstat b{white-space:nowrap;font-size:17px}
+@media (max-width:389px){.htop,.htop .grp{gap:5px}.htop .ib{width:38px;height:38px}.purse.sm{font-size:12.5px;padding:6px 9px;gap:8px}.m4 b{font-size:11.5px}}
+</style>
 </head>
 <body>
 <section class="screen on" id="home">
-  <canvas id="homeCv"></canvas>
   <div class="hwrap">
     <div class="htop">
-      <div class="grp"><button class="ib" id="hTheme" aria-label="theme">◐</button><button class="ib" id="hSet" aria-label="settings">⚙️</button></div>
-      <div class="grp"><button class="ib" data-go="rules" aria-label="how to play">❓</button><button class="ib" id="hAbout" aria-label="about">ℹ️</button></div>
+      <div class="grp"><button class="ib" id="hSet" aria-label="settings"><svg class="ic" viewBox="0 0 24 24" data-ic="gear"></svg></button><button class="ib" id="hTheme" aria-label="theme"><svg class="ic" viewBox="0 0 24 24" data-ic="theme"></svg></button></div>
+      <div class="purse sm"><span id="hStars"></span><span id="hCoins"></span></div>
+      <div class="grp"><button class="ib" data-go="rules" aria-label="how to play"><svg class="ic" viewBox="0 0 24 24" data-ic="help"></svg></button><button class="ib" id="hAbout" aria-label="about"><svg class="ic" viewBox="0 0 24 24" data-ic="info"></svg></button></div>
     </div>
     <div class="logo"><h1>SnakeNest</h1><p data-t="tagline"></p></div>
     <div class="menu">
-      <button class="mb pri" data-go="levels"><span class="em">🐍</span><span><span data-t="play_levels"></span><small id="hLvSub"></small></span></button>
-      <button class="mb" data-go="duel"><span class="em">⚔️</span><span><span data-t="play_duel"></span><small id="hDuelSub"></small></span></button>
-      <button class="mb" data-go="online"><span class="em">🌐</span><span><span data-t="play_online"></span><small id="hOnSub"></small></span></button>
-      <button class="mb" data-go="daily"><span class="em">📅</span><span><span data-t="play_daily"></span><small id="hDailySub"></small></span></button>
-      <div class="mrow"><button class="mb" data-go="gallery"><span class="em">🖼️</span><span><span data-t="gallery"></span><small id="hGalSub"></small></span></button><button class="mb" data-go="skins"><span class="em">🎨</span><span><span data-t="skins"></span><small id="hSkinSub"></small></span></button></div>
-      <div class="mrow"><button class="mb" data-go="shop"><span class="em">🛒</span><span><span data-t="sh_title"></span><small id="hShopSub"></small></span></button><button class="mb" data-go="ach"><span class="em">🏆</span><span><span data-t="ach_title"></span><small id="hAchSub"></small></span></button></div>
-
+      <div class="hero" id="hHero"><img id="hSnake" alt=""><div class="htxt"><b id="hLv"></b><span id="hWorld"></span></div><div class="hgo"><button class="btn pri" id="hPlay"><svg class="ic" viewBox="0 0 24 24" data-ic="play"></svg><span data-t="play_now"></span></button><button class="btn glass" data-go="levels"><svg class="ic" viewBox="0 0 24 24" data-ic="map"></svg><span data-t="map"></span></button></div></div>
+      <div class="m3">
+        <button class="mt" data-go="duel"><svg class="ic" viewBox="0 0 24 24" data-ic="swords"></svg><b data-t="play_duel"></b><small id="hDuelSub"></small></button>
+        <button class="mt" data-go="online"><svg class="ic" viewBox="0 0 24 24" data-ic="globe"></svg><b data-t="play_online"></b><small id="hOnSub"></small></button>
+        <button class="mt" data-go="daily"><svg class="ic" viewBox="0 0 24 24" data-ic="cal"></svg><b data-t="play_daily"></b><small id="hDailySub"></small></button>
+      </div>
+      <div class="m4">
+        <button data-go="shop"><svg class="ic" viewBox="0 0 24 24" data-ic="cart"></svg><b data-t="sh_title"></b><small id="hShopSub"></small></button>
+        <button data-go="skins"><svg class="ic" viewBox="0 0 24 24" data-ic="snake"></svg><b data-t="skins"></b><small id="hSkinSub"></small></button>
+        <button data-go="gallery"><svg class="ic" viewBox="0 0 24 24" data-ic="pic"></svg><b data-t="gallery"></b><small id="hGalSub"></small></button>
+        <button data-go="ach"><svg class="ic" viewBox="0 0 24 24" data-ic="cup"></svg><b data-t="ach_title"></b><small id="hAchSub"></small></button>
+      </div>
     </div>
     <div class="badge">AppNest · <b>SnakeNest</b> · v<span class="ver"></span></div>
   </div>
@@ -254,7 +367,7 @@ body.pad-on .wpn{display:none!important}
 <section class="screen" id="gallery"><div class="top"><button class="bk" data-back></button><h2 data-t="gallery"></h2><span class="mut" id="galCount"></span></div><div class="body"><div class="ggrid" id="ggrid"></div></div></section>
 
 <section class="screen" id="duel"><div class="top"><button class="bk" data-back></button><h2 data-t="duel_title"></h2></div>
-  <div class="body"><div class="card"><p style="margin:0;line-height:1.55" data-t="duel_desc"></p></div><div class="bots" id="bots"></div><button class="btn pri" id="duelGo">⚔️ <span data-t="start"></span></button></div></section>
+  <div class="body"><div class="card"><p style="margin:0;line-height:1.55" data-t="duel_desc"></p></div><div class="bots" id="bots"></div><button class="btn pri" id="duelGo"><span data-t="start"></span></button></div></section>
 
 <section class="screen" id="online"><div class="top"><button class="bk" data-back></button><h2 data-t="play_online"></h2></div><div class="body" id="onBody"></div></section>
 
@@ -262,7 +375,7 @@ body.pad-on .wpn{display:none!important}
 <section class="screen" id="ach"><div class="top"><button class="bk" data-back></button><h2 data-t="ach_title"></h2><span class="mut" id="achCount"></span></div><div class="body" id="achBody"></div></section>
 
 <section class="screen" id="daily"><div class="top"><button class="bk" data-back></button><h2 data-t="daily_title"></h2></div>
-  <div class="body"><div class="card" style="text-align:center"><div style="font-size:54px" id="dIcon">📅</div><h3 id="dDate" style="margin:6px 0"></h3><p class="mut" data-t="daily_desc"></p><p id="dInfo" style="font-weight:700"></p></div><button class="btn pri" id="dailyGo">▶ <span data-t="start"></span></button></div></section>
+  <div class="body"><div class="card" style="text-align:center"><div class="medal big" id="dIcon"><svg class="ic" viewBox="0 0 24 24" data-ic="cal"></svg></div><h3 id="dDate" style="margin:6px 0"></h3><p class="mut" data-t="daily_desc"></p><p id="dInfo" style="font-weight:700"></p></div><button class="btn pri" id="dailyGo"><span data-t="start"></span></button></div></section>
 
 <section class="screen" id="skins"><div class="top"><button class="bk" data-back></button><h2 data-t="skins_title"></h2><span class="mut" id="skStars"></span></div><div class="body"><div class="sgrid" id="sgrid"></div></div></section>
 
@@ -273,8 +386,8 @@ body.pad-on .wpn{display:none!important}
 <section class="screen" id="about"><div class="top"><button class="bk" data-back></button><h2 data-t="about"></h2></div><div class="body" id="abBody"></div></section>
 
 <section class="screen" id="game">
-  <div class="hud">
-    <button class="ib" id="gPause" aria-label="pause">⏸</button><button class="ib" id="gTalk" aria-label="talk" style="display:none">🎙</button>
+  <div class="hud" id="hudBar">
+    <button class="ib" id="gPause" aria-label="pause"><svg class="ic" viewBox="0 0 24 24" data-ic="pause"></svg></button><button class="ib" id="gTalk" aria-label="talk" style="display:none"><svg class="ic" viewBox="0 0 24 24" data-ic="mic"></svg></button>
     <div class="hmid">
       <div class="hl"><span id="gL"></span><span id="gM"></span><span id="gR" class="hearts"></span></div>
       <div class="bar" id="gBar"><i class="p1" id="gB1"></i><i class="p2" id="gB2"></i><span class="tg" id="gTg"></span></div>
@@ -286,7 +399,95 @@ body.pad-on .wpn{display:none!important}
 <div class="snack" id="snack"></div>
 <input type="file" id="fileIn" accept=".json,application/json" hidden>
 <script>/* =====================================================================
-   NestLink 1.1 — AppNest online multiplayer module (WebRTC via PeerJS)
+   NestRelay 1.0 — a detour for NestLink when two phones cannot reach each
+   other directly (router isolation, carrier NAT). Small MQTT 3.1.1 client
+   over WebSocket; every payload is AES-GCM encrypted with a key made from
+   the room code. Connections look like PeerJS data connections:
+   { open, send(obj), on(event, fn), close() }.
+   ===================================================================== */
+const NestRelay = (() => {
+  const BROKERS = ['wss://broker.hivemq.com:8884/mqtt', 'wss://broker.emqx.io:8084/mqtt']   // best first (measured from Israel);
+  const te = new TextEncoder(), td = new TextDecoder();
+  const rid = () => Math.random().toString(36).slice(2, 12);
+  const str = s => { const b = te.encode(s); return [b.length >> 8, b.length & 255, ...b]; };
+  function packet(type, head, body) {
+    let n = head.length + (body ? body.length : 0); const len = [];
+    do { let d = n % 128; n = Math.floor(n / 128); if (n) d |= 128; len.push(d); } while (n);
+    const out = new Uint8Array(1 + len.length + head.length + (body ? body.length : 0));
+    out[0] = type; out.set(len, 1); out.set(head, 1 + len.length); if (body) out.set(body, 1 + len.length + head.length);
+    return out;
+  }
+  function line(url, topics, onMsg, onState) {           // one broker, kept alive
+    let ws = null, up = false, dead = false, ping = 0, retry = 0, buf = new Uint8Array(0), pong = 0;
+    const set = v => { if (up !== v) { up = v; onState(v); } };
+    function open() {
+      clearTimeout(retry); if (dead) return;
+      try { ws = new WebSocket(url, 'mqtt'); } catch (e) { retry = setTimeout(open, 4000); return; }
+      const me = ws; ws.binaryType = 'arraybuffer'; buf = new Uint8Array(0);
+      const giveUp = setTimeout(() => { if (me === ws && !up) me.close(); }, 9000);
+      ws.onopen = () => me.send(packet(0x10, [...str('MQTT'), 4, 2, 0, 60, ...str('nest' + rid() + rid())]));
+      ws.onmessage = e => { const a = new Uint8Array(e.data), b = new Uint8Array(buf.length + a.length); b.set(buf); b.set(a, buf.length); buf = b; parse(me); };
+      ws.onerror = () => {};
+      ws.onclose = () => { clearTimeout(giveUp); if (me !== ws) return; clearInterval(ping); ws = null; set(false); if (!dead) retry = setTimeout(open, 2000); };
+    }
+    function parse(me) {
+      for (;;) {
+        let n = 0, m = 1, i = 1; if (buf.length < 2) return;
+        for (;;) { if (i >= buf.length) return; const d = buf[i++]; n += (d & 127) * m; m *= 128; if (!(d & 128)) break; }
+        if (buf.length < i + n) return;
+        const t = buf[0] >> 4, b = buf.slice(i, i + n); buf = buf.slice(i + n);
+        if (t === 2) { if (b[1]) { me.close(); return; } me.send(packet(0x82, [0, 1, ...topics.flatMap(x => [...str(x), 0])])); }
+        else if (t === 9) { pong = Date.now(); clearInterval(ping); ping = setInterval(() => { if (Date.now() - pong > 45000) { me.close(); return; } try { me.send(new Uint8Array([0xc0, 0])); } catch (e) {} }, 15000); set(true); }
+        else if (t === 13) pong = Date.now();
+        else if (t === 3) { const l = b[0] << 8 | b[1]; onMsg(b.slice(2 + l)); }
+      }
+    }
+    open();
+    return {
+      get up() { return up; }, backed: () => !!ws && ws.bufferedAmount > 24000,
+      pub: (topic, body) => { if (up) try { ws.send(packet(0x30, str(topic), body)); } catch (e) {} },
+      kick: () => { if (dead) return; if (ws) { const w = ws; ws = null; clearInterval(ping); try { w.close(); } catch (e) {} set(false); } open(); },
+      stop: () => { dead = true; clearTimeout(retry); clearInterval(ping); if (ws) { const w = ws; ws = null; setTimeout(() => { try { w.close(); } catch (e) {} }, 150); } }
+    };
+  }
+  /* role 'host': onConn(conn) for every guest who asks in · role 'guest': onConn(conn) once the host has answered */
+  function create(o) {
+    const me = rid(), conns = {}, lines = []; let key = null, base = '', stopped = false, syn = 0, out = Promise.resolve(), inn = Promise.resolve();
+    const host = o.role === 'host';
+    function seal(ln, topic, m) {
+      out = out.then(async () => { const iv = crypto.getRandomValues(new Uint8Array(12)), c = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, te.encode(JSON.stringify(m)))), b = new Uint8Array(12 + c.length); b.set(iv); b.set(c, 12); ln.pub(topic, b); }).catch(() => {});
+    }
+    function conn(ln, other) {
+      const h = {}, c = { open: true, relay: true, peer: 'relay-' + other, ln, other, on: (k, f) => { (h[k] = h[k] || []).push(f); }, emit: (k, a) => (h[k] || []).forEach(f => f(a)),
+        send: d => { if (c.open) seal(ln, base + (host ? '/g/' + other : '/h'), { f: me, d }); }, backed: () => ln.backed(),
+        close: quiet => { if (!c.open) return; if (!quiet) seal(ln, base + (host ? '/g/' + other : '/h'), { f: me, x: 1 }); c.open = false; if (conns[other] === c) delete conns[other]; setTimeout(() => c.emit('close'), 0); } };
+      return c;
+    }
+    function got(ln, raw) {
+      inn = inn.then(async () => {
+        let m; try { m = JSON.parse(td.decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.slice(0, 12) }, key, raw.slice(12)))); } catch (e) { return; }
+        if (stopped || !m || !m.f) return; let c = conns[m.f];
+        if (m.s && host) { if (!c || !c.open || c.ln !== ln) { if (c) c.close(true); c = conns[m.f] = conn(ln, m.f); o.onConn(c); } seal(ln, base + '/g/' + m.f, { f: me, a: 1 }); return; }
+        if (m.a && !host) { if (!Object.keys(conns).length) { clearInterval(syn); c = conns[m.f] = conn(ln, m.f); o.onConn(c); } return; }
+        if (!c || c.ln !== ln) return;
+        if (m.x) { c.close(true); return; } if (m.d) c.emit('data', m.d);
+      });
+    }
+    function ask() { clearInterval(syn); let k = 0; const f = () => { if (stopped || Object.keys(conns).length) return; const n = k++, up = n < 4 ? lines.slice(0, 1).filter(l => l.up) : lines.filter(l => l.up); if (up.length) seal(up[Math.floor(n / 4) % up.length], base + '/h', { f: me, s: 1 }); }; f(); syn = setInterval(f, 1000); }
+    (async () => {
+      const dig = async s => new Uint8Array(await crypto.subtle.digest('SHA-256', te.encode(s)));
+      const id = await dig('nest-room|' + o.app + '|' + o.code), k = await dig('nest-key|' + o.app + '|' + o.code + '|' + o.app);
+      key = await crypto.subtle.importKey('raw', k, 'AES-GCM', false, ['encrypt', 'decrypt']); base = 'appnest/' + Array.from(id.slice(0, 16), x => x.toString(16).padStart(2, '0')).join('');
+      if (stopped) return;
+      (o.brokers || BROKERS).forEach(u => { const ln = line(u, [base + (host ? '/h' : '/g/' + me)], raw => got(ln, raw), v => { if (!v) for (const q in conns) if (conns[q].ln === ln) conns[q].close(true); if (o.onState) o.onState(); }); lines.push(ln); });
+      if (!host) ask();
+    })();
+    return { ask, wake: () => lines.forEach(l => l.kick()), get up() { return lines.some(l => l.up); }, stop: () => { for (const q in conns) conns[q].close(); clearInterval(syn); stopped = true; out.then(() => lines.forEach(l => l.stop())); } };
+  }
+  return { create };
+})();
+/* =====================================================================
+   NestLink 1.7 — AppNest online multiplayer module (WebRTC via PeerJS)
    One file, drop into any AppNest game. No server of our own:
    - a public PeerJS server only introduces the phones; game data, voice
      and voice messages then travel directly phone-to-phone.
@@ -302,6 +503,22 @@ body.pad-on .wpn{display:none!important}
         After a reconnect, if the other side already got more messages than we
         remember sending (we restored an older saved session), numbering continues
         after theirs instead of being silently ignored.
+   1.7: a voice message is confirmed by the other phone and sent again when it is not (onVoiceSent);
+        recording opens the microphone only while recording, so Android keeps the loudspeaker.
+   1.6: a failed voice call or a late 'peer-unavailable' no longer marks an open room as lost;
+        no PeerJS calls to friends who are on the relay.
+   1.5: over a relay the greeting is repeated until answered (one lost message used to leave
+        both sides waiting for ever).
+   1.4: opt.relay — when the phones cannot reach each other directly within a few seconds,
+        the room goes through NestRelay (encrypted). No live calls there: push-to-talk
+        is sent as a short voice message when the button is let go. api.relayed tells.
+   1.3: the room survives the host leaving the screen (sending the invite in WhatsApp!):
+        a lost line to the introduction server is not an error — we reconnect with the
+        same code and the same token, at once when the page is visible again. The code
+        never changes after it was shown. L.problem = null | 'nf' | 'slow' | 'net'.
+   1.2: a guest who reloads the page returns to the same seat.
+   1.2: fast(d) — live state for real-time games: goes out only on an open line, is not
+        numbered, stored or re-sent (onFast). Use send() for anything that must arrive.
    ===================================================================== */
 const NestLink = (() => {
   const CDNS = ['https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js', 'https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js', 'https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.5/peerjs.min.js'];
@@ -315,7 +532,7 @@ const NestLink = (() => {
   const unb64 = s => { const b = atob(s), a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; };
 
   function create(opt) {
-    const L = { status: 'off', lastErr: null, peer: null, conns: {}, retry: null, chunks: {}, calls: {}, audio: {}, mic: null, talking: false, openMic: false, rec: null, seen: {}, hb: {}, hbT: null };
+    const L = { status: 'off', lastErr: null, peer: null, conns: {}, retry: null, chunks: {}, calls: {}, audio: {}, mic: null, talking: false, openMic: false, rec: null, seen: {}, hb: {}, hbT: null, problem: null, fails: 0, idFails: 0, tried: 0, wanted: 0, hidden: 0, relay: null, since: 0, ptt: false };
     let S = null;                                         // the session — owned and persisted by the game
     const ev = (k, ...a) => { try { opt[k] && opt[k](...a); } catch (e) { console.error(e); } };
     const persist = () => ev('persist', S);
@@ -335,51 +552,92 @@ const NestLink = (() => {
 
     /* ---------- starting ---------- */
     async function start(session) {
-      close(true); S = session; persist();
+      close(true); S = session; if (!S.token) S.token = uid() + uid(); persist(); L.tried = L.since = Date.now(); if (isHost()) relayOn();
       L.hbT = setInterval(beat, 3000);                   // after close(), which clears it
       setStatus('connecting');
-      if (!(await loadPeer())) { setStatus('error', 'load'); return false; }
-      const peer = L.peer = new Peer(isHost() ? roomId(S.code) : undefined, peerOpts());
+      if (!(await loadPeer())) { if (!opt.relay || !S) { setStatus('error', 'load'); return false; } relayOn(); return true; }
+      if (S !== session) return false;
+      const peer = L.peer = new Peer(isHost() ? roomId(S.code) : undefined, Object.assign(peerOpts(), { token: S.token }));
       peer.on('open', id => {
+        L.fails = 0; L.idFails = 0; if (L.problem === 'net') L.problem = null;
         S.pid = id; if (isHost()) { const me = rosterEntry(0); if (me) { me.pid = id; me.online = true; } }
-        persist(); setStatus(isHost() ? 'waiting' : 'connecting'); if (!isHost()) connectHost();
+        persist(); if (!isOpen()) { setStatus(isHost() ? 'waiting' : 'connecting'); if (!isHost()) connectHost(); }
       });
       peer.on('connection', c => { if (isHost()) attach(c, null); });
       peer.on('call', onCall);
-      peer.on('disconnected', () => setTimeout(() => { try { if (L.peer === peer && !peer.destroyed) peer.reconnect(); } catch (e) {} }, 1500));
+      peer.on('disconnected', () => setTimeout(() => { if (L.peer === peer) revive(); }, 1200));
       peer.on('error', e => {
         const t = e && e.type;
-        if (t === 'unavailable-id') {                     // room id still held (e.g. after reload) — new code while nobody joined, else retry
-          if (S.roster.length < 2) { S.code = genCode(); persist(); ev('onCode', S.code); }
-          setTimeout(() => start(S), S.roster.length < 2 ? 300 : 4000); return;
+        if (t === 'unavailable-id') {                     // someone else holds the id
+          if (++L.idFails > 8 && S.roster.length < 2) { L.idFails = 0; S.code = genCode(); persist(); ev('onCode', S.code); }
+          return;                                         // beat() starts again with the same code
         }
-        if (t === 'peer-unavailable') { setStatus('notfound', 'nf'); scheduleRetry(); return; }
-        if (/network|server-error|socket/.test(t || '')) setStatus('error', 'net');
+        if (t === 'peer-unavailable') { if (isHost() || isOpen()) return; L.wanted = 0; L.problem = 'nf'; setStatus('notfound', 'nf'); scheduleRetry(); return; }
+        if (/network|server-error|socket/.test(t || '')) { if (++L.fails > 3) L.problem = 'net'; if (!isOpen()) setStatus('connecting', 'net'); }
       });
       return true;
     }
     function host(code) {
       return start({ role: 'host', code: code || genCode(), seat: 0, cid: uid(), roster: [{ seat: 0, name: opt.name ? opt.name() : '', online: true, cid: null, voice: false }], links: {} });
     }
-    function join(code) { return start({ role: 'guest', code: code.toUpperCase(), seat: null, cid: uid(), roster: [], links: {} }); }
+    function join(code) { let id = uid(); try { const k = 'nl_' + code.toUpperCase(); id = sessionStorage.getItem(k) || id; sessionStorage.setItem(k, id); } catch (e) {} return start({ role: 'guest', code: code.toUpperCase(), seat: null, cid: id, roster: [], links: {} }); }
     function resume(session) { return start(session); }
-    function scheduleRetry() { clearTimeout(L.retry); if (S && !isHost() && !(L.conns[0] && L.conns[0].open)) L.retry = setTimeout(connectHost, 3000); }
-    function connectHost() { if (!L.peer || L.peer.destroyed || (L.conns[0] && L.conns[0].open)) return; attach(L.peer.connect(roomId(S.code), { reliable: true, serialization: 'json' }), 0); scheduleRetry(); }
+    const forced = typeof location !== 'undefined' && /[?&]relay=1/.test(location.search);   // tests: pretend there is no direct way
+    function relayOn() {
+      if (!opt.relay || L.relay || !S) return;
+      const q = new URLSearchParams(location.search).get('relayhost');
+      L.relay = NestRelay.create({ app: opt.app || 'nest', code: S.code, role: S.role, brokers: q ? q.split(',') : undefined, onConn: c => {
+        if (!isHost() && L.conns[0] && L.conns[0].open) { c.close(); return; }
+        attach(c, isHost() ? null : 0);
+      } });
+    }
+    const relayed = () => Object.values(L.conns).some(c => c.relay && c.open);
+    function revive() {                                   // line to the introduction server is down → bring it back, same id
+      const p = L.peer; if (!S || !p) return;
+      if (p.destroyed || (!p.open && !p.disconnected && Date.now() - L.tried > 15000)) { if (!isOpen()) start(S); return; }
+      if (p.disconnected) { L.tried = Date.now(); try { p.reconnect(); } catch (e) {} }
+    }
+    function wake() {                                     // the page is on screen again, or the network is back
+      if (S && L.relay && L.hidden && Date.now() - L.hidden > 8000 && !(isOpen() && !relayed())) L.relay.wake();
+      if (!S || !L.peer) { L.hidden = 0; return; }
+      const away = L.hidden ? Date.now() - L.hidden : 99999, p = L.peer; L.hidden = 0;
+      if (away > 8000 && !p.destroyed && p.open) { try { p.disconnect(); } catch (e) {} }   // the socket may be dead without knowing it
+      revive(); if (!isHost() && !isOpen()) scheduleRetry();
+    }
+    if (typeof document !== 'undefined') {
+      document.addEventListener('visibilitychange', () => { if (document.hidden) L.hidden = Date.now(); else wake(); });
+      window.addEventListener('online', wake);
+    }
+    function scheduleRetry() { clearTimeout(L.retry); if (S && !isHost() && !(L.conns[0] && L.conns[0].open)) L.retry = setTimeout(connectHost, L.wanted ? 9000 : 3000); }
+    function connectHost() {
+      if (!isHost() && S && !isOpen() && (forced || Date.now() - L.since > 6000)) { if (L.relay) L.relay.ask(); else relayOn(); }
+      if (forced) { scheduleRetry(); return; }
+      if (!L.peer || L.peer.destroyed || (L.conns[0] && L.conns[0].open)) return; if (!L.peer.open) { revive(); L.wanted = 0; scheduleRetry(); return; } if (!L.wanted) L.wanted = Date.now(); else if (Date.now() - L.wanted > 25000) { L.problem = 'slow'; setStatus('connecting', 'slow'); } attach(L.peer.connect(roomId(S.code), { reliable: true, serialization: 'json' }), 0); scheduleRetry(); }
 
     /* ---------- connections ---------- */
     function attach(c, seat) {
+      let greeted = false, tries = 0;                     // 1.5
       let mySeat = seat;                                  // the seat at the other end of this connection
       const onOpen = () => {
-        if (!isHost()) { L.conns[0] = c; rawTo(0, { t: 'hi', cid: S.cid, name: opt.name ? opt.name() : '', have: link(0).lastIn, v: opt.version, hb: 1 }); }
+        if (!isHost()) { L.conns[0] = c; const greet = () => {
+          if (greeted || !S || L.conns[0] !== c || !c.open) return;
+          if (++tries > 9) { try { c.close(); } catch (e) {} return; }     // 1.5: nobody answers on this line → ask for a new one
+          if (c.relay) setTimeout(greet, 900);            // 1.5: a relay may drop the greeting or its answer → say it again until answered
+          rawTo(0, { t: 'hi', cid: S.cid, name: opt.name ? opt.name() : '', have: link(0).lastIn, fresh: !link(0).lastIn && !link(0).seq, v: opt.version, hb: 1 }); }; greet(); }
       };
       if (c.open) onOpen(); else c.on('open', onOpen);
       c.on('data', m => {
         if (!m || !m.t) return;
         const key = isHost() ? mySeat : 0;                // 1.1 heartbeat: remember when we last heard from them
         if (key != null) L.seen[key] = Date.now();
-        if (m.t === 'ping') { if (key != null) L.hb[key] = 1; return; }
+        if (m.t === 'ping') { if (key != null) { L.hb[key] = 1; if (m.q > link(key).lastIn) rawTo(key, { t: 'need', have: link(key).lastIn }); } return; }   // 1.4: q = last number sent → a lost message is asked for again
+        if (isHost() && m.t === 'hi' && mySeat != null && L.conns[mySeat] === c) {   // 1.5: the same greeting again — our answer was lost
+          rawTo(mySeat, { t: 'hi', seat: mySeat, have: link(mySeat).lastIn, roster: S.roster, v: opt.version, hb: 1 }); return;
+        }
         if (isHost() && m.t === 'hi') {                   // a guest introduces itself → give it a seat (same seat when it comes back)
           let p = S.roster.find(x => x.cid === m.cid);
+          if (!p && S.roster.length >= max()) { p = S.roster.find(x => x.seat && !x.online); if (p) { p.cid = m.cid; delete S.links[p.seat]; } }   // 1.2: a friend who reopened the page gets the empty seat back
+          else if (p && m.fresh) delete S.links[p.seat];                       // 1.2: page was reloaded — old messages are of no use to it
           if (!p) {
             if (S.roster.length >= max()) { try { c.send({ t: 'full' }); c.close(); } catch (e) {} return; }
             let s = 1; while (S.roster.some(x => x.seat === s)) s++;
@@ -393,23 +651,24 @@ const NestLink = (() => {
           rawTo(mySeat, { t: 'hi', seat: mySeat, have: link(mySeat).lastIn, roster: S.roster, v: opt.version, hb: 1 });
           link(mySeat).out.filter(x => x.seq > (m.have || 0)).forEach(x => rawTo(mySeat, x));
           if (m.v && opt.version && m.v.split('.')[0] !== opt.version.split('.')[0]) ev('onVersion', m.v);
-          persist(); broadcastRoster(); setStatus('open'); callEveryone();
+          L.problem = null; persist(); broadcastRoster(); setStatus('open'); callEveryone();
           return;
         }
         if (!isHost() && m.t === 'hi') {
+          if (greeted) return; greeted = true;
           S.seat = m.seat; S.roster = m.roster || []; L.seen[0] = Date.now(); L.hb[0] = m.hb ? 1 : 0;
           if ((m.have || 0) > link(0).seq) link(0).seq = m.have;            // 1.1: same protection on the guest side
           persist();
           link(0).out.filter(x => x.seq > (m.have || 0)).forEach(x => rawTo(0, x));
           if (m.v && opt.version && m.v.split('.')[0] !== opt.version.split('.')[0]) ev('onVersion', m.v);
-          clearTimeout(L.retry); setStatus('open'); ev('onRoster', S.roster); callEveryone(); return;
+          clearTimeout(L.retry); L.wanted = 0; L.problem = null; setStatus('open'); ev('onRoster', S.roster); callEveryone(); return;
         }
         if (m.t === 'full') { setStatus('full', 'full'); close(true); return; }
         onData(m, isHost() ? mySeat : 0);
       });
       const gone = () => {
         if (isHost()) { if (mySeat == null || L.conns[mySeat] !== c) return; delete L.conns[mySeat]; const p = rosterEntry(mySeat); if (p) p.online = false; persist(); broadcastRoster(); setStatus(Object.keys(L.conns).length ? 'open' : 'waiting'); }
-        else { if (L.conns[0] !== c) return; delete L.conns[0]; setStatus('reconnecting'); scheduleRetry(); }
+        else { if (L.conns[0] !== c) return; delete L.conns[0]; L.since = c.relay ? 0 : Date.now(); setStatus('reconnecting'); scheduleRetry(); }
         stopAudioFrom(mySeat);
       };
       c.on('close', gone); c.on('error', gone);
@@ -418,13 +677,15 @@ const NestLink = (() => {
 
     /* ---------- messages ---------- */
     function onData(m, via) {
+      if (m.t === 'f') { ev('onFast', m.d, via); return; }
       if (m.t === 'roster') { S.roster = m.roster; persist(); ev('onRoster', S.roster); callEveryone(); return; }
       if (m.t === 'need') { link(via).out.filter(x => x.seq > m.have).forEach(x => rawTo(via, x)); return; }
+      if (m.t === 'va') { const o = L.vmOut && L.vmOut[m.id]; if (o) { clearTimeout(o.t); delete L.vmOut[m.id]; ev('onVoiceSent', true); } return; }
       if (m.t === 'emo' || m.t === 'talk' || m.t === 'vm') {
         if (isHost()) rawAll(m, via);                     // relay to the other guests
         if (m.t === 'emo') ev('onEmoji', m.e, m.from);
         else if (m.t === 'talk') { const p = rosterEntry(m.from); if (p) p.talking = m.on; ev('onTalk', m.from, m.on); }
-        else gotChunk(m);
+        else gotChunk(m, via);
         return;
       }
       if (m.t === 'voice') { const p = rosterEntry(m.from); if (p) p.voice = m.on; if (isHost()) { rawAll(m, via); broadcastRoster(); } callEveryone(); return; }
@@ -439,7 +700,8 @@ const NestLink = (() => {
     function seqTo(seat, d, from, priv) {
       const lk = link(seat), m = { t: 'm', seq: ++lk.seq, from, d }; if (priv) m.p = 1;
       lk.out.push(m); if (lk.out.length > 300) lk.out.splice(0, lk.out.length - 300);
-      rawTo(seat, m);
+      rawTo(seat, m); const c = L.conns[seat];
+      if (c && c.relay) [350, 900, 1700].forEach(ms => setTimeout(() => { if (L.conns[seat] === c) rawTo(seat, m); }, ms));   // a relay may drop one; copies are ignored by number
     }
     function send(d) {                                    // reliable, ordered, reaches every other player
       if (!S) return;
@@ -452,6 +714,11 @@ const NestLink = (() => {
       if (isHost()) { if (S.roster.some(p => p.seat === seat)) seqTo(seat, d, 0, true); }
       else seqTo(0, d, S.seat, true);
       persist();
+    }
+    function fast(d) {                                    // false = the line is backed up, try again with fresher state
+      if (!S) return false;
+      for (const s in L.conns) { const c = L.conns[s], dc = c && c.dataChannel; if (c && c.backed && c.backed() || dc && dc.bufferedAmount > 24000 || c && c.bufferSize > 2) return false; }
+      rawAll({ t: 'f', d }); return true;
     }
     function emoji(e) { if (S) rawAll({ t: 'emo', e, from: S.seat }); }
     const isOpen = () => !!S && (isHost() ? Object.values(L.conns).some(c => c.open) : !!(L.conns[0] && L.conns[0].open));
@@ -469,7 +736,7 @@ const NestLink = (() => {
     function callEveryone() {                             // each phone with a mic sends its own one-way audio call to every other phone
       if (!L.mic || !L.peer || !S) return;
       for (const p of S.roster) {
-        if (p.seat === S.seat || !p.online || !p.pid) continue;
+        if (p.seat === S.seat || !p.online || !p.pid || /^relay-/.test(p.pid) || (L.conns[p.seat] || {}).relay) continue;
         const c = L.calls[p.seat]; if (c && !c._dead) continue;
         try { const call = L.peer.call(p.pid, L.mic, { metadata: { seat: S.seat } }); L.calls[p.seat] = call; call.on('close', () => { call._dead = true; }); call.on('error', () => { call._dead = true; }); } catch (e) {}
       }
@@ -484,38 +751,51 @@ const NestLink = (() => {
     }
     function stopAudioFrom(seat) { const a = L.audio[seat]; if (a) { a.srcObject = null; a.remove(); delete L.audio[seat]; } const c = L.calls[seat]; if (c) { try { c.close(); } catch (e) {} delete L.calls[seat]; } }
     async function talk(on) {
+      if (relayed()) {                                    // walkie-talkie: record while held, send on release
+        L.ptt = on; if (!on) { recStop(); rawAll({ t: 'talk', on: false, from: S.seat }); return true; }
+        const ok = await recStart(20); if (ok) { rawAll({ t: 'talk', on: true, from: S.seat }); if (!L.ptt) recStop(); } return ok;
+      }
       if (on && !(await micOn())) return false;
       if (!L.mic) return false;
       L.talking = on || L.openMic; L.mic.getAudioTracks().forEach(t => t.enabled = L.talking);
       rawAll({ t: 'talk', on: L.talking, from: S.seat }); return true;
     }
-    async function setOpenMic(on) { L.openMic = on; if (on && !(await micOn())) { L.openMic = false; return false; } return talk(on); }
+    async function setOpenMic(on) { if (on && relayed()) { ev('onRelayNoLive'); return false; } L.openMic = on; if (on && !(await micOn())) { L.openMic = false; return false; } return talk(on); }
 
     /* ---------- voice messages ---------- */
     async function recStart(maxSec) {
-      if (L.rec || !(await micOn())) return false;
-      const track = L.mic.getAudioTracks()[0].clone(); track.enabled = true;
+      if (L.rec || L.recWait) return false;
+      let src = null; L.recWait = true;
+      if (!L.mic) try { src = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }); } catch (e) { L.recWait = false; ev('onMicError', e && e.name); return false; }
+      L.recWait = false; const track = (src || L.mic).getAudioTracks()[0].clone(); track.enabled = true; const free = () => { track.stop(); if (src) src.getTracks().forEach(t => t.stop()); };
+      if (!S) { free(); return false; }
       const st = new MediaStream([track]), mime = ['audio/webm;codecs=opus', 'audio/ogg;codecs=opus', 'audio/webm', 'audio/mp4'].find(t => window.MediaRecorder && MediaRecorder.isTypeSupported(t)) || '';
-      let r; try { r = new MediaRecorder(st, mime ? { mimeType: mime, audioBitsPerSecond: 24000 } : undefined); } catch (e) { ev('onMicError', 'rec'); return false; }
+      let r; try { r = new MediaRecorder(st, mime ? { mimeType: mime, audioBitsPerSecond: 24000 } : undefined); } catch (e) { free(); ev('onMicError', 'rec'); return false; }
       const parts = [], t0 = Date.now();
       L.rec = { r, track, t0, timer: setTimeout(() => recStop(), (maxSec || 20) * 1000) };
       r.ondataavailable = e => { if (e.data && e.data.size) parts.push(e.data); };
       r.onstop = async () => {
-        track.stop();
+        free();
         const dur = Math.round((Date.now() - t0) / 100) / 10, blob = new Blob(parts, { type: r.mimeType || mime || 'audio/webm' });
         if (L.rec && L.rec.cancel || dur < .4 || !blob.size) { L.rec = null; ev('onRecState', false); return; }
         L.rec = null; ev('onRecState', false);
         const data = b64(await blob.arrayBuffer()), id = uid(), CH = 12000, n = Math.ceil(data.length / CH);
-        for (let i = 0; i < n; i++) rawAll({ t: 'vm', id, i, n, dur, mime: blob.type, from: S.seat, data: data.slice(i * CH, (i + 1) * CH) });
+        if (!S) return; L.vmOut = L.vmOut || {}; const o = L.vmOut[id] = { tries: 0 }, from = S.seat;
+        const out = () => {
+          if (!S || L.vmOut[id] !== o) return; if (o.tries++ > 3) { delete L.vmOut[id]; ev('onVoiceSent', false); return; }
+          for (let i = 0; i < n; i++) rawAll({ t: 'vm', id, i, n, dur, mime: blob.type, from, data: data.slice(i * CH, (i + 1) * CH) });
+          o.t = setTimeout(out, 2500 + n * 250);
+        }; out();
         ev('onVoiceMsg', URL.createObjectURL(blob), dur, S.seat, true);
       };
       r.start(); ev('onRecState', true, t0); return true;
     }
     function recStop(cancel) { if (!L.rec) return; clearTimeout(L.rec.timer); L.rec.cancel = !!cancel; try { L.rec.r.stop(); } catch (e) {} }
-    function gotChunk(m) {
+    function gotChunk(m, via) {
+      L.vmIn = L.vmIn || []; if (L.vmIn.includes(m.id)) { rawTo(via, { t: 'va', id: m.id }); return; }
       const c = L.chunks[m.id] || (L.chunks[m.id] = { parts: [], got: 0, t: Date.now() });
       if (c.parts[m.i] == null) { c.parts[m.i] = m.data; c.got++; }
-      if (c.got === m.n) { delete L.chunks[m.id]; const blob = new Blob([unb64(c.parts.join(''))], { type: m.mime || 'audio/webm' }); ev('onVoiceMsg', URL.createObjectURL(blob), m.dur, m.from, false); }
+      if (c.got === m.n) { delete L.chunks[m.id]; L.vmIn.push(m.id); if (L.vmIn.length > 40) L.vmIn.shift(); rawTo(via, { t: 'va', id: m.id }); const blob = new Blob([unb64(c.parts.join(''))], { type: m.mime || 'audio/webm' }); ev('onVoiceMsg', URL.createObjectURL(blob), m.dur, m.from, false); }
       for (const k in L.chunks) if (Date.now() - L.chunks[k].t > 60000) delete L.chunks[k];
     }
 
@@ -525,9 +805,10 @@ const NestLink = (() => {
        Peers on 1.0 never ping, so they are never dropped by mistake. */
     function beat() {
       if (!S) return;
-      const now = Date.now();
+      const now = Date.now(); revive();
+      if (!isHost() && !isOpen()) { if (!L.peer) connectHost(); else if (!L.relay && now - L.since > 4000) relayOn(); }
       for (const k in L.conns) {
-        const s = +k; rawTo(s, { t: 'ping' });
+        const s = +k; rawTo(s, { t: 'ping', q: link(s).seq });
         if (!L.hb[s] || now - (L.seen[s] || now) < 10000) continue;
         L.hb[s] = 0; const c = L.conns[s]; delete L.conns[s]; try { c.close(); } catch (e) {}
         stopAudioFrom(s);
@@ -544,13 +825,14 @@ const NestLink = (() => {
       L.conns = {};
       if (L.mic) { L.mic.getTracks().forEach(t => t.stop()); L.mic = null; }
       L.calls = {}; L.talking = false;
+      if (L.relay) { L.relay.stop(); L.relay = null; }
       try { if (L.peer) L.peer.destroy(); } catch (e) {}
       L.peer = null; if (!keepSession) S = null; setStatus('off');
     }
 
     return {
-      host, join, resume, close, send, sendTo, emoji, isOpen, talk, setOpenMic, recStart, recStop,
-      get status() { return L.status; }, get error() { return L.lastErr; }, get session() { return S; },
+      host, join, resume, close, send, sendTo, fast, emoji, isOpen, talk, setOpenMic, recStart, recStop,
+      get status() { return L.status; }, get error() { return L.lastErr; }, get problem() { return L.problem; }, get relayed() { return relayed(); }, isLive: () => isOpen(), get session() { return S; },
       get seat() { return S ? S.seat : null; }, get roster() { return S ? S.roster : []; },
       get micReady() { return !!L.mic; }, get talking() { return L.talking; }, get openMic() { return L.openMic; }, get recording() { return !!L.rec; },
       inviteURL: () => location.origin + location.pathname + '?join=' + (S ? S.code : ''),
@@ -1358,6 +1640,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = API; else 
 </script>
 <script>var LANG = {
 he: {
+  on_keep: "אחרי ששלחת את ההזמנה חזור לכאן. החבר מתחבר כשהמשחק פתוח אצלך על המסך.", on_search: "מחפשים את החדר… בדוק שהקוד נכון, ובקש מהחבר שהמשחק יהיה פתוח אצלו על המסך. נתחבר לבד.", on_slow: "החדר נמצא, אבל הרשת לא נותנת לטלפונים להתחבר ישירות. נסו ששניכם תהיו על Wi-Fi.", on_net: "אין כרגע קשר לשרת החיבור. ממשיכים לנסות…", on_relay: "מחוברים דרך שרת ביניים, כי הרשת לא מאפשרת חיבור ישיר", v_relay: "בחיבור הזה הקול עובד כמו ווקי-טוקי: לחץ, דבר ושחרר, והחבר ישמע מיד אחרי", v_rec: "מקליט… שחררו כדי לשלוח", v_rec2: "מקליט… הקישו שוב על 🎙 כדי לשלוח", v_sending: "שולח את הקול…", v_heard: "{n} שומע אותך", v_low: "הקול הגיע, אבל כמעט לא שומעים. דברו קרוב יותר לטלפון", v_wait: "הקול הגיע. {n} צריך להקיש על המסך כדי לשמוע", v_fail: "הקול לא הגיע. נסו שוב", v_how: "לחיצה ארוכה: דברו ושחררו. הקשה קצרה: מתחילים להקליט, והקשה נוספת שולחת.", on_ver2: "לשניכם צריכה להיות אותה גרסה של המשחק. סגרו ופתחו אותו מחדש כדי לעדכן", play_now: "שחק", map: "מפת העולמות", next_lv: "השלב הבא", tab_up: "שדרוגים", retry_s: "שוב", upd_note: "גרסה 1.0 · לוח תלת־ממדי",
   s_view: 'תצוגה', view_3d: 'תלת־ממד', view_2d: 'רגילה', to_3d: 'עבור לתלת־ממד', to_2d: 'עבור לתצוגה רגילה',
   w7: "מעמקי הים", w7d: "ערים טבועות, בתולות ים ומפלצות מעמקים", w8: "ממלכת השמיים", w8d: "איים מרחפים, גריפונים וספינות אוויר", w9: "העולם התחתון", w9d: "שערי עצמות, שדים והבוס האחרון", sh_wpn: "נשקים מיוחדים", sh_wpn_note: "קונים פעם אחת ומשדרגים. בוחרים נשק אחד לכל משחק, והכפתור שלו מופיע במסך המשחק.", equip: "בחר", equipped: "בשימוש", wp_missile: "טיל מונחה", wp_missile_d: "מחפש לבד את היצור הקרוב ומתפוצץ עליו", wp_spin: "פגזים מסתובבים", wp_spin_d: "שלושה פגזים בספירלה שמכסים שטח רחב — קשה לכוון, כיף לפגוע", wp_shock: "שוקר", wp_shock_d: "הגוף והזנב מתחשמלים לכמה שניות — מי שנוגע בך משותק", wp_mine: "מוקש", wp_mine_d: "משאירים מאחור, ומי שעובר עליו מתפוצץ", wp_mirror: "מגן מראה", wp_mirror_d: "בועה סביב הראש שמחזירה יריות ויצורים", wp_slow: "האטת זמן", wp_slow_d: "כל היצורים והיריב זזים לאט לכמה שניות", wp_lv: "{n} שימושים בכל משחק", t_wpn_missile: "טיל שוגר!", t_wpn_spin: "פגזים!", t_wpn_shock: "שוקר פעיל!", t_wpn_mine: "מוקש הונח", t_wpn_mirror: "מגן מראה!", t_wpn_slow: "הזמן הואט!", t_zap: "התחשמל!", t_zap_me: "התחשמלת!", t_reflect: "הוחזר!", t_boom: "בום!", on_wpn: "נשקים מיוחדים באונליין", r11: "נשקים מיוחדים: קונים בחנות טיל מונחה, פגזים מסתובבים, שוקר, מוקש, מגן מראה או האטת זמן. הכפתור השמאלי מפעיל את הנשק שבחרת.", a_boss9: "אדון העולם התחתון", a_boss9_d: "נצח את כל תשעת הבוסים", a_arsenal: "ארסנל", a_arsenal_d: "קנה את כל ששת הנשקים המיוחדים",
   sh_title: "חנות", ach_title: "הישגים", coins: "מטבעות", buy: "קנה", maxed: "מקסימום", no_coins: "אין מספיק מטבעות", bought: "שודרג!", up_note: "השדרוגים פועלים בשלבים, באתגר היומי ונגד המחשב — לא באונליין, כדי שהקרב מול חבר יהיה הוגן.", res_coins: "מטבעות", ach_got: "הישג: {n}", t_shield: "המגן הציל את הזנב!", lvl_of: "רמה {a}/{b}", ach_count: "{a} מתוך {b}", up_speed: "נחש מהיר", up_speed_d: "+4% מהירות בכל רמה", up_ammo: "תחמושת התחלתית", up_ammo_d: "מתחילים כל שלב עם יריות ארס (2/3/4)", up_magnet: "מגנט בונוסים", up_magnet_d: "אוסף בונוסים מרחוק — משבצת או שתיים מהראש", up_dur: "בונוסים ארוכים", up_dur_d: "האצה והקפאה נמשכות 20% יותר בכל רמה", up_life: "חיים נוספים", up_life_d: "+1 חיים בתחילת כל שלב", up_shield: "מגן זנב", up_shield_d: "פעם אחת בכל שלב, פגיעה בזנב לא פוסלת", a_cap1: "צעד ראשון", a_cap1_d: "סגור את השטח הראשון שלך", a_big: "סגירה ענקית", a_big_d: "סגור 25% מהים במכה אחת", a_combo: "קומבו מטורף", a_combo_d: "הגע לקומבו x5", a_boss1: "צייד בוסים", a_boss1_d: "נצח בוס ראשון", a_boss6: "מלך הנחשים", a_boss6_d: "נצח את כל ששת הבוסים", a_world1: "כובש המדבר", a_world1_d: "סיים את כל שלבי עולם 1", a_st30: "אספן כוכבים", a_st30_d: "אסוף 30 כוכבים", a_st120: "אגדה", a_st120_d: "אסוף 120 כוכבים", a_cuts: "מספריים", a_cuts_d: "חתוך 10 זנבות", a_paras: "ארסי", a_paras_d: "שתק יריבים 10 פעמים", a_shots: "צלף", a_shots_d: "ירה 100 יריות", a_items: "אספן", a_items_d: "אסוף 50 בונוסים", a_champ: "אלוף האלופים", a_champ_d: "נצח את המחשב ברמת אלוף", a_online: "קרב ראשון", a_online_d: "נצח חבר באונליין", a_streak: "נאמן", a_streak_d: "רצף של 7 ימים באתגר היומי", a_pics: "אוצר", a_pics_d: "פתח 20 תמונות בגלריה", a_clean: "בלי שריטה", a_clean_d: "נצח בוס בלי לאבד חיים", a_rich: "עשיר", a_rich_d: "הרווח 1,000 מטבעות",
@@ -1407,6 +1690,7 @@ he: {
   daily_res: 'אתגר יומי', new_skin: 'נחש חדש נפתח: {s}!', time_left: 'זמן', lives: 'חיים'
 },
 en: {
+  on_keep: "After sending the invite, come back here. Your friend connects while the game is on your screen.", on_search: "Looking for the room… Check the code, and ask your friend to have the game open on the screen. We’ll connect by ourselves.", on_slow: "The room was found, but the network blocks a direct connection. Try with both phones on Wi-Fi.", on_net: "Can’t reach the connection server right now. Still trying…", on_relay: "Connected through a relay server, because the network does not allow a direct link", v_relay: "On this connection voice works like a walkie-talkie: hold, talk, let go, and your friend hears it right after", v_rec: "Recording… let go to send", v_rec2: "Recording… tap 🎙 again to send", v_sending: "Sending your voice…", v_heard: "{n} hears you", v_low: "It arrived but is almost silent. Speak closer to the phone", v_wait: "It arrived. {n} has to tap the screen to hear it", v_fail: "Your voice did not get through. Try again", v_how: "Hold, talk and let go. Or tap to start recording and tap again to send.", on_ver2: "You both need the same version of the game. Close it and open it again to update", play_now: "Play", map: "World map", next_lv: "Next level", tab_up: "Upgrades", retry_s: "Again", upd_note: "Version 1.0 · 3D board",
   s_view: 'View', view_3d: '3D', view_2d: 'Classic', to_3d: 'Switch to 3D', to_2d: 'Switch to classic view',
   w7: "Ocean Depths", w7d: "Sunken cities, mermaids and deep-sea monsters", w8: "Sky Kingdom", w8d: "Floating islands, griffins and airships", w9: "The Underworld", w9d: "Bone gates, demons and the final boss", sh_wpn: "Special weapons", sh_wpn_note: "Buy once, then upgrade. Pick one weapon per game — its button appears on the game screen.", equip: "Equip", equipped: "Equipped", wp_missile: "Homing missile", wp_missile_d: "Hunts the nearest creature and explodes on it", wp_spin: "Spinning shells", wp_spin_d: "Three shells in a spiral covering a wide area — hard to aim, fun to land", wp_shock: "Shocker", wp_shock_d: "Your body and tail are electrified for a few seconds — whoever touches you is stunned", wp_mine: "Mine", wp_mine_d: "Drop it behind you; whoever passes over it explodes", wp_mirror: "Mirror shield", wp_mirror_d: "A bubble around your head that bounces shots and creatures back", wp_slow: "Time slow", wp_slow_d: "All creatures and the rival move slowly for a few seconds", wp_lv: "{n} uses per game", t_wpn_missile: "Missile away!", t_wpn_spin: "Shells!", t_wpn_shock: "Shocker on!", t_wpn_mine: "Mine placed", t_wpn_mirror: "Mirror shield!", t_wpn_slow: "Time slowed!", t_zap: "Zapped!", t_zap_me: "You got zapped!", t_reflect: "Reflected!", t_boom: "Boom!", on_wpn: "Special weapons online", r11: "Special weapons: buy a homing missile, spinning shells, shocker, mine, mirror shield or time slow in the shop. The left button fires the weapon you picked.", a_boss9: "Lord of the Underworld", a_boss9_d: "Beat all nine bosses", a_arsenal: "Arsenal", a_arsenal_d: "Buy all six special weapons",
   sh_title: "Shop", ach_title: "Achievements", coins: "Coins", buy: "Buy", maxed: "Max", no_coins: "Not enough coins", bought: "Upgraded!", up_note: "Upgrades work in levels, the daily challenge and vs computer — not online, so battles with friends stay fair.", res_coins: "Coins", ach_got: "Achievement: {n}", t_shield: "The shield saved your tail!", lvl_of: "Level {a}/{b}", ach_count: "{a} of {b}", up_speed: "Fast snake", up_speed_d: "+4% speed per level", up_ammo: "Starting ammo", up_ammo_d: "Start every level with venom shots (2/3/4)", up_magnet: "Bonus magnet", up_magnet_d: "Grab bonuses from a distance — one or two cells from your head", up_dur: "Longer bonuses", up_dur_d: "Speed and freeze last 20% longer per level", up_life: "Extra life", up_life_d: "+1 life at the start of every level", up_shield: "Tail shield", up_shield_d: "Once per level, a hit on your tail doesn’t count", a_cap1: "First step", a_cap1_d: "Close your first area", a_big: "Huge capture", a_big_d: "Close 25% of the sea in one go", a_combo: "Crazy combo", a_combo_d: "Reach a x5 combo", a_boss1: "Boss hunter", a_boss1_d: "Beat your first boss", a_boss6: "Snake king", a_boss6_d: "Beat all six bosses", a_world1: "Desert conqueror", a_world1_d: "Finish every level of world 1", a_st30: "Star collector", a_st30_d: "Collect 30 stars", a_st120: "Legend", a_st120_d: "Collect 120 stars", a_cuts: "Scissors", a_cuts_d: "Cut 10 tails", a_paras: "Venomous", a_paras_d: "Paralyze rivals 10 times", a_shots: "Sharpshooter", a_shots_d: "Fire 100 shots", a_items: "Collector", a_items_d: "Collect 50 bonuses", a_champ: "Champion of champions", a_champ_d: "Beat the computer on Champion", a_online: "First battle", a_online_d: "Beat a friend online", a_streak: "Loyal", a_streak_d: "A 7-day daily challenge streak", a_pics: "Treasure", a_pics_d: "Unlock 20 gallery pictures", a_clean: "Not a scratch", a_clean_d: "Beat a boss without losing a life", a_rich: "Rich", a_rich_d: "Earn 1,000 coins",
@@ -1456,6 +1740,7 @@ en: {
   daily_res: 'Daily challenge', new_skin: 'New snake unlocked: {s}!', time_left: 'Time', lives: 'Lives'
 },
 ru: {
+  on_keep: "Отправив приглашение, вернись сюда. Друг подключится, пока игра открыта на твоём экране.", on_search: "Ищем комнату… Проверь код и попроси друга открыть игру на экране. Подключимся сами.", on_slow: "Комната найдена, но сеть не даёт соединиться напрямую. Попробуйте оба через Wi-Fi.", on_net: "Нет связи с сервером. Пробуем ещё…", on_relay: "Соединение через промежуточный сервер: сеть не даёт прямую связь", v_relay: "Здесь голос как рация: удерживай, говори, отпусти, и друг сразу услышит", v_rec: "Запись… отпусти, чтобы отправить", v_rec2: "Запись… нажми 🎙 ещё раз, чтобы отправить", v_sending: "Отправка голоса…", v_heard: "{n} тебя слышит", v_low: "Дошло, но почти не слышно. Говори ближе к телефону", v_wait: "Дошло. {n}: нужно коснуться экрана, чтобы услышать", v_fail: "Голос не дошёл. Попробуй ещё раз", v_how: "Удерживай, говори и отпусти. Или нажми для записи и ещё раз для отправки.", on_ver2: "Нужна одинаковая версия игры. Закройте и откройте её снова, чтобы обновить", play_now: "Играть", map: "Карта миров", next_lv: "Следующий уровень", tab_up: "Улучшения", retry_s: "Ещё раз", upd_note: "Версия 1.0 · 3D-поле",
   s_view: 'Вид', view_3d: '3D', view_2d: 'Классика', to_3d: 'Включить 3D', to_2d: 'Классический вид',
   w7: "Морские глубины", w7d: "Затонувшие города, русалки и чудища бездны", w8: "Небесное царство", w8d: "Парящие острова, грифоны и воздушные корабли", w9: "Подземный мир", w9d: "Врата из костей, демоны и последний босс", sh_wpn: "Особое оружие", sh_wpn_note: "Покупается один раз, потом улучшается. Выберите одно оружие на игру — его кнопка появится на экране.", equip: "Выбрать", equipped: "Выбрано", wp_missile: "Самонаводящаяся ракета", wp_missile_d: "Сама находит ближайшее существо и взрывается", wp_spin: "Вращающиеся снаряды", wp_spin_d: "Три снаряда по спирали накрывают большую площадь — трудно целиться, приятно попасть", wp_shock: "Электрошок", wp_shock_d: "Тело и хвост под током несколько секунд — кто коснётся, тот оглушён", wp_mine: "Мина", wp_mine_d: "Оставьте позади — кто наедет, взорвётся", wp_mirror: "Зеркальный щит", wp_mirror_d: "Пузырь вокруг головы отражает выстрелы и существ", wp_slow: "Замедление времени", wp_slow_d: "Все существа и соперник замедляются на несколько секунд", wp_lv: "{n} раз за игру", t_wpn_missile: "Ракета пошла!", t_wpn_spin: "Снаряды!", t_wpn_shock: "Шокер включён!", t_wpn_mine: "Мина установлена", t_wpn_mirror: "Зеркальный щит!", t_wpn_slow: "Время замедлено!", t_zap: "Удар током!", t_zap_me: "Тебя ударило током!", t_reflect: "Отражено!", t_boom: "Бум!", on_wpn: "Особое оружие онлайн", r11: "Особое оружие: в магазине — ракета, вращающиеся снаряды, шокер, мина, зеркальный щит или замедление времени. Левая кнопка включает выбранное оружие.", a_boss9: "Владыка подземного мира", a_boss9_d: "Победите всех девять боссов", a_arsenal: "Арсенал", a_arsenal_d: "Купите все шесть видов оружия",
   sh_title: "Магазин", ach_title: "Достижения", coins: "Монеты", buy: "Купить", maxed: "Макс.", no_coins: "Не хватает монет", bought: "Улучшено!", up_note: "Улучшения работают в уровнях, задании дня и против компьютера — не онлайн, чтобы битва с другом была честной.", res_coins: "Монеты", ach_got: "Достижение: {n}", t_shield: "Щит спас хвост!", lvl_of: "Уровень {a}/{b}", ach_count: "{a} из {b}", up_speed: "Быстрая змея", up_speed_d: "+4% скорости за уровень", up_ammo: "Стартовые патроны", up_ammo_d: "Каждый уровень начинается с ядом (2/3/4)", up_magnet: "Магнит бонусов", up_magnet_d: "Собирает бонусы на расстоянии — 1–2 клетки от головы", up_dur: "Долгие бонусы", up_dur_d: "Ускорение и заморозка дольше на 20% за уровень", up_life: "Лишняя жизнь", up_life_d: "+1 жизнь в начале каждого уровня", up_shield: "Щит хвоста", up_shield_d: "Раз за уровень удар по хвосту не считается", a_cap1: "Первый шаг", a_cap1_d: "Захвати первый участок", a_big: "Огромный захват", a_big_d: "Захвати 25% моря за раз", a_combo: "Безумное комбо", a_combo_d: "Достигни комбо x5", a_boss1: "Охотник на боссов", a_boss1_d: "Победи первого босса", a_boss6: "Король змей", a_boss6_d: "Победи всех шесть боссов", a_world1: "Покоритель пустыни", a_world1_d: "Пройди все уровни мира 1", a_st30: "Собиратель звёзд", a_st30_d: "Собери 30 звёзд", a_st120: "Легенда", a_st120_d: "Собери 120 звёзд", a_cuts: "Ножницы", a_cuts_d: "Перережь 10 хвостов", a_paras: "Ядовитый", a_paras_d: "Парализуй соперников 10 раз", a_shots: "Снайпер", a_shots_d: "Сделай 100 выстрелов", a_items: "Коллекционер", a_items_d: "Собери 50 бонусов", a_champ: "Чемпион чемпионов", a_champ_d: "Победи компьютер на уровне «Чемпион»", a_online: "Первая битва", a_online_d: "Победи друга онлайн", a_streak: "Верный", a_streak_d: "Серия 7 дней в задании дня", a_pics: "Сокровище", a_pics_d: "Открой 20 картин", a_clean: "Ни царапины", a_clean_d: "Победи босса без потери жизни", a_rich: "Богач", a_rich_d: "Заработай 1000 монет",
@@ -1505,6 +1790,7 @@ ru: {
   daily_res: 'Задание дня', new_skin: 'Новая змея: {s}!', time_left: 'Время', lives: 'Жизни'
 },
 es: {
+  on_keep: "Tras enviar la invitación, vuelve aquí. Tu amigo se conecta con el juego abierto en tu pantalla.", on_search: "Buscando la sala… Revisa el código y pide a tu amigo que tenga el juego abierto en pantalla. Nos conectaremos solos.", on_slow: "La sala existe, pero la red impide la conexión directa. Probad los dos con Wi-Fi.", on_net: "No hay conexión con el servidor. Seguimos intentando…", on_relay: "Conectados por un servidor intermedio: la red no permite la conexión directa", v_relay: "En esta conexión la voz va como un walkie-talkie: mantén, habla y suelta, y tu amigo lo oye enseguida", v_rec: "Grabando… suelta para enviar", v_rec2: "Grabando… toca 🎙 otra vez para enviar", v_sending: "Enviando tu voz…", v_heard: "{n} te oye", v_low: "Llegó, pero casi no se oye. Habla más cerca del móvil", v_wait: "Llegó. {n} debe tocar la pantalla para oírlo", v_fail: "Tu voz no llegó. Inténtalo de nuevo", v_how: "Mantén, habla y suelta. O toca para grabar y toca otra vez para enviar.", on_ver2: "Los dos necesitáis la misma versión. Cerrad el juego y abridlo de nuevo para actualizar", play_now: "Jugar", map: "Mapa de mundos", next_lv: "Siguiente nivel", tab_up: "Mejoras", retry_s: "Otra vez", upd_note: "Versión 1.0 · tablero 3D",
   s_view: 'Vista', view_3d: '3D', view_2d: 'Clásica', to_3d: 'Cambiar a 3D', to_2d: 'Vista clásica',
   w7: "Profundidades marinas", w7d: "Ciudades hundidas, sirenas y monstruos abisales", w8: "Reino del cielo", w8d: "Islas flotantes, grifos y naves aéreas", w9: "El inframundo", w9d: "Puertas de hueso, demonios y el jefe final", sh_wpn: "Armas especiales", sh_wpn_note: "Se compran una vez y se mejoran. Elige un arma por partida: su botón aparece en la pantalla de juego.", equip: "Elegir", equipped: "En uso", wp_missile: "Misil guiado", wp_missile_d: "Busca la criatura más cercana y explota sobre ella", wp_spin: "Proyectiles giratorios", wp_spin_d: "Tres proyectiles en espiral que cubren mucho terreno: difícil de apuntar, divertido acertar", wp_shock: "Electrochoque", wp_shock_d: "Cuerpo y cola electrificados unos segundos: quien te toque queda paralizado", wp_mine: "Mina", wp_mine_d: "Déjala atrás: quien pase encima explota", wp_mirror: "Escudo espejo", wp_mirror_d: "Una burbuja en la cabeza que devuelve disparos y criaturas", wp_slow: "Tiempo lento", wp_slow_d: "Todas las criaturas y el rival se mueven lento unos segundos", wp_lv: "{n} usos por partida", t_wpn_missile: "¡Misil lanzado!", t_wpn_spin: "¡Proyectiles!", t_wpn_shock: "¡Electrochoque!", t_wpn_mine: "Mina colocada", t_wpn_mirror: "¡Escudo espejo!", t_wpn_slow: "¡Tiempo lento!", t_zap: "¡Electrocutado!", t_zap_me: "¡Te electrocutaron!", t_reflect: "¡Devuelto!", t_boom: "¡Bum!", on_wpn: "Armas especiales online", r11: "Armas especiales: en la tienda hay misil guiado, proyectiles giratorios, electrochoque, mina, escudo espejo y tiempo lento. El botón izquierdo activa el arma elegida.", a_boss9: "Señor del inframundo", a_boss9_d: "Vence a los nueve jefes", a_arsenal: "Arsenal", a_arsenal_d: "Compra las seis armas especiales",
   sh_title: "Tienda", ach_title: "Logros", coins: "Monedas", buy: "Comprar", maxed: "Máx.", no_coins: "No tienes monedas suficientes", bought: "¡Mejorado!", up_note: "Las mejoras funcionan en niveles, reto diario y contra la máquina — no online, para que la batalla con amigos sea justa.", res_coins: "Monedas", ach_got: "Logro: {n}", t_shield: "¡El escudo salvó tu cola!", lvl_of: "Nivel {a}/{b}", ach_count: "{a} de {b}", up_speed: "Serpiente rápida", up_speed_d: "+4% de velocidad por nivel", up_ammo: "Munición inicial", up_ammo_d: "Empieza cada nivel con veneno (2/3/4)", up_magnet: "Imán de bonos", up_magnet_d: "Recoge bonos a distancia — una o dos casillas", up_dur: "Bonos largos", up_dur_d: "Velocidad y congelación duran 20% más por nivel", up_life: "Vida extra", up_life_d: "+1 vida al inicio de cada nivel", up_shield: "Escudo de cola", up_shield_d: "Una vez por nivel, un golpe en la cola no cuenta", a_cap1: "Primer paso", a_cap1_d: "Cierra tu primera zona", a_big: "Captura enorme", a_big_d: "Cierra el 25% del mar de una vez", a_combo: "Combo loco", a_combo_d: "Llega a un combo x5", a_boss1: "Cazajefes", a_boss1_d: "Vence a tu primer jefe", a_boss6: "Rey serpiente", a_boss6_d: "Vence a los seis jefes", a_world1: "Conquistador del desierto", a_world1_d: "Termina todos los niveles del mundo 1", a_st30: "Coleccionista", a_st30_d: "Consigue 30 estrellas", a_st120: "Leyenda", a_st120_d: "Consigue 120 estrellas", a_cuts: "Tijeras", a_cuts_d: "Corta 10 colas", a_paras: "Venenoso", a_paras_d: "Paraliza rivales 10 veces", a_shots: "Francotirador", a_shots_d: "Dispara 100 veces", a_items: "Recolector", a_items_d: "Recoge 50 bonos", a_champ: "Campeón de campeones", a_champ_d: "Vence a la máquina en Campeón", a_online: "Primera batalla", a_online_d: "Vence a un amigo online", a_streak: "Fiel", a_streak_d: "Racha de 7 días en el reto diario", a_pics: "Tesoro", a_pics_d: "Desbloquea 20 imágenes", a_clean: "Ni un rasguño", a_clean_d: "Vence a un jefe sin perder vidas", a_rich: "Rico", a_rich_d: "Gana 1.000 monedas",
@@ -1554,6 +1840,7 @@ es: {
   daily_res: 'Reto diario', new_skin: 'Nueva serpiente: {s}!', time_left: 'Tiempo', lives: 'Vidas'
 },
 ar: {
+  on_keep: "بعد إرسال الدعوة ارجع إلى هنا. يتصل صديقك عندما تكون اللعبة مفتوحة على شاشتك.", on_search: "نبحث عن الغرفة… تحقق من الرمز واطلب من صديقك فتح اللعبة على الشاشة. سنتصل تلقائيًا.", on_slow: "وُجدت الغرفة لكن الشبكة تمنع الاتصال المباشر. جرّبا كلاكما عبر Wi-Fi.", on_net: "لا اتصال بالخادم الآن. نواصل المحاولة…", on_relay: "متصلان عبر خادم وسيط لأن الشبكة لا تسمح باتصال مباشر", v_relay: "في هذا الاتصال يعمل الصوت كجهاز لاسلكي: اضغط وتحدث ثم اترك، فيسمعك صديقك بعدها", v_rec: "جارٍ التسجيل… ارفع إصبعك للإرسال", v_rec2: "جارٍ التسجيل… انقر 🎙 مرة أخرى للإرسال", v_sending: "جارٍ إرسال صوتك…", v_heard: "{n} يسمعك", v_low: "وصل الصوت لكنه شبه صامت. تحدث أقرب إلى الهاتف", v_wait: "وصل الصوت. على {n} لمس الشاشة لسماعه", v_fail: "لم يصل صوتك. حاول مرة أخرى", v_how: "اضغط مطولًا وتحدث ثم ارفع إصبعك. أو انقر للتسجيل ثم انقر للإرسال.", on_ver2: "يجب أن تكون لديكما النسخة نفسها. أغلقا اللعبة وافتحاها من جديد للتحديث", play_now: "العب", map: "خريطة العوالم", next_lv: "المستوى التالي", tab_up: "ترقيات", retry_s: "مرة أخرى", upd_note: "الإصدار 1.0 · لوحة ثلاثية الأبعاد",
   s_view: 'العرض', view_3d: 'ثلاثي الأبعاد', view_2d: 'عادي', to_3d: 'التبديل إلى ثلاثي الأبعاد', to_2d: 'العرض العادي',
   w7: "أعماق البحر", w7d: "مدن غارقة وحوريات ووحوش الأعماق", w8: "مملكة السماء", w8d: "جزر طائرة وغريفين وسفن هوائية", w9: "العالم السفلي", w9d: "بوابات العظام والشياطين والزعيم الأخير", sh_wpn: "أسلحة خاصة", sh_wpn_note: "تُشترى مرة واحدة ثم تُطوَّر. اختر سلاحًا واحدًا لكل لعبة، ويظهر زره في شاشة اللعب.", equip: "اختيار", equipped: "مستخدم", wp_missile: "صاروخ موجَّه", wp_missile_d: "يبحث وحده عن أقرب مخلوق وينفجر عليه", wp_spin: "قذائف دوّارة", wp_spin_d: "ثلاث قذائف حلزونية تغطي مساحة واسعة — صعبة التصويب وممتعة الإصابة", wp_shock: "صاعق", wp_shock_d: "يتكهرب الجسم والذيل لثوانٍ — من يلمسك يُشَلّ", wp_mine: "لغم", wp_mine_d: "اتركه خلفك، ومن يمرّ فوقه ينفجر", wp_mirror: "درع المرآة", wp_mirror_d: "فقاعة حول الرأس تردّ الطلقات والمخلوقات", wp_slow: "إبطاء الزمن", wp_slow_d: "تتحرك كل المخلوقات والخصم ببطء لثوانٍ", wp_lv: "{n} استخدامات لكل لعبة", t_wpn_missile: "انطلق الصاروخ!", t_wpn_spin: "قذائف!", t_wpn_shock: "الصاعق يعمل!", t_wpn_mine: "تم زرع لغم", t_wpn_mirror: "درع المرآة!", t_wpn_slow: "تباطأ الزمن!", t_zap: "تكهرب!", t_zap_me: "تكهربت!", t_reflect: "ارتدّ!", t_boom: "بوم!", on_wpn: "أسلحة خاصة أونلاين", r11: "أسلحة خاصة: اشترِ من المتجر صاروخًا موجّهًا أو قذائف دوّارة أو صاعقًا أو لغمًا أو درع مرآة أو إبطاء الزمن. الزر الأيسر يفعّل السلاح الذي اخترته.", a_boss9: "سيد العالم السفلي", a_boss9_d: "اهزم الزعماء التسعة", a_arsenal: "ترسانة", a_arsenal_d: "اشترِ الأسلحة الستة كلها",
   sh_title: "المتجر", ach_title: "الإنجازات", coins: "العملات", buy: "اشترِ", maxed: "الحد الأقصى", no_coins: "العملات غير كافية", bought: "تمت الترقية!", up_note: "الترقيات تعمل في المراحل وتحدي اليوم وضد الحاسوب — وليس أونلاين، كي تبقى المعركة مع الأصدقاء عادلة.", res_coins: "العملات", ach_got: "إنجاز: {n}", t_shield: "الدرع أنقذ ذيلك!", lvl_of: "المستوى {a}/{b}", ach_count: "{a} من {b}", up_speed: "ثعبان سريع", up_speed_d: "+4% سرعة لكل مستوى", up_ammo: "ذخيرة البداية", up_ammo_d: "ابدأ كل مرحلة بطلقات سم (2/3/4)", up_magnet: "مغناطيس المكافآت", up_magnet_d: "يلتقط المكافآت عن بُعد — خانة أو خانتان", up_dur: "مكافآت أطول", up_dur_d: "السرعة والتجميد يدومان 20% أكثر لكل مستوى", up_life: "روح إضافية", up_life_d: "+1 روح في بداية كل مرحلة", up_shield: "درع الذيل", up_shield_d: "مرة في كل مرحلة، لا تُحتسب ضربة على الذيل", a_cap1: "الخطوة الأولى", a_cap1_d: "أغلق أول منطقة لك", a_big: "استيلاء ضخم", a_big_d: "أغلق 25% من البحر دفعة واحدة", a_combo: "كومبو مجنون", a_combo_d: "صل إلى كومبو x5", a_boss1: "صياد الزعماء", a_boss1_d: "اهزم أول زعيم", a_boss6: "ملك الثعابين", a_boss6_d: "اهزم الزعماء الستة", a_world1: "فاتح الصحراء", a_world1_d: "أنهِ كل مراحل العالم 1", a_st30: "جامع النجوم", a_st30_d: "اجمع 30 نجمة", a_st120: "أسطورة", a_st120_d: "اجمع 120 نجمة", a_cuts: "مقص", a_cuts_d: "اقطع 10 ذيول", a_paras: "سام", a_paras_d: "اشلّ الخصوم 10 مرات", a_shots: "قناص", a_shots_d: "أطلق 100 طلقة", a_items: "جامع", a_items_d: "اجمع 50 مكافأة", a_champ: "بطل الأبطال", a_champ_d: "اهزم الحاسوب في مستوى البطل", a_online: "المعركة الأولى", a_online_d: "اهزم صديقًا أونلاين", a_streak: "وفيّ", a_streak_d: "سلسلة 7 أيام في تحدي اليوم", a_pics: "كنز", a_pics_d: "افتح 20 صورة", a_clean: "بلا خدش", a_clean_d: "اهزم زعيمًا دون خسارة روح", a_rich: "غني", a_rich_d: "اربح 1000 عملة",
@@ -1608,7 +1895,7 @@ ar: {
 <script>/* SnakeNest app shell + renderer */
 (function () {
 'use strict';
-var APP_VERSION = '1.0.0-t1';
+var APP_VERSION = '1.0.0';
 var E = window.SNE;
 var $ = function (id) { return document.getElementById(id); };
 var KEY = 'sk_data';
@@ -1699,6 +1986,35 @@ document.addEventListener('click', function (e) {
   var g = e.target.closest('[data-go]'); if (g) { sfx.click(); go(g.getAttribute('data-go')); }
 });
 
+/* ───── icons ───── */
+var IC = {
+  play: '<path d="M7 4.5v15l13-7.5z" fill="currentColor"/>', pause: '<path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor" stroke="none"/>',
+  gear: '<circle cx="12" cy="12" r="2.9"/><circle cx="12" cy="12" r="6.6"/><circle cx="12" cy="12" r="8.9" stroke-width="3.2" stroke-dasharray="3.5 3.49" stroke-linecap="butt"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.4v.2"/>', help: '<circle cx="12" cy="12" r="9"/><path d="M9.4 9.4a2.7 2.7 0 1 1 3.9 2.5c-.9.5-1.3 1-1.3 2M12 16.8v.2"/>',
+  theme: '<circle cx="12" cy="12" r="8.6"/><path d="M12 3.4a8.6 8.6 0 0 1 0 17.2z" fill="currentColor"/>',
+  map: '<path d="M3.5 6.5 9 4.2l6 2.3 5.5-2.3v13.3L15 19.8l-6-2.3-5.5 2.3zM9 4.2v13.3M15 6.5v13.3"/>',
+  swords: '<path d="M4 4l11 11M20 4 9 15M13.5 16.5l3-3M7.5 13.5l3 3M15.5 15.5 20 20M8.5 15.5 4 20"/>',
+  globe: '<circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c5 5 5 12.6 0 17.6M12 3.2c-5 5-5 12.6 0 17.6"/>',
+  cal: '<rect x="3.8" y="5.2" width="16.4" height="15" rx="2.6"/><path d="M3.8 10h16.4M8 3v4M16 3v4M9 15l2.2 2L15.5 13"/>',
+  pic: '<rect x="3.4" y="4.4" width="17.2" height="15.2" rx="2.6"/><circle cx="8.6" cy="9.4" r="1.7"/><path d="m4 17.5 5-5 3.6 3.6 2.7-2.7 4.9 4.6"/>',
+  snake: '<path d="M4.5 19.5h9.7a3.6 3.6 0 0 0 0-7.2H9.4a3.4 3.4 0 0 1 0-6.8h6.4"/><circle cx="17.6" cy="5.6" r="2.4" fill="currentColor"/>',
+  cart: '<path d="M3 4.5h2.6l2.1 10.8h10l2.3-7.8H6.4"/><circle cx="9.3" cy="19" r="1.5"/><circle cx="16.4" cy="19" r="1.5"/>',
+  cup: '<path d="M7.5 4h9v5.5a4.5 4.5 0 0 1-9 0zM7.5 5.6H4.3c0 3 1.3 4.9 3.6 5.2M16.5 5.6h3.2c0 3-1.3 4.9-3.6 5.2M12 14v3.4M8.3 20h7.4M9.6 17.4h4.8V20H9.6z"/>',
+  lock: '<rect x="5.5" y="10.5" width="13" height="9.5" rx="2.2" fill="currentColor"/><path d="M8.3 10.5V8a3.7 3.7 0 0 1 7.4 0v2.5"/>',
+  star: '<path d="m12 2.9 2.8 5.9 6.4.8-4.7 4.5 1.2 6.4L12 17.4l-5.7 3.1 1.2-6.4L2.8 9.6l6.4-.8z" fill="currentColor" stroke-linejoin="round"/>',
+  heart: '<path d="M12 20.4C5 15.6 3 12.3 3 8.9 3 6.2 5.100 4.200 7.600 4.200c1.800 0 3.400 1 4.400 2.600 1-1.600 2.600-2.600 4.400-2.600C18.900 4.200 21 6.200 21 8.900c0 3.400-2 6.700-9 11.500z" fill="currentColor" stroke="none"/>',
+  again: '<path d="M19.600 12a7.600 7.600 0 1 1-2.300-5.400M19.800 3.800v4.400h-4.400"/>', home: '<path d="m3.500 11.500 8.500-7.700 8.500 7.700M6 9.800V20h12V9.800"/>', check: '<path d="m5 12.500 4.700 4.700L19.500 7"/>', up: '<path d="M12 19V5M5.500 11.500 12 5l6.500 6.500"/>',
+  leaf: '<path d="M12 20v-8M12 12c0-4 3-6.500 8-6.500 0 4.700-3 7-8 6.500zM12 14c0-3-2.500-5-7.500-5 0 4 3 5.500 7.500 5z"/>', wave: '<path d="M3 9c3-3 6-3 9 0s6 3 9 0M3 15c3-3 6-3 9 0s6 3 9 0"/>', fire: '<path d="M12 3c1 4 5.500 5.500 5.500 11a5.500 5.500 0 0 1-11 0c0-2.500 1.500-3.500 2-5.500 1.500 1 2 2 2 3 1.500-2 2-5 1.500-8.500z"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 3v2.500M12 18.500V21M3 12h2.500M18.500 12H21M5.700 5.700l1.700 1.700M16.600 16.600l1.700 1.700M18.300 5.700l-1.700 1.700M7.400 16.600l-1.700 1.700"/>', cut: '<circle cx="6.500" cy="7" r="2.700"/><circle cx="6.500" cy="17" r="2.700"/><path d="M9 8.500 20 17M9 15.500 20 7"/>',
+  bolt: '<path d="M13 2.500 5 13.500h6l-1 8 8-11h-6z"/>', aim: '<circle cx="12" cy="12" r="7.500"/><circle cx="12" cy="12" r="2.500"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/>', apple: '<path d="M12 8c-6-3.500-8.500 1.500-7.500 6 1 4.500 4.500 7.500 7.500 5.500 3 2 6.500-1 7.500-5.500 1-4.500-1.500-9.500-7.500-6zM12 8c0-2.500 1-4.500 3-5"/>',
+  gem: '<path d="M7 4.500h10l4 5-9 10.500-9-10.500zM3 9.500h18M9 9.500l3 10.500 3-10.500-3-5z"/>', sack: '<path d="M9 4h6l-1.500 3.500h-3zM10.500 7.500C6 10 4.500 13.500 4.500 16.500c0 3 2.500 4 7.500 4s7.500-1 7.500-4c0-3-1.500-6.500-6-9"/>', mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/>'
+};
+function ic(n, c) { return '<svg class="ic ' + (c || '') + '" viewBox="0 0 24 24" aria-hidden="true">' + (IC[n] || '') + '</svg>'; }
+document.querySelectorAll('svg[data-ic]').forEach(function (e) { e.innerHTML = IC[e.getAttribute('data-ic')] || ''; });
+var COIN = '<i class="coin" aria-hidden="true"></i>';
+function nextLv() { for (var i = 1; i <= 90; i++) if (!D.stars[i]) return i; return 90; }
+function thumb(n) { var c = (n - 1) % 10, r = Math.floor((n - 1) / 10); return 'background-image:url(img/thumbs.jpg);background-size:1000% 900%;background-position:' + (c / 9 * 100) + '% ' + (r / 8 * 100) + '%'; }
+
 /* ───── modals ───── */
 function modal(html, opts) {
   opts = opts || {};
@@ -1757,7 +2073,7 @@ var sfx = {
 
 /* ───── pictures + music ───── */
 var PICS = {};
-function picUrl(n) { return 'img/' + n + '.jpg'; }
+function picUrl(n) { return (n.charAt(0) === 'x' ? 'daily/' : 'pics/') + n + '.jpg'; }
 function picImg(name, cb) {
   var im = PICS[name];
   if (!im) { im = PICS[name] = loadImg(picUrl(name), function () { (im.cbs || []).forEach(function (f) { f(); }); im.cbs = []; }); im.cbs = []; }
@@ -1768,10 +2084,11 @@ function lvPic(n) { return 'l' + (n < 10 ? '0' : '') + n; }
 function unlockedPics() { return Object.keys(D.pics || {}); }
 var music = (function () {
   var a = null, want = 0, src = 'music';
-  function el() { if (!a) { a = new Audio(); a.loop = true; a.preload = 'auto'; } var u = 'img/' + src + '.ogg'; if (a.getAttribute('src') !== u) { a.src = u; } return a; }
+  function el() { if (!a) { a = new Audio(); a.loop = true; a.preload = 'auto'; } var u = 'music/' + src + '.ogg'; if (a.getAttribute('src') !== u) { a.src = u; } return a; }
   return {
     play: function (v, name) { if (v != null) want = v; if (name) src = name; else if (v != null) src = 'music'; if (!D.set.music || !want) { if (a) a.pause(); return; } var e = el(); e.volume = want; var pr = e.play(); if (pr && pr.catch) pr.catch(function () {}); },
     resume: function () { if (!D.set.music || !want) return; var e = el(); e.volume = want; var pr = e.play(); if (pr && pr.catch) pr.catch(function () {}); },
+    duck: function (on) { if (a) a.volume = on ? want * .15 : want; },
     stop: function () { if (a) a.pause(); },
     vol: function (v) { want = v; if (a) a.volume = v; }
   };
@@ -1799,7 +2116,7 @@ var SKINS = [
 ];
 var RIVAL = { id: 'rival', rival: true, edge: '#ffe14d' };
 function skinImgs(sk) {
-  if (!sk.im) { var id = sk.rival ? 'rival' : sk.id, f = function (p) { return loadImg('img/sk-' + id + '-' + p + '.webp'); }; sk.im = { head: f('head'), body: f('body'), tail: f('tail'), dead: f('dead') }; }
+  if (!sk.im) { var id = sk.rival ? 'rival' : sk.id, f = function (p) { return loadImg('skins/sk-' + id + '-' + p + '.webp'); }; sk.im = { head: f('head'), body: f('body'), tail: f('tail'), dead: f('dead') }; }
   return sk.im;
 }
 function skinById(id) { for (var i = 0; i < SKINS.length; i++) if (SKINS[i].id === id) return SKINS[i]; return SKINS[0]; }
@@ -2115,7 +2432,7 @@ function use3D() { return D.set.view !== 'classic' && window.SN3 && !SN3.bad && 
 if (window.SN3) { SN3.IMG = IMG; SN3.art = worldArt; SN3.dead = function (sk) { return skinImgs(sk).dead; }; SN3.onFail = function () { SN3.bad = true; }; }
 /* 3D board; texts and the danger glow stay on the 2D canvas above it */
 function drawField3(cv, V, S, sk, t, dt, game) {
-  fitView(V, cv, S); SN3.me = function () { return (game | 0) - 1; };
+  document.body.classList.add('v3'); SN3.hud = $('hudBar').offsetHeight; fitView(V, cv, S); SN3.me = function () { return (game | 0) - 1; };
   V.flash.length = 0;
   try { if (!SN3.draw(S, V, sk, t, dt)) return false; } catch (e) { SN3.bad = true; V.lver = -1; try { console.error(e); } catch (er) {} return false; }
   var x = cv.getContext('2d'), i; x.setTransform(V.dpr, 0, 0, V.dpr, 0, 0); x.clearRect(0, 0, V.w, V.h);
@@ -2135,7 +2452,7 @@ function drawField3(cv, V, S, sk, t, dt, game) {
   x.setTransform(1, 0, 0, 1, 0, 0); return true;
 }
 function drawField(cv, V, S, sk, t, dt, game) {
-  if (game) { var on3 = use3D(); $('cv3').style.display = on3 ? '' : 'none'; if (on3 && drawField3(cv, V, S, sk, t, dt, game)) return; if (on3) $('cv3').style.display = 'none'; }
+  if (game) { var on3 = use3D(); $('cv3').style.display = on3 ? '' : 'none'; if (on3 && drawField3(cv, V, S, sk, t, dt, game)) return; if (on3) $('cv3').style.display = 'none'; document.body.classList.remove('v3'); }
   fitView(V, cv, S);
   if (V.lver !== S.ver || V.lcs !== V.cs || !V.land) buildLand(V, S, sk);
   var x = cv.getContext('2d'), cs = V.cs, i;
@@ -2293,6 +2610,7 @@ var ACH = [
   { id: 'clean', ic: '💎', n: 1, v: function () { return stat('clean'); }, r: 120 },
   { id: 'rich', ic: '💰', n: 1000, v: function () { return stat('earned'); }, r: 100 }
 ];
+var AIC = { cap1: 'leaf', big: 'wave', combo: 'fire', arsenal: 'aim', world1: 'sun', st30: 'star', st120: 'star', cuts: 'cut', paras: 'bolt', shots: 'aim', items: 'apple', champ: 'cup', online: 'globe', streak: 'cal', pics: 'pic', clean: 'gem', rich: 'sack' }, ABOSS = { boss1: 'img/boss-p1.webp', boss6: 'img/boss-p6.webp', boss9: 'img/boss-p9.webp' };
 function addCoins(n) { if (!(n > 0)) return; D.coins = (D.coins || 0) + n; D.stats.earned = stat('earned') + n; }
 function checkAch(silent) {
   var got = [];
@@ -2302,7 +2620,7 @@ function checkAch(silent) {
 }
 var G = (function () {
   var S, V = makeView(), meta, raf, last, acc = 0, t = 0, q = [], stopReq = false, started = false, paused = false, endShown = false, cv, endT = 0, lastHud = '';
-  var me = 0, myId = 1, role = null, rq = [], rStop = false, sendT = 0, sentVer = -1, evBuf = [], pending = null, hintOff = false;
+  var lateEv = [], me = 0, myId = 1, role = null, rq = [], rStop = false, sendT = 0, sentVer = -1, evBuf = [], pending = null, hintOff = false, sq = 0, lastQ = 0, gotGrid = false, overSent = false;
   function remoteCtrl(S2, s) { if (rq.length) s.want = rq.shift(); if (rStop) { s.stop = true; rStop = false; } }
   function ctrl(S2, s) { if (q.length) { s.want = q.shift(); } if (stopReq) { s.stop = true; stopReq = false; } }
   function start(cfg, m) {
@@ -2311,7 +2629,7 @@ var G = (function () {
     if (m.mode !== 'online') cfg.up = { speed: D.up.speed || 0, ammo: D.up.ammo || 0, magnet: D.up.magnet || 0, dur: D.up.dur || 0, life: D.up.life || 0, shield: D.up.shield || 0 };
     S = E.create(cfg); S.snakes[0].ctrl = ctrl;
     role = m.mode === 'online' ? m.role : null; me = role === 'guest' ? 1 : 0; myId = me + 1;
-    rq = []; rStop = false; sendT = 0; sentVer = -1; evBuf = []; pending = null; hintOff = false;
+    rq = []; rStop = false; sendT = 0; sentVer = -1; evBuf = []; pending = null; hintOff = false; sq = 0; lastQ = 0; gotGrid = false; overSent = false;
     if (S.snakes[1]) S.snakes[1].ctrl = role === 'host' ? remoteCtrl : role === 'guest' ? null : E.makeBot(cfg.rival, cfg.seed ^ 0x5bd1e995);
     if (role === 'guest') S.snakes[0].ctrl = null;
     while (modals.length) closeModal();
@@ -2351,22 +2669,27 @@ var G = (function () {
   function onNet(m) {
     if (!S) return;
     if (role === 'host') { if (m.k === 'in') { if (rq.length >= 3) rq.shift(); rq.push(m.d); } else if (m.k === 'stop') rStop = true; else if (m.k === 'fire') S.snakes[1].shootReq = true; else if (m.k === 'wpn') S.snakes[1].wpReq = true; }
-    else if (role === 'guest' && m.k === 'snap') pending = m;
+    else if (role === 'guest' && m.k === 'snap') {
+      if (m.g) gotGrid = true;
+      if (m.q < lastQ) { if (m.g && m.v >= S.ver) { for (var gi = 0; gi < S.N; gi++) S.grid[gi] = m.g.charCodeAt(gi) - 48; S.ver = m.v; } if (m.ev && m.ev.length) lateEv = lateEv.concat(m.ev); return; }
+      if (pending && pending.g && !m.g) { m.g = pending.g; m.v = pending.v; } if (pending && pending.ev && pending.ev.length) m.ev = pending.ev.concat(m.ev || []);
+      lastQ = m.q; pending = m;
+    }
   }
   function frame(ts) {
     if (cur() !== 'game') return;
     var dt = Math.min(0.05, (ts - (last || ts)) / 1000); last = ts;
     if (!paused) {
       t += dt;
-      var netOk = !role || Net.status === 'open';
+      var netOk = !role || Net.alive();
       $('netWait').style.display = netOk ? 'none' : '';
       if (role === 'guest') {
-        if (pending) { E.applySnap(S, pending); S.events = pending.ev || []; pending = null; } else E.drift(S, dt);
+        if (pending) { E.applySnap(S, pending); S.events = (pending.ev || []).concat(lateEv); lateEv = []; pending = null; } else E.drift(S, dt);
       } else if (started && !S.over && netOk) { acc += dt; var n = 0; while (acc >= E.STEP && n++ < 6) { E.step(S); acc -= E.STEP; } if (n >= 6) acc = 0; }
       if (role === 'host') {
         for (var ei = 0; ei < S.events.length; ei++) evBuf.push(S.events[ei]);
         sendT -= dt;
-        if (sendT <= 0 && netOk) { sendT = 0.05; var ch = S.ver !== sentVer; sentVer = S.ver; var sm = E.snap(S, ch, evBuf); sm.k = 'snap'; evBuf = []; Net.send(sm); }
+        if (sendT <= 0 && netOk) { sendT = Net.link && Net.link.relayed ? 0.09 : 0.05; var ch = S.ver !== sentVer || (S.over && !overSent); if (S.over) overSent = true; sentVer = S.ver; var sm = E.snap(S, ch, evBuf); sm.k = 'snap'; sm.q = ++sq; if (ch || evBuf.length) Net.send(sm); else Net.fast(sm); evBuf = []; }
       }
       var sk = skins();
       handleFx(V, S, sk, S.events, t);
@@ -2394,7 +2717,7 @@ var G = (function () {
     var un = unlockedPics(); return un.length ? un[(m.seed >>> 0) % un.length] : 'l01';
   }
   var toastT;
-  function toast(s) { var el = $('toast'); el.textContent = s; el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(function () { el.classList.remove('on'); }, 1300); }
+  function toast(s, ms) { var el = $('toast'); if (s) el.textContent = s; el.classList.toggle('on', !!s); clearTimeout(toastT); toastT = setTimeout(function () { el.classList.remove('on'); }, ms || 1300); }
   function gameEvents(ev) {
     for (var i = 0; i < ev.length; i++) {
       var e = ev[i], st = D.stats;
@@ -2447,11 +2770,11 @@ var G = (function () {
     if (role) label = T('play_online');
     else if (meta.mode === 'level') label = T('level', { n: meta.n }); else if (meta.mode === 'daily') label = T('daily_res'); else label = T('play_duel') + ' · ' + T('bot' + meta.bot);
     if (cfg.duel) { var rem = Math.max(0, cfg.time - S.t), mm = Math.floor(rem / 60), ss = Math.floor(rem % 60); mid = '⏱ ' + mm + ':' + (ss < 10 ? '0' : '') + ss; }
-    else if (S.boss) mid = '🐍 ' + Math.round(S.boss.region * 100) + '% → ' + Math.round(cfg.bossTrap * 100) + '%';
+    else if (S.boss) mid = Math.round(S.boss.region * 100) + '% → ' + Math.round(cfg.bossTrap * 100) + '%';
     else mid = Math.floor(E.pct(S, p) * 100) + '% / ' + Math.round(cfg.target * 100) + '%';
     if (!role) mid += '  ·  ' + S.score;
-    right = '❤️'.repeat(Math.max(0, Math.min(p.lives, 6)));
-    if (r && cfg.duel) right += ' 💜' + Math.max(0, r.lives);
+    right = Math.max(0, p.lives) > 4 ? ic('heart') + '<bdi>' + p.lives + '</bdi>' : ic('heart').repeat(Math.max(0, p.lives));
+    if (r && cfg.duel) right += ' ' + ic('heart', 'rv') + '<bdi>' + Math.max(0, r.lives) + '</bdi>';
     var sb = $('shootBtn'), am = p.ammoN > 0 ? p.ammo : '';
     if (sb._k !== am + p.ammoN) { sb._k = am + p.ammoN; sb.classList.toggle('on', !!am); sb.className = 'shoot' + (am ? ' on am-' + am : ''); sb.innerHTML = am ? '<img src="img/ammo-' + am + '.webp" alt=""><b>' + p.ammoN + '</b>' : ''; var pf = $('padFire'); if (pf) { pf.innerHTML = am ? '<img src="img/ammo-' + am + '.webp" alt="" style="width:34px;height:34px">' : '🎯'; pf.disabled = !am; } }
     var wb = $('wpnBtn'), act = p.shock > 0 || p.mirror > 0 || (S.slow > 0 && S.slowBy === p.id), wk = (p.wp || '') + p.wpN + (p.wpCd > 0 ? 'c' : '') + (act ? 'a' : '');
@@ -2462,7 +2785,7 @@ var G = (function () {
     }
     var key = label + mid + right + p.area + (r ? r.area : 0) + (S.boss ? S.boss.region : 0);
     if (key === lastHud) return; lastHud = key;
-    $('gL').textContent = label; $('gM').innerHTML = '<bdi>' + esc(mid) + '</bdi>'; $('gR').textContent = right;
+    $('gL').textContent = label; $('gM').innerHTML = '<bdi>' + esc(mid) + '</bdi>'; $('gR').innerHTML = right;
     $('gB1').style.width = (S.boss ? Math.min(100, (1 - S.boss.region) / (1 - cfg.bossTrap) * 100) : Math.min(100, E.pct(S, p) * 100)) + '%';
     if (r) { var b2 = $('gB2'); b2.style.width = Math.min(100, E.pct(S, r) * 100) + '%'; b2.style.insetInlineStart = 'auto'; b2.style.insetInlineEnd = '0'; }
   }
@@ -2477,7 +2800,7 @@ var G = (function () {
     }
     paused = true;
     if (open === false) return;
-    var i3 = window.SN3 && D.set.view !== 'classic' ? SN3.info() : null, m = modal('<h3>⏸ ' + T('pause') + '</h3>' + (i3 && i3.ms ? '<p class="mut" style="margin:0 0 6px;font-size:12px"><bdi>3D · ' + Math.round(1000 / i3.ms) + ' FPS · x' + i3.q + '</bdi></p>' : '') + '<div class="btns"><button class="btn pri" id="pR">▶ ' + T('resume') + '</button><button class="btn" id="pV">🧊 ' + T(D.set.view === 'classic' ? 'to_3d' : 'to_2d') + '</button><button class="btn" id="pS">↻ ' + T('restart') + '</button><button class="btn" id="pH">❓ ' + T('rules') + '</button><button class="btn bad" id="pQ">✕ ' + T('quit') + '</button></div>', {
+    var i3 = window.SN3 && D.set.view !== 'classic' ? SN3.info() : null, m = modal('<h3>' + T('pause') + '</h3>' + (i3 && i3.ms ? '<p class="mut" style="margin:0 0 6px;font-size:12px"><bdi>3D · ' + Math.round(1000 / i3.ms) + ' FPS · x' + i3.q + '</bdi></p>' : '') + '<div class="btns"><button class="btn pri" id="pR">▶ ' + T('resume') + '</button><button class="btn" id="pV">🧊 ' + T(D.set.view === 'classic' ? 'to_3d' : 'to_2d') + '</button><button class="btn" id="pS">↻ ' + T('restart') + '</button><button class="btn" id="pH">❓ ' + T('rules') + '</button><button class="btn bad" id="pQ">✕ ' + T('quit') + '</button></div>', {
       onBack: function () { closeModal(m); quit(); }, onClose: function () { paused = false; last = 0; }
     });
     m.el.querySelector('#pR').onclick = function () { closeModal(m); };
@@ -2514,22 +2837,20 @@ var G = (function () {
     addCoins(earned);
     save(); checkAch();
     var title = win ? T('win_title') : mr === 'draw' ? T('draw_title') : T('lose_title');
-    html += '<div style="font-size:54px">' + (win ? '🏆' : mr === 'draw' ? '🤝' : '🐍💥') + '</div><h3>' + title + '</h3>';
-    if (meta.mode === 'level' && win) { html += '<div class="stars">'; for (var i = 1; i <= 3; i++) html += i <= stars ? '★' : '<span class="off">★</span>'; html += '</div>'; }
+    var pt = win ? 'skins/p-' + (role && meta.skins ? skins()[me].id || D.skin : D.skin) + '.webp' : r ? 'skins/p-rival' + Math.max(1, Math.min(4, S.cfg.rival || 1)) + '.webp' : S.cfg.boss ? 'img/boss-p' + S.cfg.world + '.webp' : 'skins/sk-' + D.skin + '-dead.webp';
+    html += '<img class="rport" src="' + pt + '" alt=""><h3>' + title + '</h3>';
+    if (meta.mode === 'level' && win) { html += '<div class="rstars">'; for (var i = 1; i <= 3; i++) html += ic('star', i <= stars ? 'g' + i : 'off'); html += '</div>'; }
     if (!win && mr !== 'draw') { var why = res.why === 'lives' ? (p.lives <= 0 ? 'why_lives' : 'why_rlives') : 'why_rival'; html += '<p class="mut">' + T(why) + '</p>'; }
     else if (res.why === 'lives' && r) html += '<p class="mut">' + T('why_rlives') + '</p>';
-    html += '<div style="text-align:start;margin-top:8px"><div class="stat"><span>' + T('res_area') + '</span><b>' + pc(E.pct(S, p)) + '</b></div>';
-    if (r) html += '<div class="stat"><span>' + T('res_rival') + '</span><b>' + pc(E.pct(S, r)) + '</b></div><div class="stat"><span>' + T('res_cuts') + '</span><b><bdi>' + p.cuts + '</bdi></b></div>';
-    html += '<div class="stat"><span>' + T('res_time') + '</span><b><bdi>' + fmtT(S.t) + '</bdi></b></div>';
-    html += '<div class="stat"><span>' + T('score') + (rec ? ' · ' + T('new_record') : '') + '</span><b><bdi>' + S.score + '</bdi></b></div></div>';
-    html += '<div class="stat"><span>' + T('res_coins') + '</span><b><bdi>+' + earned + ' 🪙</bdi></b></div>';
-    if (newPic) html += '<p style="color:var(--acc);font-weight:800;margin:12px 0 0">🖼️ ' + T('img_unlocked') + '</p>';
-    html += '<div class="btns">';
+    var chip = function (a, b, c) { return '<div class="' + (c || '') + '"><small>' + a + '</small><b>' + b + '</b></div>'; };
+    html += '<div class="rstat">' + chip(T('res_area'), pc(E.pct(S, p))) + (r ? chip(T('res_rival'), pc(E.pct(S, r))) : '') + chip(T('res_time'), '<bdi>' + fmtT(S.t) + '</bdi>') + (role ? '' : chip(T('score') + (rec ? ' · ' + T('new_record') : ''), '<bdi>' + S.score + '</bdi>', rec ? 'rec' : '')) + (r ? chip(T('res_cuts'), '<bdi>' + p.cuts + '</bdi>') : '') + chip(T('res_coins'), COIN + '<bdi>+' + earned + '</bdi>') + '</div>';
+    if (newPic) html += '<p class="rnew">' + ic('pic') + T('img_unlocked') + '</p>';
+    html += '<div class="rbtns">';
     var hasNext = meta.mode === 'level' && win && meta.n < 90;
-    if (hasNext) html += '<button class="btn pri" id="rN">▶ ' + T('next') + '</button>';
+    if (hasNext) html += '<button class="btn pri" id="rN">' + ic('play') + T('next') + '</button>';
     if (role === 'guest') html += '<p class="mut">' + T('on_wait_host') + '</p><button class="btn" id="rH">' + T('on_back_room') + '</button></div>';
-    else html += '<button class="btn ' + (hasNext ? '' : 'pri') + '" id="rA">↻ ' + T('retry') + '</button><button class="btn" id="rH">' + (role ? T('on_back_room') : T('home')) + '</button></div>';
-    var m = modal(html, { dismiss: false, onBack: function () { closeModal(m); quit(); } });
+    else html += '<button class="btn ' + (hasNext ? 'half' : 'pri') + '" id="rA">' + ic('again') + T(hasNext ? 'retry_s' : 'retry') + '</button><button class="btn ' + (hasNext ? 'half' : '') + '" id="rH">' + (role ? T('on_back_room') : ic('home') + T('home')) + '</button></div>';
+    var m = modal(html, { dismiss: false, cls: 'res' + (win ? ' win' : ''), onBack: function () { closeModal(m); quit(); } }); if (win) m.el.classList.add('sheet');
     if (hasNext) m.el.querySelector('#rN').onclick = function () { closeModal(m); meta = { mode: 'level', n: meta.n + 1 }; start(E.levelCfg(meta.n), meta); };
     var rA = m.el.querySelector('#rA'); if (rA) rA.onclick = function () { closeModal(m); if (meta.mode === 'duel') meta.seed = (Math.random() * 1e9) | 0; restart(); };
     m.el.querySelector('#rH').onclick = function () { closeModal(m); if (role) { quit(); return; } quit(); nav = ['home']; show('home'); };
@@ -2563,14 +2884,39 @@ var G = (function () {
     });
     $('gPause').onclick = function () { pause(); };
     var gt = $('gTalk');
-    gt.addEventListener('pointerdown', function (e) { e.preventDefault(); if (Net.link) { Net.link.talk(true); gt.classList.add('dn'); } });
-    ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (k) { gt.addEventListener(k, function () { if (Net.link) Net.link.talk(false); gt.classList.remove('dn'); }); });
+    Voice.button(gt);
     var sb = $('shootBtn'); sb.addEventListener('pointerdown', function (e) { e.preventDefault(); e.stopPropagation(); ac(); shootIn(); });
     var wb = $('wpnBtn'); wb.addEventListener('pointerdown', function (e) { e.preventDefault(); e.stopPropagation(); ac(); wpnIn(); });
     document.addEventListener('visibilitychange', function () { if (document.hidden && cur() === 'game' && S && !S.over && !paused && started && !role) pause(); });
   }
-  return { start: start, onNet: onNet, get role() { return role; }, setupInput: setupInput, pauseMenu: function () { if (S && S.over) { quit(); return; } pause(); }, state: function () { return S; } };
+  return { start: start, onNet: onNet, toast: toast, resync: function () { sentVer = -1; }, playing: function () { return !!role && !!S; }, me: function () { return me; }, get role() { return role; }, setupInput: setupInput, pauseMenu: function () { if (S && S.over) { quit(); return; } pause(); }, state: function () { return S; } };
 })();
+/* ───── voice: one button, recorded and confirmed (from DuoNest) ───── */
+var Voice = {
+  on: false, t0: 0, latch: false, wait: [], now: null,
+  note: function (s, ms) { if (cur() === 'game') G.toast(s, ms || 1800); else if (s) snack(s, ms || 1800); },
+  button: function (b) {
+    var me = this, id = null; b.classList.toggle('rec', me.on);
+    b.addEventListener('pointerdown', function (e) { e.preventDefault(); if (id !== null) return; id = e.pointerId; try { b.setPointerCapture(id); } catch (x) {} ac(); if (me.on || me.want) { me.want = false; me.latch = false; me.t0 = 0; if (Net.link) Net.link.recStop(); return; } if (!Net.ready()) { snack(T('on_waiting')); return; } me.t0 = Date.now(); me.latch = false; me.want = true; me.hush(); Promise.resolve(Net.link.recStart(20)).then(function (ok) { if (!ok) { me.want = false; me.t0 = 0; } else if (!me.want) Net.link.recStop(); }); });
+    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (k) { b.addEventListener(k, function (e) { if (e.pointerId !== id) return; id = null; if (!me.t0) return; if (me.on && Date.now() - me.t0 > 450) { me.want = false; me.t0 = 0; Net.link.recStop(); } else { me.latch = true; if (me.on) me.note('🔴 ' + T('v_rec2'), 3000); } }); });
+  },
+  state: function (on) { this.on = on; if (!on) { this.want = false; this.latch = false; } document.querySelectorAll('#gTalk,#vPtt').forEach(function (b) { b.classList.toggle('rec', on); }); if (on) { music.duck(true); this.note('🔴 ' + T(this.latch ? 'v_rec2' : 'v_rec'), this.latch ? 3000 : 1800); } else { this.note('', 1); music.duck(modals.length > 0); } },
+  stop: function () { this.want = false; this.wait = []; this.hush(); if (Net.link && this.on) Net.link.recStop(true); document.body.classList.remove('hear'); },
+  hush: function () { var n = this.now; this.now = null; if (n) try { n(); } catch (e) {} },
+  play: function (url) { // through the game's own sound engine: it is already allowed to play, and quiet speech can be made louder
+    var me = this, say = function (s) { Net.send({ k: 'vs', s: s }); }, a = null; try { if (!AC) AC = new (window.AudioContext || window.webkitAudioContext)(); a = AC; } catch (e) {}
+    var begin = function (dur) { music.duck(true); document.body.classList.add('hear'); me.note('🔊 ' + T('v_talking', { n: Net.mateName() }), dur * 1000 + 300); }, end = function () { document.body.classList.remove('hear'); music.duck(modals.length > 0); URL.revokeObjectURL(url); };
+    var plain = function () { var e = new Audio(url); e.onended = end; e.play().then(function () { begin(e.duration > 0 && e.duration < 60 ? e.duration : 3); say('ok'); me.now = function () { e.pause(); end(); }; }, function () { later(plain); }); };
+    var later = function (f) { say('wait'); me.wait.push(f); me.note('🔈 ' + T('v_tap'), 8000); };
+    if (!a) { plain(); return; }
+    fetch(url).then(function (r) { return r.arrayBuffer(); }).then(function (b) { return new Promise(function (ok, no) { a.decodeAudioData(b, ok, no); }); }).then(function (buf) {
+      var d = buf.getChannelData(0), pk = 0, sum = 0, i; for (i = 0; i < d.length; i += 4) { var v = Math.abs(d[i]); if (v > pk) pk = v; sum += v * v; } var rms = Math.sqrt(sum / (d.length / 4 || 1));
+      var go = function () { me.hush(); var s = a.createBufferSource(), g = a.createGain(), c = a.createDynamicsCompressor(); s.buffer = buf; g.gain.value = Math.max(1, Math.min(12, .2 / (rms || .001), 2.2 / (pk || .001))); s.connect(g); g.connect(c); c.connect(a.destination); s.onended = function () { if (me.now === off) me.now = null; end(); }; var off = function () { s.onended = null; s.stop(); end(); }; me.now = off; s.start(); begin(buf.duration); say(pk < .012 ? 'low' : 'ok'); };
+      if (a.state === 'running') { go(); return; } var t = setTimeout(function () { t = 0; if (a.state === 'running') go(); else later(go); }, 500); Promise.resolve(a.resume()).then(function () { if (t) { clearTimeout(t); go(); } }, function () {});
+    }).catch(plain);
+  }
+};
+document.addEventListener('pointerdown', function () { if (!Voice.wait.length) return; var w = Voice.wait; Voice.wait = []; try { if (AC) AC.resume(); } catch (e) {} setTimeout(function () { w[w.length - 1](); }, 80); }, true);
 /* ───── online (NestLink) ───── */
 var Net = {
   link: null, status: 'off', roster: [], lastFail: null, guestSkin: null,
@@ -2578,43 +2924,58 @@ var Net = {
     if (this.link) return this.link;
     var self = this;
     this.link = NestLink.create({
-      app: 'snakenest', version: APP_VERSION, maxPlayers: 2,
+      app: 'snakenest', relay: true, version: APP_VERSION, maxPlayers: 2,
       name: function () { return D.set.name || ''; },
-      persist: function (sess) { try { store.set('sk_net', JSON.stringify(sess)); } catch (e) {} },
+      persist: function (s) { try { if (s && s.role === 'host') store.set('sk_room', JSON.stringify({ code: s.code, token: s.token, cid: s.cid, t: Date.now() })); } catch (e) {} },
       onStatus: function (st) {
-        self.status = st;
-        if (['notfound', 'full', 'error'].indexOf(st) >= 0) { self.lastFail = st; setTimeout(function () { if (self.status === st) { self.leave(); self.render(); } }, 0); }
-        else if (st === 'open') { self.lastFail = null; if (self.link && self.link.session && self.link.session.role === 'guest') self.send({ k: 'skin', s: D.skin, w: myWpn() }); }
+        var was = self.status; self.status = st; // for display only; the line itself is link.isLive()
+        if (st === 'full' || st === 'error') { self.lastFail = st; setTimeout(function () { if (self.status === st && !self.alive()) { self.leave(); self.render(); } }, 0); }
+        else if (st === 'open' && was !== 'open') { self.lastFail = null; self.hello(); }
         self.render();
       },
+      onFast: function (m) { if (m && m.k === 'snap') G.onNet(m); },
       onRoster: function (r) { self.roster = r; self.render(); },
       onMessage: function (m) { self.onMessage(m); },
       onEmoji: function (e) { snack(e, 1200); },
       onTalk: function (seat, on) { var el = $('talking'), p = self.roster.filter(function (x) { return x.seat === seat; })[0]; var txt = on ? '🎙 ' + T('v_talking', { n: (p && p.name) || T('friend') }) : ''; if (el) el.textContent = txt; var g = $('gTalkInfo'); if (g) g.textContent = on ? '🎙' : ''; },
-      onVoiceMsg: function (url, sec, seat, mine) { if (!mine) { try { var a = new Audio(url); a.play().catch(function () { snack('🔈 ' + T('v_tap'), 4000); }); } catch (e) {} } },
-      onMicError: function () { snack(T('v_denied')); },
+      onVoiceMsg: function (url, sec, seat, mine) { if (mine) { Voice.note(T('v_sending'), 9000); URL.revokeObjectURL(url); } else Voice.play(url); },
+      onVoiceSent: function (ok) { if (!ok) Voice.note('✗ ' + T('v_fail'), 3500); }, onRecState: function (on) { Voice.state(on); },
+      onRelayNoLive: function () { snack(T('v_relay'), 4200); }, onMicError: function () { snack(T('v_denied'), 4000); },
       onVersion: function () { snack(T('on_ver'), 4000); },
       onCode: function () { self.render(); }
     });
     return this.link;
   },
   send: function (m) { if (this.link) try { this.link.send(m); } catch (e) {} },
+  fast: function (m) { if (this.link) try { return this.link.fast(m); } catch (e) {} return false; },
+  alive: function () { try { return this.link ? !!this.link.isLive() : false; } catch (e) { return false; } },
+  ready: function () { return this.alive() && this.roster.filter(function (p) { return p.online; }).length >= 2; },
+  mateName: function () { var me = this.isHost() ? 0 : 1, p = this.roster.filter(function (x) { return x.seat !== me; })[0]; return (p && p.name) || T('friend'); },
+  hello: function () { this.send({ k: 'skin', s: D.skin, w: myWpn(), g: G.role === 'guest' ? 1 : 0 }); },
+  info: function () { var L = this.link; return 'v' + APP_VERSION + ' · ' + (L ? (L.relayed ? 'relay' : 'direct') + ' · ' + this.status + (this.alive() ? '' : ' · no line') : 'off'); },
+  restore: function () { // Android closed the page while the invite was being sent: same room, same code
+    var r = null; try { r = JSON.parse(store.get('sk_room')); } catch (e) {} if (!r || !r.code || Date.now() - r.t > 300000) return false;
+    this.ensure().resume({ role: 'host', code: r.code, token: r.token, seat: 0, cid: r.cid, roster: [{ seat: 0, name: D.set.name || '', online: true, cid: null, voice: false }], links: {} }); return true;
+  },
   onMessage: function (m) {
     if (!m) return;
     if (m.k === 'start') { this.begin(m, 'guest'); return; }
-    if (m.k === 'skin') { this.guestSkin = m.s; this.guestWp = m.w || ''; return; }
+    if (m.k === 'skin') { if (!this.isHost()) return; this.guestSkin = m.s; this.guestWp = m.w || '';
+      if (G.role === 'host' && this.last) { if (!m.g) this.send(this.last); G.resync(); } return; } // the friend's page was reloaded: same fight, full picture
+    if (m.k === 'vs') { Voice.note((m.s === 'ok' ? '✓ ' : '') + T(m.s === 'ok' ? 'v_heard' : m.s === 'low' ? 'v_low' : 'v_wait', { n: this.mateName() }), 3000); return; }
+    if (m.k === 'again') { if (this.isHost()) G.resync(); return; }
     G.onNet(m);
   },
   isHost: function () { return !!(this.link && this.link.session && this.link.session.role === 'host'); },
   host: function () { this.lastFail = null; this.ensure().host(); this.render(); },
   join: function (code) { this.lastFail = null; this.ensure().join(code); this.render(); },
-  leave: function () { if (this.link) { try { this.link.close(); } catch (e) {} this.link = null; } store.del('sk_net'); this.status = 'off'; this.roster = []; this.guestSkin = null; },
+  leave: function () { if (this.link) { try { this.link.close(); } catch (e) {} this.link = null; } store.del('sk_net'); store.del('sk_room'); Voice.stop(); this.last = null; this.status = 'off'; this.roster = []; this.guestSkin = null; },
   startGame: function () {
     if (!this.isHost()) return;
     var un = unlockedPics(), seed = (Math.random() * 1e9) | 0;
     var on = D.set.onWpn !== false;
     var m = { k: 'start', seed: seed, world: 1 + (seed % 9), wps: on ? [myWpn(), this.guestWp || ''] : ['', ''], pic: un.length ? un[seed % un.length] : 'l' + ((seed % 9) + 1 < 10 ? '0' : '') + ((seed % 9) + 1), skins: [D.skin, this.guestSkin || 'green'] };
-    this.send(m); this.begin(m, 'host');
+    this.last = m; this.send(m); this.begin(m, 'host');
   },
   begin: function (m, role) {
     var c = E.duelCfg(2, m.seed); c.world = m.world; c.rival = 1;
@@ -2624,29 +2985,30 @@ var Net = {
   render: function () { if (cur() === 'online') RENDER.online(); }
 };
 function renderOnline() {
-  var L = Net.link, st = Net.status, sess = L && L.session, isHost = sess && sess.role === 'host', active = sess && st !== 'off', h = '';
+  var L = Net.link, st = Net.status, sess = L && L.session, isHost = sess && sess.role === 'host', active = sess && st !== 'off', h = '', rd = Net.ready();
   if (!active) {
-    h += '<div class="card" style="text-align:center"><div style="font-size:46px">⚔️🐍</div><p style="line-height:1.55;margin:6px 0 0">' + T('on_desc') + '</p></div>';
-    h += '<button class="btn pri" id="nHost">🏠 ' + T('on_host') + '</button>';
+    h += '<div class="card" style="text-align:center"><div class="vsrow"><img src="skins/p-' + D.skin + '.webp" alt=""><i>' + ic('swords') + '</i><img class="fl" src="skins/p-rival1.webp" alt=""></div><p style="line-height:1.55;margin:6px 0 0">' + T('on_desc') + '</p></div>';
+    h += '<button class="btn pri" id="nHost">' + ic('home') + T('on_host') + '</button>';
     h += '<div class="card" style="margin-top:12px"><label style="font-weight:700;display:block;margin-bottom:8px">' + T('on_join') + '</label><div class="row"><input id="nCode" maxlength="5" autocapitalize="characters" placeholder="' + T('on_enter') + '" style="flex:1;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);font:inherit;text-transform:uppercase;letter-spacing:6px;text-align:center;direction:ltr"><button class="btn sm" id="nJoin">➜</button></div></div>';
     if (['notfound', 'full', 'error'].indexOf(Net.lastFail) >= 0) h += '<div class="card" style="color:var(--bad)">' + T('on_' + (Net.lastFail === 'error' ? 'err' : Net.lastFail)) + '</div>';
     var ow = D.online || { w: 0, l: 0 }; if (ow.w || ow.l) h += '<p class="mut" style="text-align:center">🏆 <bdi>' + ow.w + '</bdi> · 💀 <bdi>' + ow.l + '</bdi></p>';
   } else {
     var seats = Net.roster.length ? Net.roster : [{ seat: 0, name: '', online: true }];
-    var stText = { connecting: T('on_connecting'), waiting: T('on_waiting'), open: T('on_open'), reconnecting: T('on_reconn') }[st] || '';
+    var stText = { connecting: T('on_connecting'), waiting: T('on_waiting'), open: T('on_open'), reconnecting: T('on_reconn'), notfound: T('on_search') }[st] || '';
+    if (st === 'open' && L.relayed) stText += '<br>↪ ' + T('on_relay'); else if (st !== 'open' && L.problem === 'slow') stText += '<br>' + T('on_slow'); else if (st !== 'open' && L.problem === 'net') stText += '<br>' + T('on_net');
     h += '<div class="card" style="text-align:center"><div class="mut">' + T('on_code') + '</div><div class="ncode" dir="ltr">' + esc(sess.code || '') + '</div>';
-    if (isHost) h += '<div class="row" style="margin-top:10px"><button class="btn sm" id="nWa" style="flex:1">💬 ' + T('on_invite') + '</button><button class="btn sm" id="nCp" style="flex:1">🔗 ' + T('on_copy') + '</button></div>';
+    if (isHost) h += '<div class="row" style="margin-top:10px"><button class="btn sm" id="nWa" style="flex:1">💬 ' + T('on_invite') + '</button><button class="btn sm" id="nCp" style="flex:1">🔗 ' + T('on_copy') + '</button></div>' + (rd ? '' : '<p class="mut" style="margin:10px 0 0">' + T('on_keep') + '</p>');
     h += '</div><div class="card">';
     seats.forEach(function (p) { h += '<div class="seat"><span class="dot ' + (p.online ? 'on' : '') + '"></span><b>' + esc(p.name || (p.seat === 0 ? T('seat_host') : T('seat_guest'))) + '</b><span class="mut">' + (p.seat === 0 ? T('seat_host') : T('seat_guest')) + (p.voice ? ' 🎙' : '') + '</span></div>'; });
     if (seats.length < 2) h += '<div class="seat" style="opacity:.6"><span class="dot"></span>' + T('seat_empty') + '</div>';
     h += '<p class="mut" style="margin:8px 0 0">' + stText + '</p></div>';
-    if (isHost) h += '<div class="card sw" style="display:flex;align-items:center;justify-content:space-between"><span>🚀 ' + T('on_wpn') + '</span><button class="tg2 ' + (D.set.onWpn !== false ? 'on' : '') + '" id="nWpn" aria-label="weapons"></button></div>';
-    if (isHost) h += '<button class="btn pri" id="nStart" ' + (st === 'open' && Net.roster.filter(function (p) { return p.online; }).length >= 2 ? '' : 'disabled') + '>⚔️ ' + T('on_start') + '</button>';
+    if (isHost) h += '<div class="card sw" style="display:flex;align-items:center;justify-content:space-between"><span>' + T('on_wpn') + '</span><button class="tg2 ' + (D.set.onWpn !== false ? 'on' : '') + '" id="nWpn" aria-label="weapons"></button></div>';
+    if (isHost) h += '<button class="btn pri" id="nStart" ' + (rd ? '' : 'disabled') + '>' + ic('swords') + T('on_start') + '</button>';
     else h += '<p class="mut" style="text-align:center">' + T('on_wait_host') + '</p>';
-    h += '<div class="voice"><button id="vPtt">🎙 ' + T('v_ptt') + '</button><button id="vOpen" class="' + (L.openMic ? 'dn' : '') + '">🔓 ' + T('v_open') + '</button><button id="vRec">⏺ ' + T('v_msg') + '</button></div><p class="mut" id="talking" style="text-align:center;min-height:18px"></p><p class="mut" style="text-align:center;font-size:12px">' + T('v_privacy') + '</p>';
-    h += '<button class="btn bad" id="nLeave" style="margin-top:6px">' + T('on_leave') + '</button>';
+    h += '<div class="voice two"><button id="vPtt">' + ic('mic') + T('v_ptt') + '</button><button id="vOpen" class="' + (L.openMic ? 'dn' : '') + '">' + T('v_open') + '</button></div><p class="mut" id="talking" style="text-align:center;min-height:18px;margin:6px 0"></p><p class="mut" style="text-align:center;font-size:12.5px;margin:0 0 8px">' + T('v_how') + '</p>';
+    h += '<button class="btn bad" id="nLeave" style="margin-top:6px">' + T('on_leave') + '</button><p class="mut" dir="ltr" style="text-align:center;font-size:11px">' + Net.info() + '</p>';
   }
-  $('onBody').innerHTML = h;
+  var typed = $('nCode') ? $('nCode').value : ''; $('onBody').innerHTML = h; if (typed && $('nCode')) $('nCode').value = typed;
   var q = function (id) { return document.getElementById(id); };
   if (q('nHost')) q('nHost').onclick = function () { ac(); Net.host(); };
   if (q('nJoin')) q('nJoin').onclick = function () { var c = q('nCode').value.trim(); if (c.length >= 4) { ac(); Net.join(c); } };
@@ -2656,9 +3018,8 @@ function renderOnline() {
   if (q('nWpn')) q('nWpn').onclick = function () { D.set.onWpn = D.set.onWpn === false; save(); renderOnline(); };
   if (q('nLeave')) q('nLeave').onclick = function () { Net.leave(); renderOnline(); };
   var ptt = q('vPtt'), op = q('vOpen'), rec = q('vRec');
-  if (ptt) { ptt.addEventListener('pointerdown', function (e) { e.preventDefault(); ptt.classList.add('dn'); L.talk(true); }); ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (k) { ptt.addEventListener(k, function () { ptt.classList.remove('dn'); L.talk(false); }); }); }
+  if (ptt) Voice.button(ptt);
   if (op) op.onclick = function () { var on = !L.openMic; Promise.resolve(L.setOpenMic(on)).then(function (ok) { op.classList.toggle('dn', on && ok); }); };
-  if (rec) { rec.addEventListener('pointerdown', function (e) { e.preventDefault(); rec.classList.add('dn'); L.recStart(20); }); ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (k) { rec.addEventListener(k, function () { rec.classList.remove('dn'); L.recStop(); }); }); }
 };
 function fmtT(s) { s = Math.floor(s); return Math.floor(s / 60) + ':' + (s % 60 < 10 ? '0' : '') + (s % 60); }
 function myWpn() { return D.wsel && D.wpn && D.wpn[D.wsel] ? D.wsel : ''; }
@@ -2677,63 +3038,61 @@ function rulesModal() { var m = modal('<h3>' + T('r_title') + '</h3><div class="
 var RENDER = {
   online: function () { renderOnline(); },
   home: function () {
-    var ts = totalStars();
-    $('hLvSub').innerHTML = '★ <bdi>' + ts + ' / 270</bdi>';
-    var w = 0; for (var k in D.duel) w += D.duel[k] || 0;
-    $('hDuelSub').textContent = T('wins', { n: w });
+    var n = nextLv(), w = Math.ceil(n / 10), won = 0; for (var k in D.duel) won += D.duel[k] || 0;
+    $('hHero').style.backgroundImage = 'linear-gradient(0deg,rgba(0,0,0,.72),rgba(0,0,0,.05) 70%),url(img/map' + w + '.jpg)';
+    $('hSnake').src = 'skins/p-' + D.skin + '.webp';
+    $('hLv').innerHTML = T('level', { n: '<bdi>' + n + '</bdi>' }); $('hWorld').textContent = T('w' + w);
+    $('hStars').innerHTML = ic('star') + '<bdi>' + totalStars() + ' / 270</bdi>'; $('hCoins').innerHTML = COIN + '<bdi>' + (D.coins || 0) + '</bdi>';
+    $('hDuelSub').textContent = T('wins', { n: won }); $('hOnSub').textContent = T('on_sub');
     $('hDailySub').textContent = (D.daily.date === today() && D.daily.done) ? T('daily_done') : (D.daily.streak ? T('streak', { n: D.daily.streak }) : '');
-    $('hSkinSub').textContent = T('sk_' + D.skin);
-    var ow = D.online || { w: 0, l: 0 }; $('hOnSub').textContent = T('on_sub');
-    $('hShopSub').innerHTML = '🪙 <bdi>' + (D.coins || 0) + '</bdi>';
-    var dn = 0; ACH.forEach(function (a) { if (D.ach[a.id]) dn++; }); $('hAchSub').innerHTML = '<bdi>' + dn + ' / ' + ACH.length + '</bdi>';
-    $('hGalSub').innerHTML = '🖼️ <bdi>' + unlockedPics().length + ' / 110</bdi>';
+    var dn = 0; ACH.forEach(function (a) { if (D.ach[a.id]) dn++; });
+    $('hGalSub').innerHTML = '<bdi>' + unlockedPics().length + '/110</bdi>'; $('hAchSub').innerHTML = '<bdi>' + dn + '/' + ACH.length + '</bdi>'; $('hSkinSub').textContent = T('sk_' + D.skin);
+    var can = 0; UPG.forEach(function (u) { var c = u.cost[D.up[u.id] || 0]; if (c && c <= (D.coins || 0)) can++; }); WPNS.forEach(function (u) { var c = u.cost[(D.wpn && D.wpn[u.id]) || 0]; if (c && c <= (D.coins || 0)) can++; });
+    $('hShopSub').innerHTML = can ? '<b class="dotn"><bdi>' + can + '</bdi></b>' : '';
     music.play(0.5);
   },
   levels: function () {
     var max = 0; for (var k in D.stars) if (D.stars[k] > 0) max = Math.max(max, +k);
     var open = max + 3, h = '';
+    var goN = Math.min(nextLv(), open);
     for (var w = 1; w <= 9; w++) {
-      var bannerPic = D.pics[lvPic(w * 10)] ? lvPic(w * 10) : lvPic(w * 10 - 9), wl = (w - 1) * 10 + 1 > open;
-      h += '<div class="world' + (wl ? ' wlock' : '') + '"><div class="wban" style="background-image:url(img/' + bannerPic + '.jpg)"><div><small>' + T('world_n', { n: w }) + '</small><b>' + T('w' + w) + '</b><span>' + T('w' + w + 'd') + '</span></div></div><div class="path">';
-      var pts = [];
-      for (var i = 0; i < 10; i++) pts.push([50 + Math.sin(i * 1.05 + w) * 30, 46 + i * 84]);
-      h += '<svg class="pline" viewBox="0 0 100 ' + (pts[9][1] + 50) + '" preserveAspectRatio="none"><polyline points="' + pts.map(function (p) { return p[0] + ',' + p[1]; }).join(' ') + '"/></svg>';
+      var wl = (w - 1) * 10 + 1 > open, ws = 0, i, pts = [];
+      for (i = 1; i <= 10; i++) ws += D.stars[(w - 1) * 10 + i] || 0;
+      for (i = 0; i < 10; i++) pts.push([50 + Math.sin(i * 1.05 + w) * 30, 148 + i * 84]);
+      h += '<div class="wsec' + (wl ? ' wlock' : '') + '" style="background-image:url(img/map' + w + '.jpg)"><div class="wttl"><small>' + T('world_n', { n: '<bdi>' + w + '</bdi>' }) + '</small><b>' + T('w' + w) + '</b><span>' + T('w' + w + 'd') + '</span><em>' + ic('star') + '<bdi>' + ws + '/30</bdi></em></div>';
+      h += '<svg class="pline" viewBox="0 0 100 960" preserveAspectRatio="none"><polyline points="' + pts.map(function (p) { return p[0] + ',' + p[1]; }).join(' ') + '"/></svg>';
       for (i = 0; i < 10; i++) {
-        var n = (w - 1) * 10 + i + 1, st = D.stars[n] || 0, lock = n > open, boss = n % 10 === 0, rv = n % 10 === 5, pic = lvPic(n), done = !!D.pics[pic];
-        h += '<button class="node' + (lock ? ' lock' : '') + (boss ? ' boss' : '') + (done ? ' done' : '') + (n === Math.min(open, 90) && !st ? ' cur' : '') + '" data-lv="' + n + '" style="left:' + pts[i][0] + '%;top:' + pts[i][1] + 'px">';
-        h += '<span class="nb"' + (done ? ' style="background-image:url(img/' + pic + '.jpg)"' : '') + '>' + (lock ? '🔒' : boss ? '<i class="cob" style="background:url(img/boss' + w + '.webp) -128px 0/256px 64px;transform:scale(.9)"></i>' : '<bdi>' + n + '</bdi>') + '</span>';
-        h += '<span class="st">' + (st ? '★★★'.slice(0, st) + '<em>' + '★★★'.slice(0, 3 - st) + '</em>' : rv ? '⚔️' : '') + '</span></button>';
+        var n = (w - 1) * 10 + i + 1, st = D.stars[n] || 0, lock = n > open, boss = n % 10 === 0, rv = n % 10 === 5, done = !!D.pics[lvPic(n)];
+        h += '<button class="node' + (lock ? ' lock' : '') + (boss ? ' boss' : '') + (done && !boss ? ' done' : '') + (n === goN && !st ? ' cur' : '') + '" data-lv="' + n + '" style="left:' + pts[i][0] + '%;top:' + pts[i][1] + 'px">';
+        h += '<span class="nb"' + (done && !boss ? ' style="' + thumb(n) + '"' : '') + '>' + (boss ? '<img src="img/boss-p' + w + '.webp" alt="" loading="lazy">' : '') + (lock ? ic('lock') : boss ? '' : '<bdi>' + n + '</bdi>') + '</span>';
+        h += '<span class="st">' + (st ? [1, 2, 3].map(function (q) { return ic('star', q <= st ? '' : 'off'); }).join('') : rv && !lock ? ic('swords') : '') + '</span></button>';
       }
-      h += '</div></div>';
+      h += '</div>';
     }
-    $('lgrid').innerHTML = h; $('lvStars').innerHTML = '★ <bdi>' + totalStars() + '</bdi>';
+    $('lgrid').innerHTML = h; $('lvStars').innerHTML = ic('star') + '<bdi>' + totalStars() + '</bdi>';
     var c = $('lgrid').querySelector('.cur'); if (c) setTimeout(function () { c.scrollIntoView({ block: 'center' }); }, 50);
   },
   shop: function () {
-    var h = '<div class="card coinbar"><span>🪙</span><b><bdi>' + (D.coins || 0) + '</bdi></b><span class="mut">' + T('coins') + '</span></div><p class="mut" style="margin:0 2px 12px;line-height:1.5">' + T('up_note') + '</p>';
-    UPG.forEach(function (u) {
-      var lv = D.up[u.id] || 0, max = u.cost.length, cost = u.cost[lv], dots = '';
-      for (var i = 0; i < max; i++) dots += '<i class="' + (i < lv ? 'on' : '') + '"></i>';
-      h += '<div class="card upg"><div class="uic">' + u.ic + '</div><div class="ubody"><b>' + T('up_' + u.id) + '</b><span class="mut">' + T('up_' + u.id + '_d') + '</span><div class="udots">' + dots + '</div></div>' +
-        (lv >= max ? '<span class="umax">' + T('maxed') + '</span>' : '<button class="btn sm ' + ((D.coins || 0) >= cost ? 'pri' : '') + '" data-buy="' + u.id + '">🪙 <bdi>' + cost + '</bdi></button>') + '</div>';
+    var tab = RENDER.shop.tab || 'up', h = '<div class="purse">' + COIN + '<b><bdi>' + (D.coins || 0) + '</bdi></b></div><div class="tabs"><button class="' + (tab === 'up' ? 'on' : '') + '" data-stab="up">' + T('tab_up') + '</button><button class="' + (tab === 'wp' ? 'on' : '') + '" data-stab="wp">' + T('sh_wpn') + '</button></div>';
+    h += '<p class="mut snote">' + T(tab === 'up' ? 'up_note' : 'sh_wpn_note') + '</p><div class="shgrid">';
+    var UI = { speed: 'img/item-speed.webp', ammo: 'img/ammo-venom.webp', magnet: 'img/up-magnet.webp', dur: 'img/wpn-slow.webp', life: 'img/item-life.webp', shield: 'img/wpn-mirror.webp' };
+    var card = function (img, name, desc, lv, max, cost, attr, extra, cls) {
+      var dots = ''; for (var i = 0; i < max; i++) dots += '<i class="' + (i < lv ? 'on' : '') + '"></i>';
+      return '<div class="shc ' + (cls || '') + '"><div class="ped"><img src="' + img + '" alt=""></div><b>' + name + '</b><span class="mut">' + desc + '</span><div class="udots">' + dots + '</div>' + (lv >= max ? '<span class="umax">' + ic('check') + T('maxed') + '</span>' : '<button class="buy ' + ((D.coins || 0) >= cost ? 'can' : '') + '" ' + attr + '>' + (lv ? ic('up') : '') + COIN + '<bdi>' + cost + '</bdi></button>') + (extra || '') + '</div>';
+    };
+    if (tab === 'up') UPG.forEach(function (u) { var lv = D.up[u.id] || 0; h += card(UI[u.id], T('up_' + u.id), T('up_' + u.id + '_d'), lv, u.cost.length, u.cost[lv], 'data-buy="' + u.id + '"'); });
+    else WPNS.forEach(function (w) {
+      var lv = (D.wpn && D.wpn[w.id]) || 0, eq = D.wsel === w.id && lv, uses = E.WPN[w.id].n[Math.max(0, lv - 1)];
+      h += card('img/wpn-' + w.id + '.webp', T('wp_' + w.id), T('wp_' + w.id + '_d') + '<br><small>' + T('wp_lv', { n: '<bdi>' + uses + '</bdi>' }) + '</small>', lv, w.cost.length, w.cost[lv], 'data-wbuy="' + w.id + '"', lv ? '<button class="eqb ' + (eq ? 'on' : '') + '" data-weq="' + w.id + '">' + (eq ? ic('check') + T('equipped') : T('equip')) + '</button>' : '', eq ? 'eq' : '');
     });
-    h += '<h3 style="margin:18px 4px 4px">🚀 ' + T('sh_wpn') + '</h3><p class="mut" style="margin:0 2px 12px;line-height:1.5">' + T('sh_wpn_note') + '</p>';
-    WPNS.forEach(function (w) {
-      var lv = (D.wpn && D.wpn[w.id]) || 0, max = w.cost.length, cost = w.cost[lv], dots = '', eq = D.wsel === w.id && lv;
-      for (var i = 0; i < max; i++) dots += '<i class="' + (i < lv ? 'on' : '') + '"></i>';
-      var uses = E.WPN[w.id].n[Math.max(0, lv - 1)];
-      h += '<div class="card upg wcard' + (eq ? ' eq' : '') + '"><img class="wic" src="img/wpn-' + w.id + '.webp" alt=""><div class="ubody"><b>' + T('wp_' + w.id) + '</b><span class="mut">' + T('wp_' + w.id + '_d') + '</span><span class="mut" style="font-size:12px">' + T('wp_lv', { n: '<bdi>' + uses + '</bdi>' }) + '</span><div class="udots">' + dots + '</div></div><div class="wbtns">' +
-        (lv >= max ? '<span class="umax">' + T('maxed') + '</span>' : '<button class="btn sm ' + ((D.coins || 0) >= cost ? 'pri' : '') + '" data-wbuy="' + w.id + '">' + (lv ? '⬆' : '') + '🪙 <bdi>' + cost + '</bdi></button>') +
-        (lv ? '<button class="btn sm ' + (eq ? 'pri' : '') + '" data-weq="' + w.id + '">' + (eq ? '✓ ' + T('equipped') : T('equip')) + '</button>' : '') + '</div></div>';
-    });
-    $('shopBody').innerHTML = h;
+    $('shopBody').innerHTML = h + '</div>';
   },
   ach: function () {
     var done = 0, h = '';
     ACH.forEach(function (a) {
       var v = Math.min(a.n, a.v()), ok = !!D.ach[a.id]; if (ok) done++;
-      h += '<div class="card achc' + (ok ? ' ok' : '') + '"><div class="uic">' + a.ic + '</div><div class="ubody"><b>' + T('a_' + a.id) + (ok ? ' ✓' : '') + '</b><span class="mut">' + T('a_' + a.id + '_d') + '</span>' +
-        (ok ? '' : '<div class="abar"><i style="width:' + Math.round(v / a.n * 100) + '%"></i></div><span class="mut" dir="ltr" style="font-size:12px">' + v + ' / ' + a.n + '</span>') + '</div><span class="arew">+' + a.r + ' 🪙</span></div>';
+      h += '<div class="card achc' + (ok ? ' ok' : '') + '"><div class="medal">' + (ABOSS[a.id] ? '<img src="' + ABOSS[a.id] + '" alt="">' : ic(AIC[a.id] || 'star')) + '</div><div class="ubody"><b>' + T('a_' + a.id) + '</b><span class="mut">' + T('a_' + a.id + '_d') + '</span>' +
+        (ok ? '' : '<div class="abar"><i style="width:' + Math.round(v / a.n * 100) + '%"></i></div><span class="mut" dir="ltr" style="font-size:12px">' + v + ' / ' + a.n + '</span>') + '</div><span class="arew">' + (ok ? ic('check') : COIN + '<bdi>' + a.r + '</bdi>') + '</span></div>';
     });
     $('achBody').innerHTML = h; $('achCount').innerHTML = T('ach_count', { a: '<bdi>' + done + '</bdi>', b: '<bdi>' + ACH.length + '</bdi>' });
   },
@@ -2743,12 +3102,12 @@ var RENDER = {
     for (var k = 1; k <= 20; k++) all.push(['x' + (k < 10 ? '0' : '') + k, 0]);
     all.forEach(function (a) {
       var on = !!D.pics[a[0]]; if (on) got++;
-      h += '<button class="gi' + (on ? '' : ' lock') + '" data-pic="' + a[0] + '" data-pn="' + a[1] + '">' + (on ? '<img loading="lazy" src="' + picUrl(a[0]) + '" alt="">' : '<span>?</span><small>' + (a[1] ? T('gal_lv', { n: a[1] }) : T('gal_daily')) + '</small>') + '</button>';
+      h += '<button class="gi' + (on ? '' : ' lock') + '" data-pic="' + a[0] + '" data-pn="' + a[1] + '">' + (on ? '<img loading="lazy" src="' + picUrl(a[0]) + '" alt="">' : ic('lock') + '<small>' + (a[1] ? T('gal_lv', { n: a[1] }) : T('gal_daily')) + '</small>') + '</button>';
     });
     $('ggrid').innerHTML = h; $('galCount').innerHTML = T('gal_count', { a: '<bdi>' + got + '</bdi>', b: '<bdi>' + all.length + '</bdi>' });
   },
   duel: function () {
-    var h = ''; for (var i = 1; i <= 4; i++) h += '<button class="bot ' + (D.duelSel === i ? 'sel' : '') + '" data-bot="' + i + '"><b>' + ['🙂', '😎', '😈', '👑'][i - 1] + ' ' + T('bot' + i) + '</b><span>' + T('bot' + i + 'd') + '</span><br><span>' + T('wins', { n: D.duel[i] || 0 }) + '</span></button>';
+    var h = ''; for (var i = 1; i <= 4; i++) h += '<button class="bot ' + (D.duelSel === i ? 'sel' : '') + '" data-bot="' + i + '"><img src="skins/p-rival' + i + '.webp" alt=""><b>' + T('bot' + i) + '</b><span>' + T('bot' + i + 'd') + '</span><em>' + ic('cup') + '<bdi>' + (D.duel[i] || 0) + '</bdi></em></button>';
     $('bots').innerHTML = h;
   },
   daily: function () {
@@ -2764,15 +3123,15 @@ var RENDER = {
     var ts = totalStars(), h = '';
     SKINS.forEach(function (s) {
       var lock = ts < s.need, sel = D.skin === s.id;
-      h += '<button class="sk ' + (sel ? 'sel' : '') + (lock ? ' lock' : '') + '" data-skin="' + s.id + '"><canvas data-prev="' + s.id + '"></canvas><b>' + T('sk_' + s.id) + '</b><span class="mut">' + (lock ? '🔒 ' + T('skin_need', { n: s.need }) : sel ? T('skin_on') : T('skin_use')) + '</span></button>';
+      h += '<button class="sk ' + (sel ? 'sel' : '') + (lock ? ' lock' : '') + '" data-skin="' + s.id + '"><img src="skins/p-' + s.id + '.webp" alt=""><b>' + T('sk_' + s.id) + '</b><span class="mut">' + (lock ? ic('lock') + T('skin_need', { n: s.need }) : sel ? T('skin_on') : T('skin_use')) + '</span></button>';
     });
     $('sgrid').innerHTML = h; $('skStars').textContent = T('stars_have', { n: ts });
-    requestAnimationFrame(function () { document.querySelectorAll('[data-prev]').forEach(function (c) { drawPreview(c, skinById(c.getAttribute('data-prev'))); }); });
   },
   rules: function () { $('rulesBody').innerHTML = '<div class="card">' + rulesHTML() + '</div>'; },
   settings: renderSettings,
   about: renderAbout
 };
+function keepScroll(f) { var b = $('shopBody'), y = b.scrollTop; f(); b.scrollTop = y; }
 function drawPreview(c, sk) {
   var r = c.getBoundingClientRect(), dpr = Math.min(3, window.devicePixelRatio || 1);
   c.width = r.width * dpr; c.height = r.height * dpr;
@@ -2794,16 +3153,17 @@ function drawPreview(c, sk) {
 document.addEventListener('click', function (e) {
   var lv = e.target.closest('[data-lv]');
   if (lv) { if (lv.classList.contains('lock')) { snack(T('locked')); return; } sfx.click(); var n = +lv.getAttribute('data-lv'); G.start(E.levelCfg(n), { mode: 'level', n: n }); return; }
+  var tb = e.target.closest('[data-stab]'); if (tb) { RENDER.shop.tab = tb.getAttribute('data-stab'); sfx.click(); RENDER.shop(); $('shopBody').scrollTop = 0; return; }
   var bu = e.target.closest('[data-buy]');
   if (bu) { var u = UPG.filter(function (x) { return x.id === bu.getAttribute('data-buy'); })[0], lv = D.up[u.id] || 0, cost = u.cost[lv];
     if (cost == null) return; if ((D.coins || 0) < cost) { snack(T('no_coins')); return; }
-    D.coins -= cost; D.up[u.id] = lv + 1; save(); sfx.life(); snack(u.ic + ' ' + T('bought')); RENDER.shop(); return; }
+    D.coins -= cost; D.up[u.id] = lv + 1; save(); sfx.life(); snack(u.ic + ' ' + T('bought')); keepScroll(RENDER.shop); return; }
   var wbu = e.target.closest('[data-wbuy]');
   if (wbu) { var wid = wbu.getAttribute('data-wbuy'), ww = WPNS.filter(function (x) { return x.id === wid; })[0], wl = (D.wpn && D.wpn[wid]) || 0, wc = ww.cost[wl];
     if (wc == null) return; if ((D.coins || 0) < wc) { snack(T('no_coins')); return; }
-    D.coins -= wc; D.wpn = D.wpn || {}; D.wpn[wid] = wl + 1; if (!wl) D.wsel = wid; checkAch(); save(); sfx.life(); snack('🚀 ' + T('wp_' + wid) + ' · ' + T('bought')); RENDER.shop(); return; }
+    D.coins -= wc; D.wpn = D.wpn || {}; D.wpn[wid] = wl + 1; if (!wl) D.wsel = wid; checkAch(); save(); sfx.life(); snack('🚀 ' + T('wp_' + wid) + ' · ' + T('bought')); keepScroll(RENDER.shop); return; }
   var weq = e.target.closest('[data-weq]');
-  if (weq) { var wq = weq.getAttribute('data-weq'); D.wsel = D.wsel === wq ? '' : wq; save(); sfx.click(); RENDER.shop(); return; }
+  if (weq) { var wq = weq.getAttribute('data-weq'); D.wsel = D.wsel === wq ? '' : wq; save(); sfx.click(); keepScroll(RENDER.shop); return; }
   var gi = e.target.closest('[data-pic]');
   if (gi) { if (gi.classList.contains('lock')) { snack(gi.querySelector('small').textContent); return; }
     var pn = +gi.getAttribute('data-pn'), m = modal('<img src="' + picUrl(gi.getAttribute('data-pic')) + '" style="width:100%;border-radius:12px;display:block" alt=""><p style="margin:10px 0 0;font-weight:700">' + (pn ? T('level', { n: pn }) + ' · ' + T('w' + Math.ceil(pn / 10)) : T('play_daily')) + '</p><div class="btns"><button class="btn pri" id="gOk">' + T('ok') + '</button></div>', { cls: 'gview' });
@@ -2861,7 +3221,7 @@ function renderAbout() {
   var h = '<div class="card" style="text-align:center"><img class="abicon" src="icon-192.png" alt=""><h2 style="margin:0">SnakeNest</h2><div class="mut">v<bdi>' + APP_VERSION + '</bdi></div></div>';
   h += '<div class="card"><div class="kv"><span>' + T('ab_version') + '</span><bdi>' + APP_VERSION + '</bdi></div><div class="kv"><span>' + T('ab_dev') + '</span><span>Barak Aflalo</span></div><div class="kv"><span>' + T('ab_platform') + '</span><span>PWA · HTML5</span></div><div class="kv"><span>' + T('ab_storage') + '</span><span>' + T('ab_storage_v') + '</span></div><div class="kv"><span>' + T('ab_license') + '</span><span>© AppNest 2026</span></div></div>';
   h += '<div style="display:grid;gap:9px"><button class="btn" id="aStore">🏪 ' + T('ab_store') + '</button><button class="btn" id="aShare">📤 ' + T('ab_share') + '</button><button class="btn" id="aFb">✉️ ' + T('ab_feedback') + '</button><button class="btn" id="aGuide">📖 ' + T('ab_guide') + '</button><button class="btn" id="aPriv">🔒 ' + T('ab_privacy') + '</button></div>';
-  h += '<div class="card" style="margin-top:12px"><b>' + T('ab_credits') + '</b><div class="mut" dir="ltr" style="text-align:left;line-height:1.6;margin-top:6px;font-size:13px">Game design, code, creatures &amp; world: Barak Aflalo · AppNest<br>World &amp; daily paintings, snakes, creatures, bosses, bonuses, sea materials, map, home screen &amp; icon: created for SnakeNest with AI image generation (Barak Aflalo)<br>Music: “Ancient Power of Serpents” by Kevin MacLeod (menu) · “Desert Zone” · “Revenge of the Jungle” · “Evil Temple” by HaelDB · “Mystical Outpost” by Urban Brometheus · “Frozen Jungle” by Komiku · “King Crumble” · “Epic Boss Battle” by Juhani Junkala · “Battle RPG Theme” by CleytonRX · “Spacetime”, “Great Mission”, “Doomed”, “Waking the Devil” by Alexander Ehlers — via OpenGameArt.org<br>Online play: NestLink (AppNest) over PeerJS (MIT)</div></div>';
+  h += '<div class="card" style="margin-top:12px"><b>' + T('ab_credits') + '</b><div class="mut" dir="ltr" style="text-align:left;line-height:1.6;margin-top:6px;font-size:13px">Game design, code, creatures &amp; world: Barak Aflalo · AppNest<br>World &amp; daily paintings, snakes, creatures, bosses, bonuses, sea materials, map, home screen &amp; icon: created for SnakeNest with AI image generation (Barak Aflalo)<br>Music: “Ancient Power of Serpents” by Kevin MacLeod (menu) · “Desert Zone” · “Revenge of the Jungle” · “Evil Temple” by HaelDB · “Mystical Outpost” by Urban Brometheus · “Frozen Jungle” by Komiku · “King Crumble” · “Epic Boss Battle” by Juhani Junkala · “Battle RPG Theme” by CleytonRX · “Spacetime”, “Great Mission”, “Doomed”, “Waking the Devil” by Alexander Ehlers — via OpenGameArt.org<br>3D board: Three.js (MIT)<br>Online play: NestLink (AppNest) over PeerJS (MIT), relay HiveMQ / EMQX</div></div>';
   h += '<p class="mut" style="text-align:center;margin-top:16px;line-height:1.5">' + T('ab_disc') + '</p>';
   $('abBody').innerHTML = h;
   $('aStore').onclick = function () { openUrl('https://appnest-store.pages.dev/'); };
@@ -2874,7 +3234,7 @@ function renderAbout() {
   $('aGuide').onclick = function () { tutorial(); };
   $('aPriv').onclick = function () { openUrl('privacy_policy.html'); };
 }
-function openUrl(u) { var w = window.open(u, '_blank'); if (!w) location.href = u; }
+function openUrl(u) { var a = document.createElement('a'); a.href = u; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove(); }
 
 /* ───── tutorial ───── */
 function tutorial() {
@@ -2893,12 +3253,14 @@ function tutorial() {
 /* ───── boot ───── */
 $('hTheme').onclick = function () { var i = THEMES.indexOf(D.set.theme); D.set.theme = THEMES[(i + 1) % THEMES.length]; save(); applyTheme(); snack(T('th_' + D.set.theme), 1000); };
 $('hSet').onclick = function () { sfx.click(); go('settings'); };
+$('hPlay').onclick = function () { sfx.click(); var n = nextLv(); nav.length = 1; go('levels'); G.start(E.levelCfg(n), { mode: 'level', n: n }); };
 $('hAbout').onclick = function () { sfx.click(); go('about'); };
 $('duelGo').onclick = function () { sfx.click(); var seed = (Math.random() * 1e9) | 0; G.start(E.duelCfg(D.duelSel, seed), { mode: 'duel', bot: D.duelSel, seed: seed }); };
 $('dailyGo').onclick = function () { sfx.click(); var d = today(); G.start(E.dailyCfg(d), { mode: 'daily', date: d }); };
 G.setupInput();
 (function () { var qj = new URLSearchParams(location.search).get('join'); if (qj) { D.tut = true; setTimeout(function () { go('online'); Net.join(qj); try { var sp = new URLSearchParams(location.search); sp.delete('join'); history.replaceState(history.state, '', location.pathname + (sp.toString() ? '?' + sp : '')); } catch (e) {} }, 60); } })();
 applyTheme(); applyLang(); checkAch(true); show('home'); syncHistory();
+if (!new URLSearchParams(location.search).get('join') && Net.restore()) { D.tut = true; go('online'); }
 if (!D.tut) setTimeout(tutorial, 400);
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(function () {});
 window.__sk = { Net: Net, D: D, G: G, E: E, T: T, go: go, back: goBack, nav: function () { return nav; }, modals: function () { return modals.length; } };
