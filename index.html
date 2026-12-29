@@ -347,6 +347,19 @@ body .htop .ib,body .hud .ib{color:#fff!important}.rstat b{white-space:nowrap;fo
 #swipe{position:absolute;left:50%;top:44%;width:0;height:0;z-index:6;pointer-events:none;display:none}#swipe.on{display:block}#swipe i{position:absolute;width:46px;height:46px;margin:-23px;border-radius:50%;background:#ffffffc9;box-shadow:0 0 0 9px #ffffff40,0 4px 16px #0008;animation:swr 1.5s infinite}#swipe.u i{animation-name:swd}@keyframes swr{0%{transform:translateX(-80px);opacity:0}20%{opacity:1}75%{opacity:1}100%{transform:translateX(80px);opacity:0}}@keyframes swd{0%{transform:translateY(80px);opacity:0}20%{opacity:1}75%{opacity:1}100%{transform:translateY(-80px);opacity:0}}
 .duor em{display:flex;gap:7px}.duor em i{font-style:normal}
 #swipe.l i{animation-direction:reverse}#swipe.d i{animation-name:swd;animation-direction:reverse}
+
+.fst{object-fit:contain;filter:none!important}.rstars .fst{width:66px!important;height:66px!important;margin-top:-14px}.rstars .fst:nth-child(2){width:84px!important;height:84px!important;margin-top:-28px}.node .st .fst{width:27px!important;height:27px!important;margin:-7px -2px 0}.node.lit .st{animation:flick 1.3s infinite alternate;transform-origin:50% 100%}@keyframes flick{from{transform:scale(1,.96)}to{transform:scale(1.03,1.09)}}
+.purse .fst,.top .fst,.jtabs .fst,.wttl .fst{width:24px;height:24px;vertical-align:-5px}
+.jtabs{position:sticky;top:8px;z-index:6;display:flex;gap:6px;width:min(94%,400px);margin:8px auto;padding:5px;border-radius:18px;background:rgba(8,8,14,.86);border:1px solid var(--line);box-shadow:0 8px 20px #0008}.jtabs button{flex:1;border:0;border-radius:13px;background:none;color:#e8e2d2;font:inherit;font-weight:800;font-size:14.5px;padding:9px 4px;display:flex;align-items:center;justify-content:center;gap:5px}.jtabs .ic{width:22px;height:22px}.jtabs button.on{background:linear-gradient(180deg,var(--acc2),var(--acc));color:#201703}.jtabs button.on[data-jr="1"]{background:linear-gradient(180deg,#ffb02a,#e2340c);color:#fff;text-shadow:0 1px 3px #6008}
+#levels.fr .wsec{content-visibility:auto;contain-intrinsic-size:auto 960px;box-shadow:inset 0 0 0 999px rgba(120,14,0,.34)}#levels.fr .wsec .pline{filter:sepia(1) saturate(5) hue-rotate(-22deg)}#levels.fr .node:not(.lock):not(.boss):not(.done) .nb{background:radial-gradient(circle at 36% 26%,#ffd79a,#f0641a 46%,#7d1604);color:#fff;text-shadow:0 1px 4px #400;box-shadow:0 0 0 3px #4a0f04,0 0 0 5px #ff9a3a,0 9px 0 1px #3f0c03,0 15px 16px rgba(0,0,0,.55)}#levels.fr .node.lit .nb{box-shadow:0 0 0 3px #4a0f04,0 0 0 6px #ffb52a,0 9px 0 2px #5a1404,0 0 26px 6px rgba(255,110,20,.8)}#levels.fr .wttl em{color:#ffb52a}
+.hero.fr{border-color:#ff8a2a;box-shadow:0 12px 30px rgba(0,0,0,.45),0 0 28px rgba(255,90,10,.5),inset 0 0 60px rgba(255,70,0,.5)}.hero.fr .htxt b .ic{width:28px;height:28px;color:#ffb52a;vertical-align:-4px}
+.btn.fireb{background:linear-gradient(180deg,#ffc23a,#f0560e 60%,#c42806)!important;color:#fff!important;border-color:#ffcf6a!important;text-shadow:0 2px 4px #6009}
+body.firem #gB1{background:linear-gradient(90deg,#e2340c,#ffb52a)}
+.wcimg.fr{grid-auto-flow:column;justify-content:center;gap:10px;box-shadow:inset 0 0 0 999px rgba(120,14,0,.34)}.wcimg em{z-index:1;font-style:normal;font-size:40px;font-weight:900;color:#fff}.wcimg.fr i{font-size:70px}
+.fihero{position:relative;height:190px;display:grid;place-items:end center;overflow:hidden;background:radial-gradient(circle at 50% 100%,#ff7a1a,#a51c04 45%,#26060a 85%)}.fihero>img{height:186px;position:relative;z-index:1;filter:drop-shadow(0 6px 14px #000a)}.embs i{position:absolute;bottom:-8px;width:6px;height:6px;border-radius:50%;background:#ffd98a;box-shadow:0 0 10px 3px #ff7a1a;animation:emb 3s linear infinite}@keyframes emb{to{transform:translate(14px,-200px) scale(.3);opacity:0}}
+.fic{max-height:92vh;overflow:auto}.fil{list-style:none;margin:0 18px 12px;padding:0;display:grid;gap:8px;text-align:start}.fil li{display:flex;gap:10px;align-items:center;line-height:1.35}.fil .ic{width:26px;height:26px;flex:none;color:#ff9a2a}.fic .rstars{margin:24px 0 0}
+.wttl{pointer-events:none}.wttl .fst{width:19px;height:19px;vertical-align:-3px}#lgrid .node{z-index:3}
+.fic .fihero{height:148px}.fic .fihero>img{height:146px}.fic .btns{position:sticky;bottom:0;margin:0;padding:10px 18px 16px;background:var(--card);display:grid;grid-template-columns:1.5fr 1fr;gap:8px}.fic .btns .btn:only-child{grid-column:1/-1}.wcard.fic{padding-bottom:0}.fic .wcp{margin-bottom:12px}.fic .btn{padding-inline:8px}
 </style>
 </head>
 <body>
@@ -887,6 +900,17 @@ function levelCfg(n) {
   if (k === 5 && c.world >= 4) c.wp2 = botArm(c.rival, c.seed);
   return c;
 }
+/* the fire journey: the same 90 boards, faster and fuller, with two world rules at once and bosses that mix two attacks */
+var FIRE2 = [0, 2, 3, 9, 3, 6, 9, 8, 7, 6], FIREB = [0, 5, 1, 8, 6, 2, 1, 5, 2, 0];
+function fireCfg(n) {
+  var c = levelCfg(n), k = (n - 1) % 10 + 1, w = c.world; c.fire = true;
+  c.ballSpeed *= 1.26 + w * 0.01; c.crabSpeed *= 1.25; c.lives = 2;
+  if (c.boss) { c.hz = w; c.batk2 = FIREB[w]; c.bossTrap = 0.08; c.balls = Math.min(4, c.balls + 1); return c; }
+  c.hz = w; c.hz2 = FIRE2[w];
+  c.balls = Math.min(7, c.balls + 2); c.crabs = Math.min(3, c.crabs + 1); c.target = Math.min(0.8, c.target + 0.05); c.grow = 28;
+  if (c.rival) { c.rival = Math.min(4, c.rival + 1); c.wp2 = botArm(Math.max(3, c.rival), c.seed); }
+  return c;
+}
 function baseLevel(n) {
   var w = Math.ceil(n / 10), k = (n - 1) % 10 + 1, base = { W: 30, H: 56, seed: 1000 + n * 7919, lives: 3, time: 0, items: true, world: w };
   var hard = Math.min(w, 4); // worlds 4–6 keep the world-4 base, but get their own creatures
@@ -1327,7 +1351,7 @@ function capture(S, s) {
     S.score += Math.round(n * 10 * Math.min(combo, 5) * (n / S.seaTotal > 0.1 ? 1.5 : 1));
   }
   if (S.boss) { var bm = new Uint8Array(S.N); floodFrom(S, bossSeeds(S), bm); var rc = 0; for (var q = 0; q < S.N; q++) if (bm[q]) rc++; S.boss.region = rc / S.seaTotal; }
-  if (!S.cfg.duel && !S.cfg.endless && !S.cfg.tut && s.id === 1 && !s.bonus && s.area / S.seaTotal >= 0.5) { s.bonus = 1; s.lives++; S.events.push({ t: 'life', id: 1 }); }
+  if (!S.cfg.duel && !S.cfg.endless && !S.cfg.fire && !S.cfg.tut && s.id === 1 && !s.bonus && s.area / S.seaTotal >= 0.5) { s.bonus = 1; s.lives++; S.events.push({ t: 'life', id: 1 }); }
   S.events.push({ t: 'cap', id: s.id, n: n, cells: cells, pct: n / S.seaTotal, combo: combo });
 }
 
@@ -1453,12 +1477,14 @@ function collide(S) {
 
 /* ───── world rules & boss attacks ───── (own random stream, so the rest of a level plays as before) */
 var HZ = { stormH: 13, plantR: 1.55, plantOpen: 1.7, plantShut: 2.6, eruptR: 2.3, eruptWarn: 1.7, lineW: 1.2, lineWarn: 1.5, soulFrom: 12, soulV: 15, laneH: 7 };
+function has(z, k) { return z.id === k || z.id2 === k; }
 function hazInit(S) {
-  var c = S.cfg, W = S.W, H = S.H, r = rng((c.seed ^ 0x51ab37) >>> 0), i, z = S.hz = { id: c.hz || 0, r: r, t: 5 + r() * 3, ph: 0, y: 0, strikes: [], plants: [], shrooms: [], lanes: [], slick: null, soul: null, k: (c.seed / 7919 | 0) % 10 };
-  if (z.id === 2) for (i = 0; i < 3; i++) z.plants.push(plantAt(6 + r() * (W - 12), 13 + (i + r() * .8) * (H - 24) / 3, r() * 4));
-  if (z.id === 4) for (i = 0; i < 3; i++) z.shrooms.push({ x: 6 + r() * (W - 12), y: 12 + (i + r() * .8) * (H - 22) / 3, t: 0 });
-  if (z.id === 5) { z.slick = new Uint8Array(S.N); for (i = 0; i < 5; i++) { var cx = 5 + r() * (W - 10), cy = 9 + (i + r()) * (H - 16) / 5, R0 = 1.9 + r() * 1.3; for (var y = 0; y < H; y++) for (var x = 0; x < W; x++) { var dx = (x + .5 - cx) / 1.35, dy = y + .5 - cy; if (dx * dx + dy * dy < R0 * R0 && S.grid[y * W + x] === SEA) z.slick[y * W + x] = 1; } } }
-  if (z.id === 7) for (i = 0; i < 3; i++) z.lanes.push({ y: 7 + Math.floor((i + r() * .5) * (H - 14) / 3), d: (i % 2 ? -1 : 1) * (c.seed % 2 ? 1 : -1) });
+  var c = S.cfg, W = S.W, H = S.H, r = rng((c.seed ^ 0x51ab37) >>> 0), i, tm = { 1: 1, 3: 1, 6: 1, 8: 1 }, z = S.hz = { id: c.hz || 0, id2: c.hz2 || 0, r: r, t: 5 + r() * 3, ph: 0, y: 0, strikes: [], plants: [], shrooms: [], lanes: [], slick: null, soul: null, k: (c.seed / 7919 | 0) % 10 };
+  if (tm[z.id2] && !tm[z.id]) { i = z.id; z.id = z.id2; z.id2 = i; } // the clock belongs to z.id
+  if (has(z, 2)) for (i = 0; i < 3; i++) z.plants.push(plantAt(6 + r() * (W - 12), 13 + (i + r() * .8) * (H - 24) / 3, r() * 4));
+  if (has(z, 4)) for (i = 0; i < 3; i++) z.shrooms.push({ x: 6 + r() * (W - 12), y: 12 + (i + r() * .8) * (H - 22) / 3, t: 0 });
+  if (has(z, 5)) { z.slick = new Uint8Array(S.N); for (i = 0; i < 5; i++) { var cx = 5 + r() * (W - 10), cy = 9 + (i + r()) * (H - 16) / 5, R0 = 1.9 + r() * 1.3; for (var y = 0; y < H; y++) for (var x = 0; x < W; x++) { var dx = (x + .5 - cx) / 1.35, dy = y + .5 - cy; if (dx * dx + dy * dy < R0 * R0 && S.grid[y * W + x] === SEA) z.slick[y * W + x] = 1; } } }
+  if (has(z, 7)) for (i = 0; i < 3; i++) z.lanes.push({ y: 7 + Math.floor((i + r() * .5) * (H - 14) / 3), d: (i % 2 ? -1 : 1) * (c.seed % 2 ? 1 : -1) });
 }
 function plantAt(x, y, t) { return { x: x, y: y, t: t, open: false, life: 0 }; }
 function seaAt(S, x, y) { x = Math.floor(x); y = Math.floor(y); return inB(S, x, y) && S.grid[y * S.W + x] === SEA; }
@@ -1493,7 +1519,8 @@ function hazards(S) {
     if (z.t <= 0) { z.t = Math.max(3.2, 6.2 - z.k * .25) + r() * 2; var q = hazSpot(S, r, r() < .45 && p.dead <= 0 ? p : null); if (q) { erupt(S, q.x, q.y); S.events.push({ t: 'haz', k: 'erupt', x: q.x, y: q.y }); } }
   } else if (z.id === 8) {
     if (z.t <= 0) { z.t = Math.max(4.5, 7.5 - z.k * .25) + r() * 2.5; var ax = r() < .5 ? 0 : 1; strikeLine(S, ax, 3.5 + r() * ((ax ? S.W : S.H) - 7)); S.events.push({ t: 'haz', k: 'line' }); }
-  } else if (z.id === 9) {
+  }
+  if (has(z, 9)) {
     if (z.soul && (!p.trail.length || p.dead > 0 || p.trail[0] !== z.soul.c0)) { z.soul = null; }
     if (!z.soul && p.trail.length > HZ.soulFrom) { z.soul = { c0: p.trail[0], p: 0 }; S.events.push({ t: 'haz', k: 'soul' }); }
     if (z.soul) { z.soul.p += HZ.soulV * STEP * (S.slow > 0 || S.freeze > 0 ? .35 : 1); if (z.soul.p >= p.trail.length - .3) { z.soul = null; if (p.shock > 0) S.events.push({ t: 'zap', id: 1, x: p.x, y: p.y }); else hurt(S, p, p.x, p.y); } }
@@ -1535,6 +1562,7 @@ function bossSpecial(S, b) { // true = the boss stands still this step
     else if (b.plan === 'blink') { var mk = new Uint8Array(S.N), best = null, bd = 0; floodFrom(S, bossSeeds(S), mk); for (var k = 0; k < 60; k++) { var x = 4 + r() * (S.W - 8), y = 4 + r() * (S.H - 8), okk = true; for (var a = -2; a <= 2 && okk; a++) for (var c = -2; c <= 2; c++) { var q = idx(S, Math.floor(x) + a, Math.floor(y) + c); if (!mk[q] || S.trail[q]) { okk = false; break; } } var dd = Math.hypot(x - p.x, y - p.y); if (okk && dd > 7 && Math.hypot(x - b.x, y - b.y) > bd) { bd = Math.hypot(x - b.x, y - b.y); best = [x, y]; } } if (best) { S.events.push({ t: 'poof', x: b.x, y: b.y, big: 1 }); b.x = best[0]; b.y = best[1]; S.events.push({ t: 'poof', x: b.x, y: b.y, big: 1 }); } }
     b.plan = null; return false; }
   b.atkT = (b.atkT == null ? 6 : b.atkT) - STEP * (S._f || 1); if (b.atkT > 0 || b.lunge > 0 || p.dead > 0) return false;
+  if (S.cfg.batk2) { b.n2 = !b.n2; if (!b.n2) w = S.cfg.batk2; }
   if (w === 9) { b.n9 = ((b.n9 == null ? -1 : b.n9) + 1) % 4; w = [1, 6, 5, 8][b.n9]; }
   b.atkT = (S.cfg.batk === 9 || w === 4 ? 9 : 7) + r() * 2.5; var an = Math.atan2(p.y + .5 - b.y, p.x + .5 - b.x), i;
   if (w === 1) for (i = -1; i <= 1; i++) bossSpit(S, b, an + i * .3, 10.5);
@@ -1799,12 +1827,13 @@ function drift(S, dt) {
   for (i = 0; i < S.snakes.length; i++) { var s = S.snakes[i]; if (s.moving && !(s.para > 0) && s.dead <= 0) s.acc = Math.min(0.95, s.acc + dt * s.speed); }
 }
 
-var API = { HZ: HZ, WPN: WPN, useWeapon: useWeapon, SEA: SEA, NEU: NEU, DX: DX, DY: DY, STEP: STEP, rng: rng, create: create, step: step, levelCfg: levelCfg, duelCfg: duelCfg, dailyCfg: dailyCfg, endlessCfg: endlessCfg, duoCfg: duoCfg, tutCfg: tutCfg, botArm: botArm, makeBot: makeBot, pct: pct, seaLeft: seaLeft, snap: snap, applySnap: applySnap, drift: drift };
+var API = { HZ: HZ, WPN: WPN, useWeapon: useWeapon, SEA: SEA, NEU: NEU, DX: DX, DY: DY, STEP: STEP, rng: rng, create: create, step: step, levelCfg: levelCfg, fireCfg: fireCfg, FIRE2: FIRE2, FIREB: FIREB, duelCfg: duelCfg, dailyCfg: dailyCfg, endlessCfg: endlessCfg, duoCfg: duoCfg, tutCfg: tutCfg, botArm: botArm, makeBot: makeBot, pct: pct, seaLeft: seaLeft, snap: snap, applySnap: applySnap, drift: drift };
 if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.SNE = API;
 })(this);
 </script>
 <script>var LANG = {
 he: {
+  fire_j: "מסע האש", first_j: "המסע הראשון", fi_small: "סיימת את שלב 90", fi_title: "זה היה רק החימום", fi_text: "כל הכבוד! עכשיו נפתח מסע האש: אותם 90 שלבים, והפעם בלי רחמים.", fi_1: "היצורים רבים ומהירים יותר, ובכל שלב פועלים שני חוקים יחד", fi_2: "מתחילים עם שני חיים בלבד, והבוסים משלבים שתי התקפות", fi_3: "כל שלב שתעבור יקבל כוכבי זהב בוערים על המפה", fi_4: "שני נחשים בוערים מחכים לך, ואי אפשר להשיג אותם בדרך אחרת", fi_keep: "הכוכבים, המטבעות והתמונות שלך נשארים.", fi_go: "יאללה, מציתים!", fi_later: "אולי אחר כך", fi_btn: "מה עכשיו?", fe_btn: "לטקס הסיום", fe_title: "מלך האש!", fe_text: "עברת את כל 90 השלבים פעמיים, ובפעם השנייה דרך האש. מעטים מגיעים לכאן. הנחש של מלך האש שלך.", fe_wear: "ללבוש את מלך האש", fc_two: "שני החוקים פועלים יחד!", fc_boss: "הפעם הבוס משלב שתי התקפות, והחוק של העולם פועל גם אצלו.", skin_fire: "{n} שלבים במסע האש", sk_ember: "גחלת", sk_king: "מלך האש", r_fire: "מסע האש נפתח אחרי שלב 90: שני חוקים בכל שלב, בוסים קשים יותר וכוכבי זהב בוערים. עוברים בין המסעות בראש המפה.", a_fire10: "ניצוץ", a_fire10_d: "עבור 10 שלבים במסע האש", a_fire45: "להבה", a_fire45_d: "עבור 45 שלבים במסע האש", a_fire90: "מלך האש", a_fire90_d: "עבור את כל 90 השלבים במסע האש",
   play_end: "הישרדות", end_sub: "עד איזה גל תגיע?", end_rec: "שיא: גל {n}", end_desc: "גל אחרי גל, בלי סוף. כבוש 60% מהים ותעבור לגל הבא, בעולם אחר ועם יותר יצורים. אם תתעכב, יגיעו עוד. בכל גל חמישי מחכה בוס, וניצחון עליו נותן חיים.", end_best: "השיא שלך (גל)", end_title: "הגעת לגל {n}", wave: "גל {n}", wave_boss: "גל {n} — בוס!", t_grow: "⚠️ הגיע עוד יצור!", play_duo: "שניים בטלפון", duo_sub: "על אותו מסך", duo_desc: "שימו את הטלפון ביניכם. שחקן 1 מחליק בחצי התחתון, שחקן 2 בחצי העליון. שלוש דקות, חמישה חיים לכל אחד, ומי שכובש יותר מנצח.", duo_top: "למעלה", duo_bot: "למטה", duo_h1: "שחקן 1: החלק בחצי הזה", duo_h2: "שחקן 2: החלק בחצי הזה", duo_hs: "הקשה = עצירה על היבשה", duo_win: "שחקן {n} ניצח!", duo_change: "החלפת נחש או נשק", pl: "שחקן {n}", foe_arm: "🚀 היריב חמוש: {w}", duel_arm: "מרמת בינוני ומעלה היריב מגיע עם נשק, אחר בכל קרב.", co1: "החלק ימינה או שמאלה כדי לזחול על היבשה", co2: "עכשיו החלק אל תוך הים. הזנב נמשך אחריך", co3: "חזור ליבשה, וכל מה שסגרת יהיה שלך", co4: "היצור התעורר! סגור עוד שטח, בלי שהוא ייגע בך או בזנב", co5: "קח את בקבוק הארס שצף בים", co6: "לחץ על הכפתור הזוהר כדי לירות", co7: "מעולה! כבוש עוד קצת כדי לחשוף את התמונה", co_die: "קורה! על היבשה היצור לא יכול לגעת בך", co_end: "אתה מוכן!", co_endb: "בכל שלב מחכה תמונה אחרת, ובכל עולם חוק חדש.", co_go: "בוא נתרגל", a_wave5: "שורד", a_wave5_d: "עבור 5 גלים בהישרדות", a_wave10: "בלתי ניתן לעצירה", a_wave10_d: "עבור 10 גלים בהישרדות", r12: "הישרדות: גלים בלי סוף, בוס בכל גל חמישי. שניים בטלפון: כל שחקן מחליק בחצי שלו.",
   wc_rule: "החוק של העולם", wc_boss: "הבוס של העולם", wc_go: "קדימה!", wc_all: "חוק מיוחד לכל עולם", wc_bossall: "לכל בוס יש התקפה משלו, ותמיד יש אזהרה קצרה לפניה.", hz_storm: "🌪️ סופת חול מתקרבת!", hz_dark: "🌑 החושך יורד…", hz_soul: "🔥 נשמה דולקת על הזנב — חזור ליבשה!", hz_spore: "🍄 היצורים קפאו מהנבגים!", hz_uproot: "🌿 עקרת צמח טורף! ‎+300", h1t: "סופת חול", h1d: "מדי פעם סופה חוצה את הלוח מלמעלה למטה. מי שבתוכה — אתה והיצורים — זז לאט, וכמעט לא רואים כלום.", h2t: "צמחים טורפים", h2d: "צמחים בים נפתחים ונסגרים. פתוח = נושך, גם את הזנב. סגור = אפשר לעבור. כבוש את השטח שלהם ותקבל ‎300 נקודות.", h3t: "חושך", h3d: "החושך יורד לכמה שניות ורואים רק מסביב לראש. חפש את העיניים האדומות — שם מסתתרים היצורים.", h4t: "פטריות נבגים", h4d: "עבור עם הראש על פטרייה זוהרת והיא תתפוצץ: כל היצורים מסביב קופאים לכמה שניות.", h5t: "קרח חלק", h5d: "על הקרח הלבן מחליקים מהר ואי אפשר לפנות עד שיוצאים ממנו. תכנן את הפנייה מראש.", h6t: "התפרצויות", h6d: "עיגול אדום מתמלא = לבה עומדת להתפרץ שם. צא משם עם הראש וגם עם הזנב. על היבשה אתה מוגן.", h7t: "זרמים", h7d: "הזרמים דוחפים את היצורים הצידה. עם הזרם אתה מהיר, נגדו אתה איטי.", h8t: "ברקים", h8d: "פס צהוב מהבהב = ברק עומד להכות לאורכו. בים הוא משתק אותך, אבל גם את היצורים.", h9t: "נשמות רודפות", h9d: "כשהזנב שלך ארוך, נשמה בוערת רצה עליו לכיוון הראש. סגור את השטח לפני שהיא מגיעה.", b1t: "נחש הקוברה", b1d: "יורק שלושה כדורי ארס במניפה. עמוד בין הכדורים או חזור ליבשה.", b2t: "האנקונדה", b2d: "רועדת לרגע — ואז מסתערת בכל הכוח על הזנב שלך. אל תשאיר זנב ארוך.", b3t: "נחש הרוחות", b3d: "נעלם ומופיע במקום אחר. ברגע שהוא מתכווץ — הוא עומד לקפוץ.", b4t: "נחש היער", b4d: "מצמיח צמחים טורפים לידך. הם נעלמים אחרי כמה שניות.", b5t: "נחש הקרח", b5d: "יורק שמונה כדורי ארס לכל הכיוונים בבת אחת. הם איטיים — עבור ביניהם.", b6t: "נחש הלבה", b6d: "מפוצץ לבה מתחת לרגליים שלך. ראית עיגול אדום? זוז מיד.", b7t: "נחש הים", b7d: "מזמין דגים קטנים שרודפים איתו. הם נעלמים אחרי כמה שניות.", b8t: "נחש הסערה", b8d: "מכוון שני ברקים בדיוק למקום שלך. צא מהצלב הצהוב.", b9t: "שליט השאול", b9d: "יודע את ההתקפות של האחרים: ארס, לבה, טבעת וברקים. בהצלחה!",
   on_keep: "אחרי ששלחת את ההזמנה חזור לכאן. החבר מתחבר כשהמשחק פתוח אצלך על המסך.", on_search: "מחפשים את החדר… בדוק שהקוד נכון, ובקש מהחבר שהמשחק יהיה פתוח אצלו על המסך. נתחבר לבד.", on_slow: "החדר נמצא, אבל הרשת לא נותנת לטלפונים להתחבר ישירות. נסו ששניכם תהיו על Wi-Fi.", on_net: "אין כרגע קשר לשרת החיבור. ממשיכים לנסות…", on_relay: "מחוברים דרך שרת ביניים, כי הרשת לא מאפשרת חיבור ישיר", v_relay: "בחיבור הזה הקול עובד כמו ווקי-טוקי: לחץ, דבר ושחרר, והחבר ישמע מיד אחרי", v_rec: "מקליט… שחררו כדי לשלוח", v_rec2: "מקליט… הקישו שוב על 🎙 כדי לשלוח", v_sending: "שולח את הקול…", v_heard: "{n} שומע אותך", v_low: "הקול הגיע, אבל כמעט לא שומעים. דברו קרוב יותר לטלפון", v_wait: "הקול הגיע. {n} צריך להקיש על המסך כדי לשמוע", v_fail: "הקול לא הגיע. נסו שוב", v_how: "לחיצה ארוכה: דברו ושחררו. הקשה קצרה: מתחילים להקליט, והקשה נוספת שולחת.", on_ver2: "לשניכם צריכה להיות אותה גרסה של המשחק. סגרו ופתחו אותו מחדש כדי לעדכן", play_now: "שחק", map: "מפת העולמות", next_lv: "השלב הבא", tab_up: "שדרוגים", retry_s: "שוב", upd_note: "גרסה 1.0 · לוח תלת־ממדי",
@@ -1857,6 +1886,7 @@ he: {
   daily_res: 'אתגר יומי', new_skin: 'נחש חדש נפתח: {s}!', time_left: 'זמן', lives: 'חיים'
 },
 en: {
+  fire_j: "Fire Journey", first_j: "First Journey", fi_small: "Level 90 complete", fi_title: "That was just the warm-up", fi_text: "Well done! The Fire Journey is now open: the same 90 levels, this time without mercy.", fi_1: "More and faster creatures, and two rules at once in every level", fi_2: "You start with only two lives, and bosses mix two attacks", fi_3: "Every level you clear gets burning gold stars on the map", fi_4: "Two burning snakes are waiting, and there is no other way to get them", fi_keep: "Your stars, coins and pictures stay yours.", fi_go: "Light it up!", fi_later: "Maybe later", fi_btn: "What now?", fe_btn: "To the finale", fe_title: "Fire King!", fe_text: "You cleared all 90 levels twice, the second time through fire. Few get this far. The Fire King snake is yours.", fe_wear: "Wear the Fire King", fc_two: "Both rules work together!", fc_boss: "This time the boss mixes two attacks, and the world's rule works here too.", skin_fire: "{n} Fire Journey levels", sk_ember: "Ember", sk_king: "Fire King", r_fire: "The Fire Journey opens after level 90: two rules in every level, harder bosses and burning gold stars. Switch journeys at the top of the map.", a_fire10: "Spark", a_fire10_d: "Clear 10 levels in the Fire Journey", a_fire45: "Blaze", a_fire45_d: "Clear 45 levels in the Fire Journey", a_fire90: "Fire King", a_fire90_d: "Clear all 90 levels in the Fire Journey",
   play_end: "Survival", end_sub: "What wave can you reach?", end_rec: "Best: wave {n}", end_desc: "Wave after wave, no end. Capture 60% of the sea to reach the next wave, in another world and with more creatures. Take too long and even more arrive. Every fifth wave is a boss, and beating it gives you a life.", end_best: "Your best (wave)", end_title: "You reached wave {n}", wave: "Wave {n}", wave_boss: "Wave {n}: boss!", t_grow: "⚠️ Another creature arrived!", play_duo: "Two players", duo_sub: "On one phone", duo_desc: "Put the phone between you. Player 1 swipes on the bottom half, player 2 on the top half. Three minutes, five lives each, and whoever captures more wins.", duo_top: "top", duo_bot: "bottom", duo_h1: "Player 1: swipe on this half", duo_h2: "Player 2: swipe on this half", duo_hs: "Tap = stop on land", duo_win: "Player {n} wins!", duo_change: "Change snake or weapon", pl: "Player {n}", foe_arm: "🚀 Rival's weapon: {w}", duel_arm: "From Medium up, the rival brings a weapon, a different one each fight.", co1: "Swipe right or left to crawl along the land", co2: "Now swipe into the sea. Your tail follows you", co3: "Go back to land, and all you closed off is yours", co4: "The creature woke up! Close more area without it touching you or your tail", co5: "Grab the venom bottle floating in the sea", co6: "Press the glowing button to shoot", co7: "Great! Capture a little more to reveal the picture", co_die: "It happens! On land the creature can't touch you", co_end: "You're ready!", co_endb: "Each level hides a different picture, and each world has a new rule.", co_go: "Let's practise", a_wave5: "Survivor", a_wave5_d: "Clear 5 waves in Survival", a_wave10: "Unstoppable", a_wave10_d: "Clear 10 waves in Survival", r12: "Survival: endless waves with a boss every fifth one. Two players: each swipes on their own half.",
   wc_rule: "World rule", wc_boss: "World boss", wc_go: "Let's go!", wc_all: "A special rule in every world", wc_bossall: "Every boss has its own attack — always with a short warning.", hz_storm: "🌪️ Sandstorm coming!", hz_dark: "🌑 Darkness falls…", hz_soul: "🔥 A soul is burning along your tail — get to land!", hz_spore: "🍄 The spores stunned the creatures!", hz_uproot: "🌿 Plant uprooted! +300", h1t: "Sandstorm", h1d: "Now and then a storm crosses the board from top to bottom. Everyone inside it, you and the creatures, moves slowly and can hardly see.", h2t: "Carnivorous plants", h2d: "Plants in the sea open and close. Open = they bite, your tail too. Closed = safe to pass. Capture their area for 300 points.", h3t: "Darkness", h3d: "It goes dark for a few seconds and you only see around your head. Look for the red eyes: that is where the creatures hide.", h4t: "Spore mushrooms", h4d: "Run your head over a glowing mushroom and it bursts: all creatures nearby freeze for a few seconds.", h5t: "Slippery ice", h5d: "On white ice you slide fast and can't turn until you leave it. Plan your turn ahead.", h6t: "Eruptions", h6d: "A red circle filling up = lava is about to burst there. Get your head and tail out. On land you are safe.", h7t: "Currents", h7d: "Currents push the creatures sideways. With the current you are fast, against it you are slow.", h8t: "Lightning", h8d: "A flashing yellow strip = lightning will strike along it. At sea it paralyses you, but the creatures too.", h9t: "Chasing souls", h9d: "When your tail is long, a burning soul runs along it toward your head. Close the area before it gets there.", b1t: "The Cobra", b1d: "Spits three venom balls in a fan. Stand between them or go back to land.", b2t: "The Anaconda", b2d: "Shakes for a moment, then charges your tail at full force. Don't leave a long tail.", b3t: "The Ghost Snake", b3d: "Vanishes and appears somewhere else. When it shrinks, it is about to jump.", b4t: "The Forest Snake", b4d: "Grows carnivorous plants near you. They fade after a few seconds.", b5t: "The Ice Snake", b5d: "Spits eight venom balls in every direction at once. They are slow, so slip between them.", b6t: "The Lava Snake", b6d: "Makes lava burst right under you. See a red circle? Move at once.", b7t: "The Sea Snake", b7d: "Calls small fish to help it. They vanish after a few seconds.", b8t: "The Storm Snake", b8d: "Aims two lightning bolts exactly at you. Get out of the yellow cross.", b9t: "Ruler of the Underworld", b9d: "Knows the others' attacks: venom, lava, ring and lightning. Good luck!",
   on_keep: "After sending the invite, come back here. Your friend connects while the game is on your screen.", on_search: "Looking for the room… Check the code, and ask your friend to have the game open on the screen. We’ll connect by ourselves.", on_slow: "The room was found, but the network blocks a direct connection. Try with both phones on Wi-Fi.", on_net: "Can’t reach the connection server right now. Still trying…", on_relay: "Connected through a relay server, because the network does not allow a direct link", v_relay: "On this connection voice works like a walkie-talkie: hold, talk, let go, and your friend hears it right after", v_rec: "Recording… let go to send", v_rec2: "Recording… tap 🎙 again to send", v_sending: "Sending your voice…", v_heard: "{n} hears you", v_low: "It arrived but is almost silent. Speak closer to the phone", v_wait: "It arrived. {n} has to tap the screen to hear it", v_fail: "Your voice did not get through. Try again", v_how: "Hold, talk and let go. Or tap to start recording and tap again to send.", on_ver2: "You both need the same version of the game. Close it and open it again to update", play_now: "Play", map: "World map", next_lv: "Next level", tab_up: "Upgrades", retry_s: "Again", upd_note: "Version 1.0 · 3D board",
@@ -1909,6 +1939,7 @@ en: {
   daily_res: 'Daily challenge', new_skin: 'New snake unlocked: {s}!', time_left: 'Time', lives: 'Lives'
 },
 ru: {
+  fire_j: "Путь огня", first_j: "Первый путь", fi_small: "Уровень 90 пройден", fi_title: "Это была только разминка", fi_text: "Отлично! Открыт Путь огня: те же 90 уровней, но теперь без пощады.", fi_1: "Существ больше, они быстрее, и на каждом уровне два правила сразу", fi_2: "Всего две жизни на старте, а боссы сочетают две атаки", fi_3: "За каждый пройденный уровень на карте загорятся золотые звёзды", fi_4: "Тебя ждут две огненные змеи, другим путём их не получить", fi_keep: "Звёзды, монеты и картины остаются у тебя.", fi_go: "Зажигаем!", fi_later: "Может, позже", fi_btn: "Что дальше?", fe_btn: "К финалу", fe_title: "Король огня!", fe_text: "Ты прошёл все 90 уровней дважды, второй раз сквозь огонь. Немногие доходят сюда. Змея Короля огня твоя.", fe_wear: "Надеть Короля огня", fc_two: "Оба правила действуют вместе!", fc_boss: "Теперь босс сочетает две атаки, и правило мира действует и здесь.", skin_fire: "{n} уровней Пути огня", sk_ember: "Уголёк", sk_king: "Король огня", r_fire: "Путь огня открывается после 90 уровня: два правила на уровне, боссы сильнее и горящие золотые звёзды. Переключение вверху карты.", a_fire10: "Искра", a_fire10_d: "Пройди 10 уровней Пути огня", a_fire45: "Пламя", a_fire45_d: "Пройди 45 уровней Пути огня", a_fire90: "Король огня", a_fire90_d: "Пройди все 90 уровней Пути огня",
   play_end: "Выживание", end_sub: "До какой волны дойдёшь?", end_rec: "Рекорд: волна {n}", end_desc: "Волна за волной без конца. Захвати 60% моря и перейди к следующей волне: другой мир и больше существ. Если медлить, придут ещё. Каждая пятая волна — босс, победа над ним даёт жизнь.", end_best: "Твой рекорд (волна)", end_title: "Ты дошёл до волны {n}", wave: "Волна {n}", wave_boss: "Волна {n}: босс!", t_grow: "⚠️ Пришло ещё одно существо!", play_duo: "Вдвоём", duo_sub: "На одном телефоне", duo_desc: "Положите телефон между вами. Игрок 1 водит по нижней половине, игрок 2 — по верхней. Три минуты, по пять жизней, побеждает тот, кто захватит больше.", duo_top: "сверху", duo_bot: "снизу", duo_h1: "Игрок 1: води по этой половине", duo_h2: "Игрок 2: води по этой половине", duo_hs: "Касание — стоп на суше", duo_win: "Игрок {n} победил!", duo_change: "Сменить змею или оружие", pl: "Игрок {n}", foe_arm: "🚀 Оружие соперника: {w}", duel_arm: "Со среднего уровня соперник приходит с оружием, каждый раз новым.", co1: "Проведи вправо или влево, чтобы ползти по суше", co2: "Теперь проведи в море. Хвост тянется за тобой", co3: "Вернись на сушу — всё, что ты замкнул, станет твоим", co4: "Существо проснулось! Замкни ещё участок, чтобы оно не коснулось тебя и хвоста", co5: "Возьми бутылку яда, которая плавает в море", co6: "Нажми светящуюся кнопку, чтобы выстрелить", co7: "Отлично! Захвати ещё немного и открой картину", co_die: "Бывает! На суше существо тебя не тронет", co_end: "Ты готов!", co_endb: "На каждом уровне своя картина, а в каждом мире новое правило.", co_go: "Потренируемся", a_wave5: "Выживший", a_wave5_d: "Пройди 5 волн в Выживании", a_wave10: "Неудержимый", a_wave10_d: "Пройди 10 волн в Выживании", r12: "Выживание: бесконечные волны, каждая пятая — босс. Вдвоём: каждый водит по своей половине.",
   wc_rule: "Правило мира", wc_boss: "Босс мира", wc_go: "Вперёд!", wc_all: "Особое правило в каждом мире", wc_bossall: "У каждого босса своя атака — и всегда есть короткое предупреждение.", hz_storm: "🌪️ Идёт песчаная буря!", hz_dark: "🌑 Опускается тьма…", hz_soul: "🔥 Душа горит на хвосте — скорее на сушу!", hz_spore: "🍄 Споры оглушили существ!", hz_uproot: "🌿 Растение вырвано! +300", h1t: "Песчаная буря", h1d: "Иногда буря проходит по полю сверху вниз. Все внутри неё, и ты, и существа, движутся медленно и почти ничего не видно.", h2t: "Хищные растения", h2d: "Растения в море открываются и закрываются. Открыто — кусают, и хвост тоже. Закрыто — можно пройти. Захвати их участок и получи 300 очков.", h3t: "Тьма", h3d: "На несколько секунд темнеет, видно только вокруг головы. Ищи красные глаза: там прячутся существа.", h4t: "Грибы со спорами", h4d: "Проведи голову по светящемуся грибу, и он лопнет: все существа рядом замрут на несколько секунд.", h5t: "Скользкий лёд", h5d: "По белому льду скользишь быстро и не можешь повернуть, пока не съедешь. Планируй поворот заранее.", h6t: "Извержения", h6d: "Красный круг заполняется — там сейчас вырвется лава. Убери голову и хвост. На суше ты в безопасности.", h7t: "Течения", h7d: "Течения сносят существ в сторону. По течению ты быстрый, против — медленный.", h8t: "Молнии", h8d: "Мигающая жёлтая полоса — вдоль неё ударит молния. В море она парализует тебя, но и существ тоже.", h9t: "Души-преследователи", h9d: "Когда хвост длинный, по нему к голове бежит горящая душа. Замкни участок раньше.", b1t: "Кобра", b1d: "Плюёт тремя шарами яда веером. Встань между ними или вернись на сушу.", b2t: "Анаконда", b2d: "Дрожит мгновение, а потом изо всех сил бросается на твой хвост. Не оставляй длинный хвост.", b3t: "Призрачный змей", b3d: "Исчезает и появляется в другом месте. Если он сжимается — сейчас прыгнет.", b4t: "Лесной змей", b4d: "Выращивает рядом с тобой хищные растения. Через несколько секунд они исчезают.", b5t: "Ледяной змей", b5d: "Плюёт восемью шарами яда сразу во все стороны. Они медленные — проскользни между ними.", b6t: "Лавовый змей", b6d: "Взрывает лаву прямо под тобой. Видишь красный круг? Сразу уходи.", b7t: "Морской змей", b7d: "Зовёт на помощь маленьких рыб. Через несколько секунд они исчезают.", b8t: "Грозовой змей", b8d: "Направляет две молнии точно в тебя. Уходи с жёлтого креста.", b9t: "Владыка преисподней", b9d: "Знает чужие атаки: яд, лаву, кольцо и молнии. Удачи!",
   on_keep: "Отправив приглашение, вернись сюда. Друг подключится, пока игра открыта на твоём экране.", on_search: "Ищем комнату… Проверь код и попроси друга открыть игру на экране. Подключимся сами.", on_slow: "Комната найдена, но сеть не даёт соединиться напрямую. Попробуйте оба через Wi-Fi.", on_net: "Нет связи с сервером. Пробуем ещё…", on_relay: "Соединение через промежуточный сервер: сеть не даёт прямую связь", v_relay: "Здесь голос как рация: удерживай, говори, отпусти, и друг сразу услышит", v_rec: "Запись… отпусти, чтобы отправить", v_rec2: "Запись… нажми 🎙 ещё раз, чтобы отправить", v_sending: "Отправка голоса…", v_heard: "{n} тебя слышит", v_low: "Дошло, но почти не слышно. Говори ближе к телефону", v_wait: "Дошло. {n}: нужно коснуться экрана, чтобы услышать", v_fail: "Голос не дошёл. Попробуй ещё раз", v_how: "Удерживай, говори и отпусти. Или нажми для записи и ещё раз для отправки.", on_ver2: "Нужна одинаковая версия игры. Закройте и откройте её снова, чтобы обновить", play_now: "Играть", map: "Карта миров", next_lv: "Следующий уровень", tab_up: "Улучшения", retry_s: "Ещё раз", upd_note: "Версия 1.0 · 3D-поле",
@@ -1961,6 +1992,7 @@ ru: {
   daily_res: 'Задание дня', new_skin: 'Новая змея: {s}!', time_left: 'Время', lives: 'Жизни'
 },
 es: {
+  fire_j: "Viaje de fuego", first_j: "Primer viaje", fi_small: "Nivel 90 completado", fi_title: "Eso fue solo el calentamiento", fi_text: "¡Bien hecho! Se abre el Viaje de fuego: los mismos 90 niveles, esta vez sin piedad.", fi_1: "Más criaturas y más rápidas, y dos reglas a la vez en cada nivel", fi_2: "Empiezas con solo dos vidas, y los jefes combinan dos ataques", fi_3: "Cada nivel superado recibe estrellas de oro en llamas en el mapa", fi_4: "Te esperan dos serpientes ardientes que no se consiguen de otra forma", fi_keep: "Tus estrellas, monedas e imágenes se quedan contigo.", fi_go: "¡A encenderlo!", fi_later: "Quizá luego", fi_btn: "¿Y ahora?", fe_btn: "Al gran final", fe_title: "¡Rey del fuego!", fe_text: "Superaste los 90 niveles dos veces, la segunda a través del fuego. Pocos llegan aquí. La serpiente del Rey del fuego es tuya.", fe_wear: "Ponerse el Rey del fuego", fc_two: "¡Las dos reglas actúan juntas!", fc_boss: "Esta vez el jefe combina dos ataques, y la regla del mundo también actúa aquí.", skin_fire: "{n} niveles del Viaje de fuego", sk_ember: "Brasa", sk_king: "Rey del fuego", r_fire: "El Viaje de fuego se abre tras el nivel 90: dos reglas por nivel, jefes más duros y estrellas de oro en llamas. Cambia de viaje arriba en el mapa.", a_fire10: "Chispa", a_fire10_d: "Supera 10 niveles del Viaje de fuego", a_fire45: "Llamarada", a_fire45_d: "Supera 45 niveles del Viaje de fuego", a_fire90: "Rey del fuego", a_fire90_d: "Supera los 90 niveles del Viaje de fuego",
   play_end: "Supervivencia", end_sub: "¿A qué oleada llegarás?", end_rec: "Récord: oleada {n}", end_desc: "Oleada tras oleada, sin fin. Conquista el 60% del mar para pasar a la siguiente, en otro mundo y con más criaturas. Si tardas, llegan más. Cada quinta oleada hay un jefe, y vencerlo te da una vida.", end_best: "Tu récord (oleada)", end_title: "Llegaste a la oleada {n}", wave: "Oleada {n}", wave_boss: "Oleada {n}: ¡jefe!", t_grow: "⚠️ ¡Llegó otra criatura!", play_duo: "Dos jugadores", duo_sub: "En un teléfono", duo_desc: "Poned el teléfono entre los dos. El jugador 1 desliza en la mitad de abajo y el 2 en la de arriba. Tres minutos, cinco vidas cada uno, y gana quien conquiste más.", duo_top: "arriba", duo_bot: "abajo", duo_h1: "Jugador 1: desliza en esta mitad", duo_h2: "Jugador 2: desliza en esta mitad", duo_hs: "Toca = parar en tierra", duo_win: "¡Gana el jugador {n}!", duo_change: "Cambiar serpiente o arma", pl: "Jugador {n}", foe_arm: "🚀 Arma del rival: {w}", duel_arm: "Desde el nivel medio, el rival trae un arma, distinta en cada combate.", co1: "Desliza a la derecha o izquierda para reptar por tierra", co2: "Ahora desliza hacia el mar. La cola te sigue", co3: "Vuelve a tierra y todo lo que cerraste será tuyo", co4: "¡La criatura despertó! Cierra más zona sin que te toque a ti ni a tu cola", co5: "Coge la botella de veneno que flota en el mar", co6: "Pulsa el botón brillante para disparar", co7: "¡Genial! Conquista un poco más para descubrir la imagen", co_die: "¡Pasa! En tierra la criatura no puede tocarte", co_end: "¡Estás listo!", co_endb: "Cada nivel esconde otra imagen y cada mundo tiene una regla nueva.", co_go: "A practicar", a_wave5: "Superviviente", a_wave5_d: "Supera 5 oleadas en Supervivencia", a_wave10: "Imparable", a_wave10_d: "Supera 10 oleadas en Supervivencia", r12: "Supervivencia: oleadas sin fin con un jefe cada cinco. Dos jugadores: cada uno desliza en su mitad.",
   wc_rule: "Regla del mundo", wc_boss: "Jefe del mundo", wc_go: "¡Vamos!", wc_all: "Una regla especial en cada mundo", wc_bossall: "Cada jefe tiene su propio ataque, siempre con un breve aviso.", hz_storm: "🌪️ ¡Se acerca una tormenta de arena!", hz_dark: "🌑 Cae la oscuridad…", hz_soul: "🔥 Un alma arde por tu cola: ¡vuelve a tierra!", hz_spore: "🍄 ¡Las esporas aturdieron a las criaturas!", hz_uproot: "🌿 ¡Planta arrancada! +300", h1t: "Tormenta de arena", h1d: "De vez en cuando una tormenta cruza el tablero de arriba abajo. Dentro, tú y las criaturas vais lentos y casi no se ve nada.", h2t: "Plantas carnívoras", h2d: "Las plantas del mar se abren y se cierran. Abierta = muerde, también la cola. Cerrada = puedes pasar. Conquista su zona y gana 300 puntos.", h3t: "Oscuridad", h3d: "Oscurece unos segundos y solo ves alrededor de tu cabeza. Busca los ojos rojos: ahí se esconden las criaturas.", h4t: "Setas de esporas", h4d: "Pasa la cabeza por una seta brillante y estallará: las criaturas cercanas se paralizan unos segundos.", h5t: "Hielo resbaladizo", h5d: "Sobre el hielo blanco resbalas rápido y no puedes girar hasta salir. Planea el giro antes.", h6t: "Erupciones", h6d: "Un círculo rojo que se llena = va a brotar lava ahí. Saca la cabeza y la cola. En tierra estás a salvo.", h7t: "Corrientes", h7d: "Las corrientes empujan a las criaturas de lado. A favor vas rápido, en contra vas lento.", h8t: "Rayos", h8d: "Una franja amarilla que parpadea = caerá un rayo a lo largo. En el mar te paraliza, pero también a las criaturas.", h9t: "Almas perseguidoras", h9d: "Con la cola larga, un alma ardiente corre por ella hacia tu cabeza. Cierra la zona antes de que llegue.", b1t: "La cobra", b1d: "Escupe tres bolas de veneno en abanico. Ponte entre ellas o vuelve a tierra.", b2t: "La anaconda", b2d: "Tiembla un momento y luego embiste tu cola con toda su fuerza. No dejes una cola larga.", b3t: "La serpiente fantasma", b3d: "Desaparece y aparece en otro lugar. Cuando se encoge, está a punto de saltar.", b4t: "La serpiente del bosque", b4d: "Hace crecer plantas carnívoras cerca de ti. Desaparecen en unos segundos.", b5t: "La serpiente de hielo", b5d: "Escupe ocho bolas de veneno en todas direcciones. Son lentas: pasa entre ellas.", b6t: "La serpiente de lava", b6d: "Hace estallar lava justo debajo de ti. ¿Ves un círculo rojo? Muévete ya.", b7t: "La serpiente marina", b7d: "Llama a pececillos para ayudarla. Desaparecen en unos segundos.", b8t: "La serpiente de la tormenta", b8d: "Apunta dos rayos justo hacia ti. Sal de la cruz amarilla.", b9t: "Señor del inframundo", b9d: "Conoce los ataques de los demás: veneno, lava, anillo y rayos. ¡Suerte!",
   on_keep: "Tras enviar la invitación, vuelve aquí. Tu amigo se conecta con el juego abierto en tu pantalla.", on_search: "Buscando la sala… Revisa el código y pide a tu amigo que tenga el juego abierto en pantalla. Nos conectaremos solos.", on_slow: "La sala existe, pero la red impide la conexión directa. Probad los dos con Wi-Fi.", on_net: "No hay conexión con el servidor. Seguimos intentando…", on_relay: "Conectados por un servidor intermedio: la red no permite la conexión directa", v_relay: "En esta conexión la voz va como un walkie-talkie: mantén, habla y suelta, y tu amigo lo oye enseguida", v_rec: "Grabando… suelta para enviar", v_rec2: "Grabando… toca 🎙 otra vez para enviar", v_sending: "Enviando tu voz…", v_heard: "{n} te oye", v_low: "Llegó, pero casi no se oye. Habla más cerca del móvil", v_wait: "Llegó. {n} debe tocar la pantalla para oírlo", v_fail: "Tu voz no llegó. Inténtalo de nuevo", v_how: "Mantén, habla y suelta. O toca para grabar y toca otra vez para enviar.", on_ver2: "Los dos necesitáis la misma versión. Cerrad el juego y abridlo de nuevo para actualizar", play_now: "Jugar", map: "Mapa de mundos", next_lv: "Siguiente nivel", tab_up: "Mejoras", retry_s: "Otra vez", upd_note: "Versión 1.0 · tablero 3D",
@@ -2013,6 +2045,7 @@ es: {
   daily_res: 'Reto diario', new_skin: 'Nueva serpiente: {s}!', time_left: 'Tiempo', lives: 'Vidas'
 },
 ar: {
+  fire_j: "رحلة النار", first_j: "الرحلة الأولى", fi_small: "أكملت المرحلة 90", fi_title: "كان ذلك مجرد إحماء", fi_text: "أحسنت! فُتحت رحلة النار: المراحل الـ90 نفسها، وهذه المرة بلا رحمة.", fi_1: "كائنات أكثر وأسرع، وقانونان معًا في كل مرحلة", fi_2: "تبدأ بحياتين فقط، والزعماء يجمعون بين هجومين", fi_3: "كل مرحلة تجتازها تنال نجومًا ذهبية مشتعلة على الخريطة", fi_4: "أفعيان مشتعلتان بانتظارك، ولا يمكن الحصول عليهما بطريقة أخرى", fi_keep: "نجومك وعملاتك وصورك تبقى لك.", fi_go: "لنشعلها!", fi_later: "ربما لاحقًا", fi_btn: "ماذا الآن؟", fe_btn: "إلى الختام", fe_title: "ملك النار!", fe_text: "اجتزت المراحل الـ90 مرتين، والثانية عبر النار. قليلون يصلون إلى هنا. أفعى ملك النار لك.", fe_wear: "ارتدِ ملك النار", fc_two: "القانونان يعملان معًا!", fc_boss: "هذه المرة يجمع الزعيم بين هجومين، وقانون العالم يعمل هنا أيضًا.", skin_fire: "{n} مراحل في رحلة النار", sk_ember: "جمرة", sk_king: "ملك النار", r_fire: "تُفتح رحلة النار بعد المرحلة 90: قانونان في كل مرحلة وزعماء أصعب ونجوم ذهبية مشتعلة. بدّل بين الرحلتين أعلى الخريطة.", a_fire10: "شرارة", a_fire10_d: "اجتز 10 مراحل في رحلة النار", a_fire45: "لهب", a_fire45_d: "اجتز 45 مرحلة في رحلة النار", a_fire90: "ملك النار", a_fire90_d: "اجتز المراحل الـ90 كلها في رحلة النار",
   play_end: "البقاء", end_sub: "إلى أي موجة ستصل؟", end_rec: "الرقم القياسي: موجة {n}", end_desc: "موجة بعد موجة بلا نهاية. احتل 60% من البحر لتنتقل إلى الموجة التالية، في عالم آخر ومع كائنات أكثر. إن تأخرت سيصل المزيد. كل موجة خامسة فيها زعيم، والفوز عليه يمنحك حياة.", end_best: "رقمك القياسي (موجة)", end_title: "وصلت إلى الموجة {n}", wave: "الموجة {n}", wave_boss: "الموجة {n}: زعيم!", t_grow: "⚠️ وصل كائن آخر!", play_duo: "لاعبان", duo_sub: "على هاتف واحد", duo_desc: "ضعا الهاتف بينكما. اللاعب 1 يسحب في النصف السفلي واللاعب 2 في النصف العلوي. ثلاث دقائق، خمس حيوات لكل لاعب، ومن يحتل أكثر يفوز.", duo_top: "أعلى", duo_bot: "أسفل", duo_h1: "اللاعب 1: اسحب في هذا النصف", duo_h2: "اللاعب 2: اسحب في هذا النصف", duo_hs: "النقر = توقف على اليابسة", duo_win: "فاز اللاعب {n}!", duo_change: "تغيير الأفعى أو السلاح", pl: "اللاعب {n}", foe_arm: "🚀 سلاح الخصم: {w}", duel_arm: "من المستوى المتوسط فما فوق يأتي الخصم بسلاح مختلف في كل معركة.", co1: "اسحب يمينًا أو يسارًا لتزحف على اليابسة", co2: "الآن اسحب نحو البحر. ذيلك يتبعك", co3: "عد إلى اليابسة، وكل ما أغلقته يصبح لك", co4: "استيقظ الكائن! أغلق منطقة أخرى دون أن يلمسك أو يلمس ذيلك", co5: "التقط زجاجة السم العائمة في البحر", co6: "اضغط الزر المتوهج لتطلق", co7: "رائع! احتل قليلًا بعد لتكشف الصورة", co_die: "يحدث ذلك! على اليابسة لا يستطيع الكائن لمسك", co_end: "أنت جاهز!", co_endb: "في كل مرحلة صورة مختلفة، وفي كل عالم قانون جديد.", co_go: "هيا نتدرب", a_wave5: "ناجٍ", a_wave5_d: "اجتز 5 موجات في البقاء", a_wave10: "لا يمكن إيقافه", a_wave10_d: "اجتز 10 موجات في البقاء", r12: "البقاء: موجات بلا نهاية وزعيم كل خمس موجات. لاعبان: كل لاعب يسحب في نصفه.",
   wc_rule: "قانون العالم", wc_boss: "زعيم العالم", wc_go: "هيا!", wc_all: "قانون خاص في كل عالم", wc_bossall: "لكل زعيم هجومه الخاص، ودائمًا مع تحذير قصير قبله.", hz_storm: "🌪️ عاصفة رملية قادمة!", hz_dark: "🌑 الظلام يهبط…", hz_soul: "🔥 روح تحترق على ذيلك — عد إلى اليابسة!", hz_spore: "🍄 الأبواغ شلّت الكائنات!", hz_uproot: "🌿 اقتلعت نبتة! ‎+300", h1t: "عاصفة رملية", h1d: "من حين لآخر تعبر عاصفة اللوح من الأعلى إلى الأسفل. كل من بداخلها، أنت والكائنات، يتحرك ببطء ولا يكاد يرى شيئًا.", h2t: "نباتات آكلة", h2d: "نباتات في البحر تنفتح وتنغلق. مفتوحة = تعض، حتى ذيلك. مغلقة = يمكنك المرور. احتل منطقتها لتربح 300 نقطة.", h3t: "ظلام", h3d: "يحل الظلام لثوانٍ ولا ترى إلا حول رأسك. ابحث عن العيون الحمراء: هناك تختبئ الكائنات.", h4t: "فطر الأبواغ", h4d: "مرّ برأسك على فطر متوهج فينفجر: كل الكائنات القريبة تتجمد لثوانٍ.", h5t: "جليد زلق", h5d: "على الجليد الأبيض تنزلق بسرعة ولا يمكنك الانعطاف حتى تخرج منه. خطط لانعطافك مسبقًا.", h6t: "ثورات بركانية", h6d: "دائرة حمراء تمتلئ = ستنفجر الحمم هناك. أخرج رأسك وذيلك. على اليابسة أنت بأمان.", h7t: "تيارات", h7d: "التيارات تدفع الكائنات جانبًا. مع التيار أنت سريع، وضده بطيء.", h8t: "صواعق", h8d: "شريط أصفر وامض = ستضرب صاعقة على طوله. في البحر تشلّك، لكنها تشلّ الكائنات أيضًا.", h9t: "أرواح مطاردة", h9d: "عندما يطول ذيلك تركض عليه روح مشتعلة نحو رأسك. أغلق المنطقة قبل أن تصل.", b1t: "الكوبرا", b1d: "تبصق ثلاث كرات سم على شكل مروحة. قف بينها أو عد إلى اليابسة.", b2t: "الأناكوندا", b2d: "ترتجف لحظة ثم تنقض بكل قوتها على ذيلك. لا تترك ذيلًا طويلًا.", b3t: "أفعى الأشباح", b3d: "تختفي وتظهر في مكان آخر. عندما تنكمش فهي على وشك القفز.", b4t: "أفعى الغابة", b4d: "تُنبت نباتات آكلة بالقرب منك. تختفي بعد ثوانٍ.", b5t: "أفعى الجليد", b5d: "تبصق ثماني كرات سم في كل الاتجاهات دفعة واحدة. إنها بطيئة، مرّ بينها.", b6t: "أفعى الحمم", b6d: "تفجر الحمم تحتك مباشرة. رأيت دائرة حمراء؟ تحرك فورًا.", b7t: "أفعى البحر", b7d: "تستدعي أسماكًا صغيرة لمساعدتها. تختفي بعد ثوانٍ.", b8t: "أفعى العاصفة", b8d: "توجّه صاعقتين نحوك تمامًا. اخرج من الصليب الأصفر.", b9t: "سيد العالم السفلي", b9d: "يعرف هجمات الآخرين: السم والحمم والحلقة والصواعق. حظًا سعيدًا!",
   on_keep: "بعد إرسال الدعوة ارجع إلى هنا. يتصل صديقك عندما تكون اللعبة مفتوحة على شاشتك.", on_search: "نبحث عن الغرفة… تحقق من الرمز واطلب من صديقك فتح اللعبة على الشاشة. سنتصل تلقائيًا.", on_slow: "وُجدت الغرفة لكن الشبكة تمنع الاتصال المباشر. جرّبا كلاكما عبر Wi-Fi.", on_net: "لا اتصال بالخادم الآن. نواصل المحاولة…", on_relay: "متصلان عبر خادم وسيط لأن الشبكة لا تسمح باتصال مباشر", v_relay: "في هذا الاتصال يعمل الصوت كجهاز لاسلكي: اضغط وتحدث ثم اترك، فيسمعك صديقك بعدها", v_rec: "جارٍ التسجيل… ارفع إصبعك للإرسال", v_rec2: "جارٍ التسجيل… انقر 🎙 مرة أخرى للإرسال", v_sending: "جارٍ إرسال صوتك…", v_heard: "{n} يسمعك", v_low: "وصل الصوت لكنه شبه صامت. تحدث أقرب إلى الهاتف", v_wait: "وصل الصوت. على {n} لمس الشاشة لسماعه", v_fail: "لم يصل صوتك. حاول مرة أخرى", v_how: "اضغط مطولًا وتحدث ثم ارفع إصبعك. أو انقر للتسجيل ثم انقر للإرسال.", on_ver2: "يجب أن تكون لديكما النسخة نفسها. أغلقا اللعبة وافتحاها من جديد للتحديث", play_now: "العب", map: "خريطة العوالم", next_lv: "المستوى التالي", tab_up: "ترقيات", retry_s: "مرة أخرى", upd_note: "الإصدار 1.0 · لوحة ثلاثية الأبعاد",
@@ -2070,7 +2103,7 @@ ar: {
 <script>/* SnakeNest app shell + renderer */
 (function () {
 'use strict';
-var APP_VERSION = '1.2.0';
+var APP_VERSION = '1.3.0';
 var E = window.SNE;
 var $ = function (id) { return document.getElementById(id); };
 var KEY = 'sk_data';
@@ -2084,7 +2117,7 @@ var store = {
 };
 function defData() {
   return { v: 1, stars: {}, skin: 'green', set: { lang: 'he', theme: 'gold', sound: true, music: true, vib: true, ctrl: 'swipe', view: '3d', name: '' }, pics: {}, best: {}, coins: 0, up: {}, ach: {}, wpn: {}, wsel: '',
-    daily: { date: 0, done: false, best: 0, streak: 0, last: 0 }, duel: { 1: 0, 2: 0, 3: 0, 4: 0 }, duelSel: 2, stats: { games: 0, cuts: 0, caps: 0, bigCap: 0, maxCombo: 0, paras: 0, shots: 0, items: 0, bossW: {}, clean: 0, earned: 0 }, tut: false, endW: 0, duo: { s: ['green', 'coral'], w: ['missile', 'missile'] } };
+    daily: { date: 0, done: false, best: 0, streak: 0, last: 0 }, duel: { 1: 0, 2: 0, 3: 0, 4: 0 }, duelSel: 2, stats: { games: 0, cuts: 0, caps: 0, bigCap: 0, maxCombo: 0, paras: 0, shots: 0, items: 0, bossW: {}, clean: 0, earned: 0 }, tut: false, fire: {}, jr: 0, endW: 0, duo: { s: ['green', 'coral'], w: ['missile', 'missile'] } };
 }
 var D = defData();
 try { var raw = store.get(KEY); if (raw) { var p = JSON.parse(raw); if (p && p.v === 1) D = merge(defData(), p); } } catch (e) {}
@@ -2188,7 +2221,14 @@ var IC = {
 function ic(n, c) { return '<svg class="ic ' + (c || '') + '" viewBox="0 0 24 24" aria-hidden="true">' + (IC[n] || '') + '</svg>'; }
 document.querySelectorAll('svg[data-ic]').forEach(function (e) { e.innerHTML = IC[e.getAttribute('data-ic')] || ''; });
 var COIN = '<i class="coin" aria-hidden="true"></i>';
-function nextLv() { for (var i = 1; i <= 90; i++) if (!D.stars[i]) return i; return 90; }
+/* two journeys over the same map: the first one, and the fire journey that opens after level 90 */
+function fireOpen() { return D.stars[90] > 0; }
+function onFire() { return !!(D.jr && fireOpen()); }
+function jStars(f) { return f ? D.fire : D.stars; }
+function fireN() { var n = 0; for (var k in D.fire) if (D.fire[k] > 0) n++; return n; }
+function nextLv() { var m = jStars(onFire()); for (var i = 1; i <= 90; i++) if (!m[i]) return i; return 90; }
+function startLv(n, f) { G.start(f ? E.fireCfg(n) : E.levelCfg(n), { mode: 'level', n: n, fire: !!f }); }
+function fst(c) { return '<img class="fst ' + (c || '') + '" src="img/firestar.webp" alt="">'; }
 function thumb(n) { var c = (n - 1) % 10, r = Math.floor((n - 1) / 10); return 'background-image:url(img/thumbs.jpg);background-size:1000% 900%;background-position:' + (c / 9 * 100) + '% ' + (r / 8 * 100) + '%'; }
 
 /* ───── modals ───── */
@@ -2288,8 +2328,11 @@ function worldArt(w) {
 var SKINS = [
   { id: 'green', need: 0, edge: '#7dff9a' }, { id: 'coral', need: 6, edge: '#ff9a8a' }, { id: 'gold', need: 16, edge: '#ffe066' },
   { id: 'ice', need: 30, edge: '#bdf0ff' }, { id: 'lava', need: 48, edge: '#ff8a3d' }, { id: 'night', need: 72, edge: '#9aa8ff' },
-  { id: 'candy', need: 100, edge: '#ffb3e6' }, { id: 'tiger', need: 135, edge: '#ffb13d' }
+  { id: 'candy', need: 100, edge: '#ffb3e6' }, { id: 'tiger', need: 135, edge: '#ffb13d' },
+  { id: 'ember', need: 0, fire: 10, edge: '#ffb52a' }, { id: 'king', need: 0, fire: 90, edge: '#ffd24a' }
 ];
+function skinOpen(s) { return s.fire ? fireN() >= s.fire : totalStars() >= s.need; }
+function skinNeed(s) { return s.fire ? T('skin_fire', { n: s.fire }) : T('skin_need', { n: s.need }); }
 var RIVAL = { id: 'rival', rival: true, edge: '#ffe14d' };
 function skinImgs(sk) {
   if (!sk.im) { var id = sk.rival ? 'rival' : sk.id, f = function (p) { return loadImg('skins/sk-' + id + '-' + p + '.webp'); }; sk.im = { head: f('head'), body: f('body'), tail: f('tail'), dead: f('dead') }; }
@@ -2640,13 +2683,18 @@ function hazOver(x, V, S, t, dt, P, cs, me) {
   // lightning
   var B = V.bolts || (V.bolts = []);
   for (i = B.length - 1; i >= 0; i--) { var o = B[i]; o.life -= dt; if (o.life <= 0) { B.splice(i, 1); continue; } p = o.ax ? P(o.p, 0, 1) : P(0, o.p, 1); q = o.ax ? P(o.p, H, 1) : P(W, o.p, 1); var al = Math.min(1, o.life * 3); x.globalCompositeOperation = 'lighter'; x.strokeStyle = 'rgba(90,150,255,' + .4 * al + ')'; x.lineWidth = cs * 1.3; boltPath(x, p, q, cs * 2.2); x.strokeStyle = 'rgba(170,210,255,' + .7 * al + ')'; x.lineWidth = cs * .5; boltPath(x, p, q, cs * 2.4); x.strokeStyle = 'rgba(255,255,255,' + al + ')'; x.lineWidth = Math.max(1.5, cs * .2); boltPath(x, p, q, cs * 2.4); x.globalCompositeOperation = 'source-over'; if (o.life > .38) { x.fillStyle = 'rgba(220,235,255,.35)'; x.fillRect(0, 0, V.w, V.h); } }
-  // the soul that burns along your tail
-  if (z.soul) { var tr = S.snakes[0].trail; x.globalCompositeOperation = 'lighter'; for (j = 0; j < 9; j++) { var n = z.soul.p - j * .55; if (n < 0 || !tr.length) break; var i0 = Math.min(tr.length - 1, Math.floor(n)), i1 = Math.min(tr.length - 1, i0 + 1), fr = n - Math.floor(n), sx = (tr[i0] % W) * (1 - fr) + (tr[i1] % W) * fr + .5, sy = (tr[i0] / W | 0) * (1 - fr) + (tr[i1] / W | 0) * fr + .5; p = P(sx, sy, 1.1); r = cs * (j ? 1.7 - j * .14 : 2.3 + .3 * Math.sin(t * 30)); var g = x.createRadialGradient(p[0], p[1], 0, p[0], p[1], r); g.addColorStop(0, j ? 'rgba(255,90,40,.55)' : 'rgba(255,255,255,1)'); g.addColorStop(.3, j ? 'rgba(200,30,60,.35)' : 'rgba(255,170,60,.9)'); g.addColorStop(1, 'rgba(160,0,60,0)'); x.fillStyle = g; x.beginPath(); x.arc(p[0], p[1], r, 0, 6.283); x.fill(); } x.globalCompositeOperation = 'source-over'; }
   // sandstorm
   if (z.id === 1 && z.ph === 2) { var im = sandTex(); p = P(0, z.y - 1.5, 1.5); q = P(W, z.y + H0.stormH + 1.5, 1.5); var h = q[1] - p[1], ww = V.w * 1.25; for (k = 0; k < 2; k++) { var off = (t * (k ? 520 : 330)) % ww; x.globalAlpha = k ? .8 : 1; x.drawImage(im, -off, p[1], ww, h); x.drawImage(im, ww - off - 1, p[1], ww, h); } x.globalAlpha = 1; x.strokeStyle = 'rgba(255,240,205,.4)'; x.lineWidth = 1.5; x.beginPath(); for (j = 0; j < 26; j++) { var yy = p[1] + h * (.12 + .76 * ((j * .618) % 1)), xx = V.w * 1.3 - ((t * (700 + j * 23) + j * 97) % (V.w * 1.6)); x.moveTo(xx, yy); x.lineTo(xx + 26 + j, yy); } x.stroke(); }
   // darkness, with light around the snake's head and eyes in the dark
   var want = z.id === 3 ? (z.ph === 1 ? .4 + .12 * Math.sin(t * 16) : z.ph === 2 ? .95 : 0) : 0; V.dark = (V.dark || 0) + (want - (V.dark || 0)) * Math.min(1, dt * 5);
   if (V.dark > .02) { var hd = S.snakes[me > 0 ? me : 0]; p = P(hd.x + .5, hd.y + .5, 1); if (!V.lx) { V.lx = p[0]; V.ly = p[1]; } V.lx += (p[0] - V.lx) * Math.min(1, dt * 12); V.ly += (p[1] - V.ly) * Math.min(1, dt * 12); r = cs * 11; g = x.createRadialGradient(V.lx, V.ly, cs * 3.6, V.lx, V.ly, r); g.addColorStop(0, 'rgba(6,2,20,0)'); g.addColorStop(.6, 'rgba(6,2,20,' + V.dark * .75 + ')'); g.addColorStop(1, 'rgba(6,2,20,' + V.dark + ')'); x.fillStyle = g; x.fillRect(0, 0, V.w, V.h); if (z.ph === 2) for (i = 0; i < S.balls.length; i++) { b = S.balls[i]; if (b.gone > 0 || (t * .7 + i * .37) % 1 > .72) continue; p = P(b.x, b.y, 1.4); if (Math.hypot(p[0] - V.lx, p[1] - V.ly) < cs * 7) continue; x.fillStyle = 'rgba(255,70,110,.85)'; for (j = -1; j <= 1; j += 2) { x.beginPath(); x.ellipse(p[0] + j * cs * .5, p[1], cs * .26, cs * .16, j * .4, 0, 6.283); x.fill(); } } }
+  // the soul that burns along your tail
+  if (z.soul) { var tr = S.snakes[0].trail; x.globalCompositeOperation = 'lighter'; for (j = 0; j < 9; j++) { var n = z.soul.p - j * .55; if (n < 0 || !tr.length) break; var i0 = Math.min(tr.length - 1, Math.floor(n)), i1 = Math.min(tr.length - 1, i0 + 1), fr = n - Math.floor(n), sx = (tr[i0] % W) * (1 - fr) + (tr[i1] % W) * fr + .5, sy = (tr[i0] / W | 0) * (1 - fr) + (tr[i1] / W | 0) * fr + .5; p = P(sx, sy, 1.1); r = cs * (j ? 1.7 - j * .14 : 2.3 + .3 * Math.sin(t * 30)); var g = x.createRadialGradient(p[0], p[1], 0, p[0], p[1], r); g.addColorStop(0, j ? 'rgba(255,90,40,.55)' : 'rgba(255,255,255,1)'); g.addColorStop(.3, j ? 'rgba(200,30,60,.35)' : 'rgba(255,170,60,.9)'); g.addColorStop(1, 'rgba(160,0,60,0)'); x.fillStyle = g; x.beginPath(); x.arc(p[0], p[1], r, 0, 6.283); x.fill(); } x.globalCompositeOperation = 'source-over'; }
+}
+var _emb = null;
+function emberOver(x, V, t, cs) {
+  if (!_emb) { _emb = document.createElement('canvas'); _emb.width = _emb.height = 48; var c = _emb.getContext('2d'), g = c.createRadialGradient(24, 24, 0, 24, 24, 24); g.addColorStop(0, 'rgba(255,245,200,1)'); g.addColorStop(.14, 'rgba(255,190,80,.95)'); g.addColorStop(.35, 'rgba(255,90,10,.35)'); g.addColorStop(1, 'rgba(255,60,0,0)'); c.fillStyle = g; c.fillRect(0, 0, 48, 48); }
+  x.save(); x.globalCompositeOperation = 'lighter'; for (var i = 0; i < 20; i++) { var k = (t * (.09 + i % 5 * .018) + i * .137) % 1, px = ((i * .618 + Math.sin(t * .7 + i) * .03) % 1) * V.w, r = cs * (.6 + i % 4 * .25); x.globalAlpha = Math.max(0, Math.sin(k * 3.14)) * .8; x.drawImage(_emb, px - r, V.h * (1.03 - k * 1.05) - r, r * 2, r * 2); } x.restore();
 }
 function drawHazClassic(x, V, S, t) {
   var z = S.hz, cs = V.cs, i; if (!z) return; function im(k, a, b, w) { var m = IMG.hz[k]; if (m.ok) x.drawImage(m, a * cs - w * cs / 2, b * cs - w * cs / 2, w * cs, w * cs); }
@@ -2659,6 +2707,7 @@ function drawField3(cv, V, S, sk, t, dt, game) {
   try { if (!SN3.draw(S, V, sk, t, dt)) return false; } catch (e) { SN3.bad = true; V.lver = -1; try { console.error(e); } catch (er) {} return false; }
   var x = cv.getContext('2d'), i; x.setTransform(V.dpr, 0, 0, V.dpr, 0, 0); x.clearRect(0, 0, V.w, V.h);
   var cs = V.w / S.W; x.textAlign = 'center'; x.textBaseline = 'middle'; x.direction = 'ltr';
+  if (S.cfg.fire && !S.over) emberOver(x, V, t, cs);
   if (S.hz) hazOver(x, V, S, t, dt, SN3.proj, cs, (game | 0) - 1);
   for (i = V.texts.length - 1; i >= 0; i--) {
     var tx = V.texts[i]; tx.life -= dt; if (tx.life <= 0) { V.texts.splice(i, 1); continue; }
@@ -2702,6 +2751,7 @@ function drawField(cv, V, S, sk, t, dt, game) {
   for (i = 0; i < S.snakes.length; i++) drawStatus(x, V, S, S.snakes[i], t);
   drawShots(x, V, S, t);
   drawWeapons(x, V, S, t, dt);
+  if (S.cfg.fire && game && !S.over) { x.save(); x.setTransform(V.dpr, 0, 0, V.dpr, 0, 0); emberOver(x, V, t, cs); x.restore(); }
   if (S.hz && game) { x.save(); x.setTransform(V.dpr, 0, 0, V.dpr, 0, 0); hazOver(x, V, S, t, dt, function (a, b) { return [V.ox + a * cs, V.oy + b * cs]; }, cs, (game | 0) - 1); x.restore(); }
   // death ghosts (X-eyes)
   for (i = V.ghosts.length - 1; i >= 0; i--) {
@@ -2843,9 +2893,12 @@ var ACH = [
   { id: 'clean', ic: '💎', n: 1, v: function () { return stat('clean'); }, r: 120 },
   { id: 'wave5', ic: '🌊', n: 6, v: function () { return D.endW || 0; }, r: 120 },
   { id: 'wave10', ic: '🌊', n: 11, v: function () { return D.endW || 0; }, r: 300 },
+  { id: 'fire10', ic: '🔥', n: 10, v: fireN, r: 200 },
+  { id: 'fire45', ic: '🔥', n: 45, v: fireN, r: 500 },
+  { id: 'fire90', ic: '👑', n: 90, v: fireN, r: 1500 },
   { id: 'rich', ic: '💰', n: 1000, v: function () { return stat('earned'); }, r: 100 }
 ];
-var AIC = { cap1: 'leaf', big: 'wave', combo: 'fire', arsenal: 'aim', world1: 'sun', st30: 'star', st120: 'star', cuts: 'cut', paras: 'bolt', shots: 'aim', items: 'apple', champ: 'cup', online: 'globe', streak: 'cal', pics: 'pic', clean: 'gem', rich: 'sack', wave5: 'inf', wave10: 'inf' }, ABOSS = { boss1: 'img/boss-p1.webp', boss6: 'img/boss-p6.webp', boss9: 'img/boss-p9.webp' };
+var AIC = { cap1: 'leaf', big: 'wave', combo: 'fire', arsenal: 'aim', world1: 'sun', st30: 'star', st120: 'star', cuts: 'cut', paras: 'bolt', shots: 'aim', items: 'apple', champ: 'cup', online: 'globe', streak: 'cal', pics: 'pic', clean: 'gem', rich: 'sack', fire10: 'fire', fire45: 'fire', fire90: 'cup', wave5: 'inf', wave10: 'inf' }, ABOSS = { boss1: 'img/boss-p1.webp', boss6: 'img/boss-p6.webp', boss9: 'img/boss-p9.webp' };
 function addCoins(n) { if (!(n > 0)) return; D.coins = (D.coins || 0) + n; D.stats.earned = stat('earned') + n; }
 function checkAch(silent) {
   var got = [];
@@ -2855,9 +2908,23 @@ function checkAch(silent) {
 }
 /* first visit to a world (or its boss): one card that says what is special there */
 function worldCard(cfg) {
-  var b = cfg.batk, w = b || cfg.hz, k = (b ? 'b' : 'h') + w; if (!w || (D.seen && D.seen[k])) return; (D.seen || (D.seen = {}))[k] = 1; save();
-  var m = modal('<div class="wcimg" style="background-image:url(img/map' + w + '.jpg)">' + (b ? '<img src="img/boss-p' + w + '.webp" alt="">' : w === 2 ? '<img src="img/hz-plant1.webp" alt="">' : w === 4 ? '<img src="img/hz-shroom.webp" alt="">' : '<i>' + HZI[w] + '</i>') + '</div><small class="wcs">' + T(b ? 'wc_boss' : 'wc_rule') + ' · ' + T('w' + w) + '</small><h3>' + T(k + 't') + '</h3><p class="wcp">' + T(k + 'd') + '</p><div class="btns"><button class="btn pri" id="wcOk">' + T('wc_go') + '</button></div>', { cls: 'wcard' });
+  var b = cfg.batk, w = b || cfg.world, f = cfg.fire && (cfg.hz2 || cfg.batk2), k = (b ? 'b' : 'h') + w, seen = D.seen || (D.seen = {}), key = f ? 'f' + k : k; if (!(b || cfg.hz) || seen[key]) return; seen[key] = 1; save();
+  var pic = b ? '<img src="img/boss-p' + w + '.webp" alt="">' : f ? '<i>' + HZI[w] + '</i><em>+</em><i>' + HZI[cfg.hz2] + '</i>' : w === 2 ? '<img src="img/hz-plant1.webp" alt="">' : w === 4 ? '<img src="img/hz-shroom.webp" alt="">' : '<i>' + HZI[w] + '</i>';
+  var ttl = T(k + 't') + (f && !b ? ' + ' + T('h' + cfg.hz2 + 't') : ''), txt = f ? (b ? T(w === 9 ? 'b9d' : 'fc_boss') : T('fc_two') + ' ' + T('h' + cfg.hz2 + 'd')) : T(k + 'd');
+  var m = modal('<div class="wcimg' + (f ? ' fr' : '') + '" style="background-image:url(img/map' + w + '.jpg)">' + pic + '</div><small class="wcs">' + (f ? T('fire_j') : T(b ? 'wc_boss' : 'wc_rule')) + ' · ' + T('w' + w) + '</small><h3>' + ttl + '</h3><p class="wcp">' + txt + '</p><div class="btns"><button class="btn pri' + (f ? ' fireb' : '') + '" id="wcOk">' + T('wc_go') + '</button></div>', { cls: 'wcard' });
   m.el.querySelector('#wcOk').onclick = function () { closeModal(m); };
+}
+/* the invitation after level 90, and the finale after the fire journey */
+function embers(n) { var h = '<div class="embs">'; for (var i = 0; i < n; i++) h += '<i style="left:' + (i * 61 % 100) + '%;animation-delay:-' + (i * .37 % 3.4).toFixed(2) + 's;animation-duration:' + (2.4 + i * .53 % 2).toFixed(2) + 's"></i>'; return h + '</div>'; }
+function fireIntro() {
+  (D.seen || (D.seen = {})).fi = 1; save(); sfx.win();
+  var m = modal('<div class="fihero">' + embers(16) + '<img src="skins/p-king.webp" alt=""></div><small class="wcs">' + T('fi_small') + '</small><h3>' + T('fi_title') + '</h3><p class="wcp">' + T('fi_text') + '</p><ul class="fil"><li>' + ic('fire') + T('fi_1') + '</li><li>' + ic('heart') + T('fi_2') + '</li><li>' + fst('ic') + T('fi_3') + '</li><li>' + ic('snake') + T('fi_4') + '</li></ul><p class="mut wcp">' + T('fi_keep') + '</p><div class="btns"><button class="btn pri fireb" id="fiGo">' + ic('fire') + T('fi_go') + '</button><button class="btn" id="fiNo">' + T('fi_later') + '</button></div>', { cls: 'wcard fic', dismiss: false });
+  m.el.querySelector('#fiGo').onclick = function () { closeModal(m); D.jr = 1; save(); nav = ['home']; go('levels'); }; m.el.querySelector('#fiNo').onclick = function () { closeModal(m); };
+}
+function fireEnd() {
+  sfx.win(); var n = 0; for (var k in D.fire) n += D.fire[k];
+  var m = modal('<div class="fihero">' + embers(26) + '<img src="skins/p-king.webp" alt=""></div><div class="rstars">' + fst('ic g1') + fst('ic g2') + fst('ic g3') + '</div><h3>' + T('fe_title') + '</h3><p class="wcp">' + T('fe_text') + '</p><p class="wcp"><b><bdi>' + n + ' / 270</bdi></b></p><div class="btns"><button class="btn pri fireb" id="feOk">' + T('fe_wear') + '</button></div>', { cls: 'wcard fic', dismiss: false });
+  m.el.querySelector('#feOk').onclick = function () { D.skin = 'king'; save(); closeModal(m); show('home'); };
 }
 var HZI = { 1: '🌪️', 2: '🌿', 3: '🌑', 4: '🍄', 5: '🧊', 6: '🌋', 7: '🌊', 8: '⚡', 9: '🔥' };
 var G = (function () {
@@ -2877,7 +2944,7 @@ var G = (function () {
     if (m.mode === 'endless' && m.w > 1) { S.score = m.score; var ep = S.snakes[0]; if (m.ammoN > 0) { ep.ammo = m.ammo; ep.ammoN = m.ammoN; } }
     if (duo) S.snakes.forEach(function (z, i) { z.sy = z.y = i ? 0 : S.H - 1; z.sdir = z.dir = i ? 2 : 0; }); // player 1 holds the bottom of the phone
     if (m.mode === 'tut') { var tp = S.snakes[0]; tp.sy = tp.y = S.H - 1; tp.sdir = tp.dir = 0; } // the guide text sits at the top
-    q2 = []; stop2 = false; document.body.classList.toggle('duo', duo); $('pad2').style.display = duo ? '' : 'none'; $('hint2').style.display = duo ? '' : 'none'; $('shootBtn2')._k = $('wpnBtn2')._k = $('shootBtn')._k = $('wpnBtn')._k = null; $('shootBtn2').className = 'shoot p2'; $('wpnBtn2').className = 'wpn p2';
+    q2 = []; stop2 = false; document.body.classList.toggle('duo', duo); document.body.classList.toggle('firem', !!m.fire); $('pad2').style.display = duo ? '' : 'none'; $('hint2').style.display = duo ? '' : 'none'; $('shootBtn2')._k = $('wpnBtn2')._k = $('shootBtn')._k = $('wpnBtn')._k = null; $('shootBtn2').className = 'shoot p2'; $('wpnBtn2').className = 'wpn p2';
     role = m.mode === 'online' ? m.role : null; me = role === 'guest' ? 1 : 0; myId = me + 1;
     rq = []; rStop = false; sendT = 0; sentVer = -1; evBuf = []; pending = null; hintOff = false; sq = 0; lastQ = 0; gotGrid = false; overSent = false;
     if (S.snakes[1]) S.snakes[1].ctrl = role === 'host' ? remoteCtrl : role === 'guest' ? null : duo ? ctrl2 : E.makeBot(cfg.rival, cfg.seed ^ 0x5bd1e995);
@@ -3058,7 +3125,7 @@ var G = (function () {
   function hud() {
     var p = S.snakes[me], r = S.snakes[1 - me], cfg = S.cfg, label, mid, right;
     if (role) label = T('play_online'); else if (duo) label = T('play_duo'); else if (coach) label = T('s_tutorial'); else if (meta.mode === 'endless') label = T('wave', { n: meta.w });
-    else if (meta.mode === 'level') label = T('level', { n: meta.n }); else if (meta.mode === 'daily') label = T('daily_res'); else label = T('play_duel') + ' · ' + T('bot' + meta.bot);
+    else if (meta.mode === 'level') label = (meta.fire ? '🔥 ' : '') + T('level', { n: meta.n }); else if (meta.mode === 'daily') label = T('daily_res'); else label = T('play_duel') + ' · ' + T('bot' + meta.bot);
     if (cfg.duel) { var rem = Math.max(0, cfg.time - S.t), mm = Math.floor(rem / 60), ss = Math.floor(rem % 60); mid = '⏱ ' + mm + ':' + (ss < 10 ? '0' : '') + ss; }
     else if (S.boss) mid = Math.round(S.boss.region * 100) + '% → ' + Math.round(cfg.bossTrap * 100) + '%';
     else if (coach && cfg.target > 1) mid = Math.floor(E.pct(S, p) * 100) + '%';
@@ -3098,7 +3165,7 @@ var G = (function () {
     if (role === 'host') { Net.startGame(); return; }
     if (role === 'guest') return;
     if (meta.mode === 'endless') { startEndless(); return; } if (duo) { startDuo(meta.wins); return; }
-    var c = meta.mode === 'level' ? E.levelCfg(meta.n) : coach ? E.tutCfg() : meta.mode === 'daily' ? E.dailyCfg(meta.date) : E.duelCfg(meta.bot, meta.seed);
+    var c = meta.mode === 'level' ? (meta.fire ? E.fireCfg(meta.n) : E.levelCfg(meta.n)) : coach ? E.tutCfg() : meta.mode === 'daily' ? E.dailyCfg(meta.date) : E.duelCfg(meta.bot, meta.seed);
     start(c, meta);
   }
   function duoResult() {
@@ -3113,7 +3180,7 @@ var G = (function () {
     if (win) sfx.win(); else sfx.lose();
     vib(win ? [30, 50, 30, 50, 80] : 200);
     if (meta.mode === 'level') {
-      if (win) { stars = p.deaths === 0 ? 3 : p.deaths === 1 ? 2 : 1; var k = String(meta.n); if (!D.stars[k] || D.stars[k] < stars) D.stars[k] = stars; }
+      if (win) { stars = p.deaths === 0 ? 3 : p.deaths === 1 ? 2 : 1; var k = String(meta.n), jm = jStars(meta.fire), f0 = fireN(); if (!jm[k] || jm[k] < stars) jm[k] = stars; if (meta.fire && fireN() > f0) SKINS.forEach(function (z) { if (z.fire === fireN()) setTimeout(function () { snack(T('new_skin', { s: T('sk_' + z.id) }), 3500); }, 900); }); }
     } else if (meta.mode === 'daily') {
       var dd = D.daily;
       if (dd.date !== meta.date) { dd.date = meta.date; dd.done = false; dd.best = 0; }
@@ -3122,17 +3189,17 @@ var G = (function () {
     } else if (role) { D.online = D.online || { w: 0, l: 0 }; if (win) D.online.w++; else if (mr === 'lose') D.online.l++; }
     else if (meta.mode === 'endless') { var pw = D.endW || 0; D.endW = Math.max(pw, meta.w); }
     else if (win) D.duel[meta.bot] = (D.duel[meta.bot] || 0) + 1;
-    var newPic = false, rec = false, bk = meta.mode === 'level' ? 'l' + meta.n : meta.mode;
+    var newPic = false, rec = false, bk = meta.mode === 'level' ? (meta.fire ? 'f' : 'l') + meta.n : meta.mode;
     if (win && meta.pic && !D.pics[meta.pic]) { D.pics[meta.pic] = 1; newPic = true; }
     if (S.score > (D.best[bk] || 0)) { rec = (D.best[bk] || 0) > 0; D.best[bk] = S.score; }
     if (win && S.cfg.boss) { D.stats.bossW = D.stats.bossW || {}; D.stats.bossW[S.cfg.world] = 1; if (p.deaths === 0) D.stats.clean = 1; }
-    var earned = role ? (win ? 20 : 5) : Math.min(60, Math.round(S.score / 1500)) + (win ? 15 : 3) + stars * 5 + (newPic ? 10 : 0);
+    var earned = role ? (win ? 20 : 5) : Math.min(60, Math.round(S.score / 1500)) + (win ? 15 : 3) + stars * (meta.fire ? 12 : 5) + (newPic ? 10 : 0);
     addCoins(earned);
     save(); checkAch();
     var title = meta.mode === 'endless' ? T('end_title', { n: '<bdi>' + meta.w + '</bdi>' }) : win ? T('win_title') : mr === 'draw' ? T('draw_title') : T('lose_title');
     var pt = win ? 'skins/p-' + (role && meta.skins ? skins()[me].id || D.skin : D.skin) + '.webp' : r ? 'skins/p-rival' + Math.max(1, Math.min(4, S.cfg.rival || 1)) + '.webp' : S.cfg.boss ? 'img/boss-p' + S.cfg.world + '.webp' : 'skins/sk-' + D.skin + '-dead.webp';
     html += '<img class="rport" src="' + pt + '" alt=""><h3>' + title + '</h3>';
-    if (meta.mode === 'level' && win) { html += '<div class="rstars">'; for (var i = 1; i <= 3; i++) html += ic('star', i <= stars ? 'g' + i : 'off'); html += '</div>'; }
+    if (meta.mode === 'level' && win) { html += '<div class="rstars">'; for (var i = 1; i <= 3; i++) html += meta.fire && i <= stars ? fst('ic g' + i) : ic('star', i <= stars ? 'g' + i : 'off'); html += '</div>'; }
     if (!win && mr !== 'draw') { var why = res.why === 'lives' ? (p.lives <= 0 ? 'why_lives' : 'why_rlives') : 'why_rival'; html += '<p class="mut">' + T(why) + '</p>'; }
     else if (res.why === 'lives' && r) html += '<p class="mut">' + T('why_rlives') + '</p>';
     var chip = function (a, b, c) { return '<div class="' + (c || '') + '"><small>' + a + '</small><b>' + b + '</b></div>'; };
@@ -3141,10 +3208,12 @@ var G = (function () {
     html += '<div class="rbtns">';
     var hasNext = meta.mode === 'level' && win && meta.n < 90;
     if (hasNext) html += '<button class="btn pri" id="rN">' + ic('play') + T('next') + '</button>';
+    var last = meta.mode === 'level' && win && (meta.fire ? fireN() === 90 && (meta.n === 90 || f0 < 90) : meta.n === 90); if (last) html += '<button class="btn pri fireb" id="rF">' + ic('fire') + T(meta.fire ? 'fe_btn' : 'fi_btn') + '</button>';
     if (role === 'guest') html += '<p class="mut">' + T('on_wait_host') + '</p><button class="btn" id="rH">' + T('on_back_room') + '</button></div>';
-    else html += '<button class="btn ' + (hasNext ? 'half' : 'pri') + '" id="rA">' + ic('again') + T(hasNext ? 'retry_s' : 'retry') + '</button><button class="btn ' + (hasNext ? 'half' : '') + '" id="rH">' + (role ? T('on_back_room') : ic('home') + T('home')) + '</button></div>';
+    else html += '<button class="btn ' + (hasNext || last ? 'half' : 'pri') + '" id="rA">' + ic('again') + T(hasNext ? 'retry_s' : 'retry') + '</button><button class="btn ' + (hasNext || last ? 'half' : '') + '" id="rH">' + (role ? T('on_back_room') : ic('home') + T('home')) + '</button></div>';
     var m = modal(html, { dismiss: false, cls: 'res' + (win ? ' win' : ''), onBack: function () { closeModal(m); quit(); } }); if (win) m.el.classList.add('sheet');
-    if (hasNext) m.el.querySelector('#rN').onclick = function () { closeModal(m); meta = { mode: 'level', n: meta.n + 1 }; start(E.levelCfg(meta.n), meta); };
+    if (hasNext) m.el.querySelector('#rN').onclick = function () { closeModal(m); startLv(meta.n + 1, meta.fire); };
+    var rF = m.el.querySelector('#rF'); if (rF) rF.onclick = function () { closeModal(m); quit(); nav = ['home']; show('home'); if (meta.fire) fireEnd(); else fireIntro(); };
     var rA = m.el.querySelector('#rA'); if (rA) rA.onclick = function () { closeModal(m); if (meta.mode === 'duel') meta.seed = (Math.random() * 1e9) | 0; restart(); };
     m.el.querySelector('#rH').onclick = function () { closeModal(m); if (role) { quit(); return; } quit(); nav = ['home']; show('home'); };
     var now = totalStars();
@@ -3208,7 +3277,7 @@ var G = (function () {
       },
       done: function () {
         D.tut = true; save(); var m = modal('<img class="rport" src="skins/p-' + D.skin + '.webp" alt=""><h3>' + T('co_end') + '</h3><p class="mut">' + T('co_endb') + '</p><div class="rbtns"><button class="btn pri" id="rN">' + ic('play') + T('level', { n: nextLv() }) + '</button><button class="btn" id="rH">' + ic('home') + T('home') + '</button></div>', { dismiss: false, cls: 'res win', onBack: function () { closeModal(m); quit(); } });
-        m.el.querySelector('#rN').onclick = function () { closeModal(m); var k = nextLv(); start(E.levelCfg(k), { mode: 'level', n: k }); }; m.el.querySelector('#rH').onclick = function () { closeModal(m); quit(); nav = ['home']; show('home'); };
+        m.el.querySelector('#rN').onclick = function () { closeModal(m); startLv(nextLv(), onFire()); }; m.el.querySelector('#rH').onclick = function () { closeModal(m); quit(); nav = ['home']; show('home'); };
       }
     };
   }
@@ -3354,7 +3423,7 @@ function rulesHTML() {
   var h = ''; for (var i = 1; i <= 12; i++) h += '<p><span class="ic">' + ic[i - 1] + '</span>' + esc(T('r' + i)) + '</p>';
   h += '<p><span class="ic">🖼️</span>' + esc(T('reveal_t')) + '</p><h4 class="rw">' + T('wc_all') + '</h4>';
   for (i = 1; i <= 9; i++) h += '<p><span class="ic">' + HZI[i] + '</span><span><b>' + T('w' + i) + ' — ' + T('h' + i + 't') + '.</b> ' + esc(T('h' + i + 'd')) + '</span></p>';
-  h += '<p><span class="ic">👹</span>' + esc(T('wc_bossall')) + '</p>';
+  h += '<p><span class="ic">🔥</span>' + esc(T('r_fire')) + '</p><p><span class="ic">👹</span>' + esc(T('wc_bossall')) + '</p>';
   return h;
 }
 function rulesModal() { var m = modal('<h3>' + T('r_title') + '</h3><div class="rules" style="text-align:start">' + rulesHTML() + '</div><div class="btns"><button class="btn pri" id="rOk">' + T('ok') + '</button></div>'); m.el.querySelector('#rOk').onclick = function () { closeModal(m); }; }
@@ -3365,9 +3434,9 @@ var RENDER = {
   home: function () {
     var n = nextLv(), w = Math.ceil(n / 10), won = 0; for (var k in D.duel) won += D.duel[k] || 0;
     $('hHero').style.backgroundImage = 'linear-gradient(0deg,rgba(0,0,0,.72),rgba(0,0,0,.05) 70%),url(img/map' + w + '.jpg)';
-    $('hSnake').src = 'skins/p-' + D.skin + '.webp';
-    $('hLv').innerHTML = T('level', { n: '<bdi>' + n + '</bdi>' }); $('hWorld').textContent = T('w' + w);
-    $('hStars').innerHTML = ic('star') + '<bdi>' + totalStars() + ' / 270</bdi>'; $('hCoins').innerHTML = COIN + '<bdi>' + (D.coins || 0) + '</bdi>';
+    var ff = onFire(); $('hHero').classList.toggle('fr', ff); $('hSnake').src = 'skins/p-' + D.skin + '.webp';
+    $('hLv').innerHTML = (ff ? ic('fire') : '') + T('level', { n: '<bdi>' + n + '</bdi>' }); $('hWorld').textContent = (ff ? T('fire_j') + ' · ' : '') + T('w' + w); if (fireOpen() && !(D.seen && D.seen.fi) && !modals.length) setTimeout(function () { if (cur() === 'home' && !modals.length && !(D.seen && D.seen.fi)) fireIntro(); }, 700);
+    var fs = 0; for (k in D.fire) fs += D.fire[k]; $('hStars').innerHTML = ff ? fst('ic') + '<bdi>' + fs + ' / 270</bdi>' : ic('star') + '<bdi>' + totalStars() + ' / 270</bdi>'; $('hCoins').innerHTML = COIN + '<bdi>' + (D.coins || 0) + '</bdi>';
     $('hEndSub').textContent = D.endW ? T('end_rec', { n: D.endW }) : T('end_sub'); $('hDuoSub').textContent = T('duo_sub');
     $('hDuelSub').textContent = T('wins', { n: won }); $('hOnSub').textContent = T('on_sub');
     $('hDailySub').textContent = (D.daily.date === today() && D.daily.done) ? T('daily_done') : (D.daily.streak ? T('streak', { n: D.daily.streak }) : '');
@@ -3378,25 +3447,25 @@ var RENDER = {
     music.play(0.5);
   },
   levels: function () {
-    var max = 0; for (var k in D.stars) if (D.stars[k] > 0) max = Math.max(max, +k);
-    var open = max + 3, h = '';
+    var fr = onFire(), M = jStars(fr), max = 0; $('levels').classList.toggle('fr', fr); for (var k in M) if (M[k] > 0) max = Math.max(max, +k);
+    var open = max + 3, h = fireOpen() ? '<div class="jtabs"><button data-jr="0" class="' + (fr ? '' : 'on') + '">' + ic('star') + T('first_j') + '</button><button data-jr="1" class="' + (fr ? 'on' : '') + '">' + fst('ic') + T('fire_j') + '</button></div>' : '';
     var goN = Math.min(nextLv(), open);
     for (var w = 1; w <= 9; w++) {
       var wl = (w - 1) * 10 + 1 > open, ws = 0, i, pts = [];
-      for (i = 1; i <= 10; i++) ws += D.stars[(w - 1) * 10 + i] || 0;
+      for (i = 1; i <= 10; i++) ws += M[(w - 1) * 10 + i] || 0;
       for (i = 0; i < 10; i++) pts.push([50 + Math.sin(i * 1.05 + w) * 30, 148 + i * 84]);
-      h += '<div class="wsec' + (wl ? ' wlock' : '') + '" style="background-image:url(img/map' + w + '.jpg)"><div class="wttl"><small>' + T('world_n', { n: '<bdi>' + w + '</bdi>' }) + '</small><b>' + T('w' + w) + '</b><span>' + T('w' + w + 'd') + '</span><em>' + ic('star') + '<bdi>' + ws + '/30</bdi></em></div>';
+      h += '<div class="wsec' + (wl ? ' wlock' : '') + '" style="background-image:url(img/map' + w + '.jpg)"><div class="wttl"><small>' + T('world_n', { n: '<bdi>' + w + '</bdi>' }) + '</small><b>' + T('w' + w) + '</b><span>' + T('w' + w + 'd') + '</span><em>' + (fr ? fst('ic') : ic('star')) + '<bdi>' + ws + '/30</bdi></em></div>';
       h += '<svg class="pline" viewBox="0 0 100 960" preserveAspectRatio="none"><polyline points="' + pts.map(function (p) { return p[0] + ',' + p[1]; }).join(' ') + '"/></svg>';
       for (i = 0; i < 10; i++) {
-        var n = (w - 1) * 10 + i + 1, st = D.stars[n] || 0, lock = n > open, boss = n % 10 === 0, rv = n % 10 === 5, done = !!D.pics[lvPic(n)];
-        h += '<button class="node' + (lock ? ' lock' : '') + (boss ? ' boss' : '') + (done && !boss ? ' done' : '') + (n === goN && !st ? ' cur' : '') + '" data-lv="' + n + '" style="left:' + pts[i][0] + '%;top:' + pts[i][1] + 'px">';
+        var n = (w - 1) * 10 + i + 1, st = M[n] || 0, lock = n > open, boss = n % 10 === 0, rv = n % 10 === 5, done = fr ? st > 0 : !!D.pics[lvPic(n)];
+        h += '<button class="node' + (lock ? ' lock' : '') + (boss ? ' boss' : '') + (done && !boss ? ' done' : '') + (n === goN && !st ? ' cur' : '') + (fr && st ? ' lit' : '') + '" data-lv="' + n + '" style="left:' + pts[i][0] + '%;top:' + pts[i][1] + 'px">';
         h += '<span class="nb"' + (done && !boss ? ' style="' + thumb(n) + '"' : '') + '>' + (boss ? '<img src="img/boss-p' + w + '.webp" alt="" loading="lazy">' : '') + (lock ? ic('lock') : boss ? '' : '<bdi>' + n + '</bdi>') + '</span>';
-        h += '<span class="st">' + (st ? [1, 2, 3].map(function (q) { return ic('star', q <= st ? '' : 'off'); }).join('') : rv && !lock ? ic('swords') : '') + '</span></button>';
+        h += '<span class="st">' + (st ? [1, 2, 3].map(function (q) { return fr && q <= st ? fst('ic') : ic('star', q <= st ? '' : 'off'); }).join('') : rv && !lock ? ic('swords') : '') + '</span></button>';
       }
       h += '</div>';
     }
-    $('lgrid').innerHTML = h; $('lvStars').innerHTML = ic('star') + '<bdi>' + totalStars() + '</bdi>';
-    var c = $('lgrid').querySelector('.cur'); if (c) setTimeout(function () { c.scrollIntoView({ block: 'center' }); }, 50);
+    $('lgrid').innerHTML = h; var ts = 0; for (k in M) ts += M[k]; $('lvStars').innerHTML = (fr ? fst('ic') : ic('star')) + '<bdi>' + ts + '</bdi>';
+    var c = $('lgrid').querySelector('.cur') || $('lgrid').querySelector('.wsec'); if (c) setTimeout(function () { c.scrollIntoView({ block: 'center' }); }, 50);
   },
   shop: function () {
     var tab = RENDER.shop.tab || 'up', h = '<div class="purse">' + COIN + '<b><bdi>' + (D.coins || 0) + '</bdi></b></div><div class="tabs"><button class="' + (tab === 'up' ? 'on' : '') + '" data-stab="up">' + T('tab_up') + '</button><button class="' + (tab === 'wp' ? 'on' : '') + '" data-stab="wp">' + T('sh_wpn') + '</button></div>';
@@ -3441,7 +3510,7 @@ var RENDER = {
     for (var i = 1; i >= 0; i--) h += '<div class="card duop"><button data-ds="' + i + '"><img src="skins/p-' + u.s[i] + '.webp" alt=""><small>' + ic('again') + T('sk_' + u.s[i]) + '</small></button><div><b>' + T('pl', { n: i + 1 }) + ' · ' + T(i ? 'duo_top' : 'duo_bot') + '</b><div class="duow">' + WPNS.map(function (w) { return '<button data-dw="' + i + ':' + w.id + '" class="' + (u.w[i] === w.id ? 'on' : '') + '" aria-label="' + T('wp_' + w.id) + '"><img src="img/wpn-' + w.id + '.webp" alt=""></button>'; }).join('') + '</div><span class="mut">' + T('wp_' + u.w[i]) + '</span></div></div>';
     $('duoBody').innerHTML = h + '<button class="btn pri" id="duoGo">' + ic('play') + T('start') + '</button>';
     $('duoGo').onclick = function () { sfx.click(); startDuo(); };
-    $('duoBody').querySelectorAll('[data-ds]').forEach(function (b) { b.onclick = function () { var i = +b.getAttribute('data-ds'), k = SKINS.indexOf(skinById(u.s[i])); do { k = (k + 1) % SKINS.length; } while (SKINS[k].id === u.s[1 - i]); u.s[i] = SKINS[k].id; save(); sfx.click(); keepScroll(RENDER.duo); }; });
+    $('duoBody').querySelectorAll('[data-ds]').forEach(function (b) { b.onclick = function () { var i = +b.getAttribute('data-ds'), k = SKINS.indexOf(skinById(u.s[i])); do { k = (k + 1) % SKINS.length; } while (SKINS[k].id === u.s[1 - i] || (SKINS[k].fire && !skinOpen(SKINS[k]))); u.s[i] = SKINS[k].id; save(); sfx.click(); keepScroll(RENDER.duo); }; });
     $('duoBody').querySelectorAll('[data-dw]').forEach(function (b) { b.onclick = function () { var q = b.getAttribute('data-dw').split(':'); u.w[+q[0]] = q[1]; save(); sfx.click(); keepScroll(RENDER.duo); }; });
   },
   duel: function () {
@@ -3460,8 +3529,8 @@ var RENDER = {
   skins: function () {
     var ts = totalStars(), h = '';
     SKINS.forEach(function (s) {
-      var lock = ts < s.need, sel = D.skin === s.id;
-      h += '<button class="sk ' + (sel ? 'sel' : '') + (lock ? ' lock' : '') + '" data-skin="' + s.id + '"><img src="skins/p-' + s.id + '.webp" alt=""><b>' + T('sk_' + s.id) + '</b><span class="mut">' + (lock ? ic('lock') + T('skin_need', { n: s.need }) : sel ? T('skin_on') : T('skin_use')) + '</span></button>';
+      var lock = !skinOpen(s), sel = D.skin === s.id;
+      h += '<button class="sk ' + (sel ? 'sel' : '') + (lock ? ' lock' : '') + '" data-skin="' + s.id + '"><img src="skins/p-' + s.id + '.webp" alt=""><b>' + T('sk_' + s.id) + '</b><span class="mut">' + (lock ? ic('lock') + skinNeed(s) : sel ? T('skin_on') : T('skin_use')) + '</span></button>';
     });
     $('sgrid').innerHTML = h; $('skStars').textContent = T('stars_have', { n: ts });
   },
@@ -3490,7 +3559,8 @@ function drawPreview(c, sk) {
 }
 document.addEventListener('click', function (e) {
   var lv = e.target.closest('[data-lv]');
-  if (lv) { if (lv.classList.contains('lock')) { snack(T('locked')); return; } sfx.click(); var n = +lv.getAttribute('data-lv'); G.start(E.levelCfg(n), { mode: 'level', n: n }); return; }
+  if (lv) { if (lv.classList.contains('lock')) { snack(T('locked')); return; } sfx.click(); startLv(+lv.getAttribute('data-lv'), onFire()); return; }
+  var jr = e.target.closest('[data-jr]'); if (jr) { D.jr = +jr.getAttribute('data-jr'); save(); sfx.click(); RENDER.levels(); return; }
   var tb = e.target.closest('[data-stab]'); if (tb) { RENDER.shop.tab = tb.getAttribute('data-stab'); sfx.click(); RENDER.shop(); $('shopBody').scrollTop = 0; return; }
   var bu = e.target.closest('[data-buy]');
   if (bu) { var u = UPG.filter(function (x) { return x.id === bu.getAttribute('data-buy'); })[0], lv = D.up[u.id] || 0, cost = u.cost[lv];
@@ -3508,7 +3578,7 @@ document.addEventListener('click', function (e) {
     m.el.querySelector('#gOk').onclick = function () { closeModal(m); }; return; }
   var bt = e.target.closest('[data-bot]'); if (bt) { D.duelSel = +bt.getAttribute('data-bot'); save(); RENDER.duel(); sfx.click(); return; }
   var sk = e.target.closest('[data-skin]');
-  if (sk) { var s = skinById(sk.getAttribute('data-skin')); if (totalStars() < s.need) { snack(T('skin_need', { n: s.need })); return; } D.skin = s.id; save(); RENDER.skins(); sfx.click(); }
+  if (sk) { var s = skinById(sk.getAttribute('data-skin')); if (!skinOpen(s)) { snack(skinNeed(s)); return; } D.skin = s.id; save(); RENDER.skins(); sfx.click(); }
 });
 
 function renderSettings() {
@@ -3586,7 +3656,7 @@ function startDuo(wins) { var sd = (Math.random() * 1e9) | 0; G.start(E.duoCfg(s
 /* ───── boot ───── */
 $('hTheme').onclick = function () { var i = THEMES.indexOf(D.set.theme); D.set.theme = THEMES[(i + 1) % THEMES.length]; save(); applyTheme(); snack(T('th_' + D.set.theme), 1000); };
 $('hSet').onclick = function () { sfx.click(); go('settings'); };
-$('hPlay').onclick = function () { sfx.click(); var n = nextLv(); nav.length = 1; go('levels'); G.start(E.levelCfg(n), { mode: 'level', n: n }); };
+$('hPlay').onclick = function () { sfx.click(); var n = nextLv(); nav.length = 1; go('levels'); startLv(n, onFire()); };
 $('hAbout').onclick = function () { sfx.click(); go('about'); };
 $('duelGo').onclick = function () { sfx.click(); var seed = (Math.random() * 1e9) | 0; G.start(E.duelCfg(D.duelSel, seed), { mode: 'duel', bot: D.duelSel, seed: seed }); };
 $('dailyGo').onclick = function () { sfx.click(); var d = today(); G.start(E.dailyCfg(d), { mode: 'daily', date: d }); };
